@@ -11,7 +11,12 @@ sys.path.append(
 from extraction.wikipedia_client import WikipediaClient
 
 
-LANGUAGE_CODE = "en"
+if len(sys.argv) < 2:
+    print("Usage: python scripts/transformation/transform_metadata.py <language_code>")
+    print("Example: python scripts/transformation/transform_metadata.py en")
+    sys.exit(1)
+
+LANGUAGE_CODE = sys.argv[1]
 
 BASE_DIR = os.path.abspath(
     os.path.join(os.path.dirname(__file__), "../..")
@@ -81,19 +86,15 @@ for i in range(0, len(page_ids), BATCH_SIZE):
             if category.get("title")
         ]
 
-        revision_stats = client.get_article_revision_stats(
-            page_data.get("pageid")
-        )
-
         article_record = {
             "wikipedia_page_id": page_data.get("pageid"),
             "language_code": LANGUAGE_CODE,
             "title": page_data.get("title"),
-            "created_at": revision_stats.get("created_at"),
+            "created_at": None,
             "last_updated_at": last_revision_timestamp,
             "article_length": page_data.get("length"),
-            "edit_count": revision_stats.get("edit_count"),
-            "contributor_count": revision_stats.get("contributor_count"),
+            "edit_count": None,
+            "contributor_count": None,
             "reference_count": len(external_links),
             "category_count": len(category_titles),
             "article_url": page_data.get("fullurl"),

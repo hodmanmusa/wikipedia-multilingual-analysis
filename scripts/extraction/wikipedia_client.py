@@ -26,7 +26,7 @@ class WikipediaClient:
 
                 response.raise_for_status()
 
-                time.sleep(1)
+                time.sleep(2)
 
                 return response.json()
 
@@ -308,18 +308,16 @@ class WikipediaClient:
 
     def get_article_revision_stats(self, page_id):
         """
-        Returns revision-based statistics.
+        Lightweight revision statistics.
 
-        contributor_count is intentionally left as None for now because
-        accurate contributor counting requires collecting all unique users
-        across revision history, which is expensive for large articles.
+        For now, only fetch article creation date.
+        edit_count and contributor_count are skipped to avoid 429 rate limits.
         """
 
         created_at = self.get_article_created_at(page_id)
-        edit_count = self.get_article_edit_count(page_id)
 
         return {
             "created_at": created_at,
-            "edit_count": edit_count,
+            "edit_count": None,
             "contributor_count": None
         }

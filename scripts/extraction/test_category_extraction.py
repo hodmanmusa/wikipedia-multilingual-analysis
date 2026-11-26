@@ -8,27 +8,38 @@ sys.path.append(
     )
 )
 
-from config import COMPUTER_SCIENCE_CATEGORIES
-from wikipedia_client import WikipediaClient
+from config import CATEGORY_SEEDS
+from extraction.wikipedia_client import WikipediaClient
 
 
-LANGUAGE_CODE = "en"
+if len(sys.argv) < 2:
+    print("Usage: python scripts/extraction/test_category_extraction.py <language_code>")
+    print("Example: python scripts/extraction/test_category_extraction.py en")
+    sys.exit(1)
+
+
+LANGUAGE_CODE = sys.argv[1]
+
+if LANGUAGE_CODE not in CATEGORY_SEEDS:
+    print(f"No category seeds found for language: {LANGUAGE_CODE}")
+    sys.exit(1)
+
 
 BASE_DIR = os.path.abspath(
     os.path.join(os.path.dirname(__file__), "../..")
 )
 
-raw_data_dir = os.path.join(
+OUTPUT_DIR = os.path.join(
     BASE_DIR,
     "data",
     "raw",
     LANGUAGE_CODE
 )
 
-os.makedirs(raw_data_dir, exist_ok=True)
+os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-json_path = os.path.join(
-    raw_data_dir,
+OUTPUT_PATH = os.path.join(
+    OUTPUT_DIR,
     "computer_science_articles.json"
 )
 
@@ -36,34 +47,43 @@ client = WikipediaClient(LANGUAGE_CODE)
 
 all_articles = []
 
-for category in COMPUTER_SCIENCE_CATEGORIES:
-    print(f"\nProcessing {category}")
+for category in CATEGORY_SEEDS[LANGUAGE_CODE]:
+
+    print(f"\nExtracting category: {category}")
 
     articles = client.get_recursive_category_articles(
-        category,
+        category_name=category,
         max_depth=1,
         max_categories=20
     )
 
     all_articles.extend(articles)
 
-unique_articles = {
-    article["pageid"]: article
-    for article in all_articles
-}
 
-all_articles = list(unique_articles.values())
+unique_articles = {}
 
-with open(json_path, "w", encoding="utf-8") as file:
+for article in all_articles:
+    pageid = article.get("pageid")
+
+    if pageid:
+        unique_articles[pageid] = {
+            "pageid": pageid,
+            "title": article.get("title")
+        }
+
+
+final_articles = list(unique_articles.values())
+
+with open(OUTPUT_PATH, "w", encoding="utf-8") as file:
     json.dump(
-        all_articles,
+        final_articles,
         file,
         ensure_ascii=False,
         indent=2
     )
 
-print(f"\nTotal Unique Articles: {len(all_articles)}")
-print(f"Saved dataset to: {json_path}")
 
-for article in all_articles[:20]:
-    print(article["title"])
+print("\nExtraction completed.")
+print(f"Language: {LANGUAGE_CODE}")
+print(f"Unique articles: {len(final_articles)}")
+print(f"Saved to: {OUTPUT_PATH}")

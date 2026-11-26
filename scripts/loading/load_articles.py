@@ -12,11 +12,20 @@ BASE_DIR = os.path.abspath(
     os.path.join(os.path.dirname(__file__), "../..")
 )
 
+import sys
+
+if len(sys.argv) < 2:
+    print("Usage: python scripts/loading/load_articles.py <language_code>")
+    print("Example: python scripts/loading/load_articles.py en")
+    sys.exit(1)
+
+LANGUAGE_CODE = sys.argv[1]
+
 PROCESSED_DATA_PATH = os.path.join(
     BASE_DIR,
     "data",
     "processed",
-    "en_processed_articles.json"
+    f"{LANGUAGE_CODE}_processed_articles.json"
 )
 
 

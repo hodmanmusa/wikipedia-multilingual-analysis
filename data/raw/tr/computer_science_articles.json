@@ -1,0 +1,9598 @@
+[
+  {
+    "pageid": 1613,
+    "title": "Bilgisayar bilimi"
+  },
+  {
+    "pageid": 2198863,
+    "title": "Ayrıştırıcı (yazılım)"
+  },
+  {
+    "pageid": 1010715,
+    "title": "Bağlı liste"
+  },
+  {
+    "pageid": 1298289,
+    "title": "Bilgisayar bilimi felsefesi"
+  },
+  {
+    "pageid": 27509,
+    "title": "Bletchley Park"
+  },
+  {
+    "pageid": 27304,
+    "title": "Colossus bilgisayarı"
+  },
+  {
+    "pageid": 1150315,
+    "title": "Çokbiçimlilik"
+  },
+  {
+    "pageid": 158026,
+    "title": "Doğal dil üretme"
+  },
+  {
+    "pageid": 187419,
+    "title": "Döngü başına komut sayısı"
+  },
+  {
+    "pageid": 26949,
+    "title": "Enigma makinesi"
+  },
+  {
+    "pageid": 4682964,
+    "title": "Entscheidungsproblem"
+  },
+  {
+    "pageid": 12956,
+    "title": "Eşzamansız Aktarım Modu"
+  },
+  {
+    "pageid": 981084,
+    "title": "Bilişim etiği"
+  },
+  {
+    "pageid": 15252,
+    "title": "Douglas Hofstadter"
+  },
+  {
+    "pageid": 4674712,
+    "title": "INT 13H"
+  },
+  {
+    "pageid": 4512749,
+    "title": "İkili karar diyagramı"
+  },
+  {
+    "pageid": 1747765,
+    "title": "İnkâr edilebilen şifreleme"
+  },
+  {
+    "pageid": 112563,
+    "title": "İnsan merkezli bilişim"
+  },
+  {
+    "pageid": 1160995,
+    "title": "Kalıtım (programlama)"
+  },
+  {
+    "pageid": 763646,
+    "title": "Karnaugh haritası"
+  },
+  {
+    "pageid": 2864004,
+    "title": "Kodlama teorisi"
+  },
+  {
+    "pageid": 763640,
+    "title": "Konsensüs teoremi"
+  },
+  {
+    "pageid": 4468257,
+    "title": "Multimedya bilgi alma"
+  },
+  {
+    "pageid": 2655807,
+    "title": "OpenCV"
+  },
+  {
+    "pageid": 746836,
+    "title": "Öbek (veri yapısı)"
+  },
+  {
+    "pageid": 2198746,
+    "title": "Sayısal algoritmalar"
+  },
+  {
+    "pageid": 4491129,
+    "title": "Sıralama (bilgi erişim)"
+  },
+  {
+    "pageid": 2949184,
+    "title": "Telebulunma"
+  },
+  {
+    "pageid": 611163,
+    "title": "Teorik bilgisayar bilimi"
+  },
+  {
+    "pageid": 4493569,
+    "title": "Tür sistemi"
+  },
+  {
+    "pageid": 825291,
+    "title": "Type of service"
+  },
+  {
+    "pageid": 2199738,
+    "title": "Veritabanı dizini"
+  },
+  {
+    "pageid": 87864,
+    "title": "XSL"
+  },
+  {
+    "pageid": 4501507,
+    "title": "Yönlendirilmiş döngüsüz grafik"
+  },
+  {
+    "pageid": 4005618,
+    "title": "Zaman karmaşıklığı"
+  },
+  {
+    "pageid": 1089817,
+    "title": "Bilgisayar bilimci"
+  },
+  {
+    "pageid": 2885982,
+    "title": "Charlie Lee"
+  },
+  {
+    "pageid": 3067186,
+    "title": "David J. Malan"
+  },
+  {
+    "pageid": 1602609,
+    "title": "Irfan Škiljan"
+  },
+  {
+    "pageid": 1691960,
+    "title": "Nick Szabo"
+  },
+  {
+    "pageid": 4674361,
+    "title": "Prabhakar Raghavan"
+  },
+  {
+    "pageid": 2490236,
+    "title": "Şahin Albayrak"
+  },
+  {
+    "pageid": 4102874,
+    "title": "Yaratıcı bilişim"
+  },
+  {
+    "pageid": 1353750,
+    "title": "Anaçatı bilgisayar"
+  },
+  {
+    "pageid": 187316,
+    "title": "IBM 360"
+  },
+  {
+    "pageid": 3591949,
+    "title": "IBM anaçatı bilgisayarları"
+  },
+  {
+    "pageid": 3592282,
+    "title": "IBM Z"
+  },
+  {
+    "pageid": 4031679,
+    "title": "Bilgi filtreleme sistemi"
+  },
+  {
+    "pageid": 2834143,
+    "title": "Cybersyn Projesi"
+  },
+  {
+    "pageid": 4091479,
+    "title": "Diller arası bilgi erişimi"
+  },
+  {
+    "pageid": 4091427,
+    "title": "Kurumsal arama"
+  },
+  {
+    "pageid": 3293978,
+    "title": "Kütüphaneci"
+  },
+  {
+    "pageid": 4493224,
+    "title": "Liste"
+  },
+  {
+    "pageid": 1958745,
+    "title": "Ağ donanımı"
+  },
+  {
+    "pageid": 3597868,
+    "title": "Ağ simülasyonu"
+  },
+  {
+    "pageid": 3599195,
+    "title": "Ağ simülatörleri listesi"
+  },
+  {
+    "pageid": 4556102,
+    "title": "Dijital kartvizit"
+  },
+  {
+    "pageid": 889529,
+    "title": "Düğüm (bilgisayar ağları)"
+  },
+  {
+    "pageid": 1158326,
+    "title": "İndirme"
+  },
+  {
+    "pageid": 4462537,
+    "title": "Merkeziyetsiz özerk kuruluş"
+  },
+  {
+    "pageid": 3600782,
+    "title": "Ns (simülatör)"
+  },
+  {
+    "pageid": 3600784,
+    "title": "QualNet"
+  },
+  {
+    "pageid": 1510370,
+    "title": "Veri merkezi"
+  },
+  {
+    "pageid": 84248,
+    "title": "Yönlendirici"
+  },
+  {
+    "pageid": 2155850,
+    "title": "Yükleme"
+  },
+  {
+    "pageid": 2969844,
+    "title": "Zamanaşımı (bilgisayar)"
+  },
+  {
+    "pageid": 28329,
+    "title": "Bayt"
+  },
+  {
+    "pageid": 197607,
+    "title": "BIOS"
+  },
+  {
+    "pageid": 16928,
+    "title": "Bit (bilişim)"
+  },
+  {
+    "pageid": 88943,
+    "title": "Dots per inch"
+  },
+  {
+    "pageid": 18125,
+    "title": "Ekran kartı"
+  },
+  {
+    "pageid": 96532,
+    "title": "Eksabayt"
+  },
+  {
+    "pageid": 1441333,
+    "title": "GDDR"
+  },
+  {
+    "pageid": 692355,
+    "title": "Gibibayt"
+  },
+  {
+    "pageid": 28479,
+    "title": "Gigabayt"
+  },
+  {
+    "pageid": 2446555,
+    "title": "High Bandwidth Memory"
+  },
+  {
+    "pageid": 2993093,
+    "title": "İkili ön eki"
+  },
+  {
+    "pageid": 2537388,
+    "title": "Kelime (bilgisayar mimarisi)"
+  },
+  {
+    "pageid": 84943,
+    "title": "Kibibayt"
+  },
+  {
+    "pageid": 28478,
+    "title": "Kilobayt"
+  },
+  {
+    "pageid": 21643,
+    "title": "Megabayt"
+  },
+  {
+    "pageid": 830811,
+    "title": "Megabit"
+  },
+  {
+    "pageid": 2537381,
+    "title": "Oktet (bilişim)"
+  },
+  {
+    "pageid": 38135,
+    "title": "Petabayt"
+  },
+  {
+    "pageid": 28482,
+    "title": "Terabayt"
+  },
+  {
+    "pageid": 2970806,
+    "title": "Veri paketi"
+  },
+  {
+    "pageid": 360478,
+    "title": "Yottabayt"
+  },
+  {
+    "pageid": 496926,
+    "title": "Zettabayt"
+  },
+  {
+    "pageid": 1692290,
+    "title": "Bağ grameri"
+  },
+  {
+    "pageid": 2904149,
+    "title": "DALL-E"
+  },
+  {
+    "pageid": 28671,
+    "title": "Doğal dil işleme"
+  },
+  {
+    "pageid": 2400086,
+    "title": "Google Nöral Makine Çevirisi"
+  },
+  {
+    "pageid": 4441223,
+    "title": "Halüsinasyon (yapay zekâ)"
+  },
+  {
+    "pageid": 2199734,
+    "title": "Hesaplamalı dilbilim"
+  },
+  {
+    "pageid": 2206178,
+    "title": "Makine çevirisi"
+  },
+  {
+    "pageid": 1742251,
+    "title": "Metin madenciliği"
+  },
+  {
+    "pageid": 3415408,
+    "title": "Midjourney"
+  },
+  {
+    "pageid": 3336538,
+    "title": "N-gram"
+  },
+  {
+    "pageid": 3575708,
+    "title": "Nöral makine çevirisi"
+  },
+  {
+    "pageid": 4090815,
+    "title": "Otomatik özetleme"
+  },
+  {
+    "pageid": 166832,
+    "title": "Soundex"
+  },
+  {
+    "pageid": 1622180,
+    "title": "Tatoeba"
+  },
+  {
+    "pageid": 2645528,
+    "title": "Yapılandırılmamış veri"
+  },
+  {
+    "pageid": 506419,
+    "title": "Zeta dağılımı"
+  },
+  {
+    "pageid": 54221,
+    "title": "Biyoenformatik"
+  },
+  {
+    "pageid": 1152378,
+    "title": "Gen bulma"
+  },
+  {
+    "pageid": 3008350,
+    "title": "3D Slicer"
+  },
+  {
+    "pageid": 2641534,
+    "title": "Biopunk"
+  },
+  {
+    "pageid": 3219090,
+    "title": "Biyoenformatik dergileri listesi"
+  },
+  {
+    "pageid": 123381,
+    "title": "Biyoistatistik"
+  },
+  {
+    "pageid": 2379787,
+    "title": "Biyomimetik"
+  },
+  {
+    "pageid": 1138602,
+    "title": "Çoklu dizi hizalaması"
+  },
+  {
+    "pageid": 205894,
+    "title": "Diseases Database"
+  },
+  {
+    "pageid": 511052,
+    "title": "Dizi analizi"
+  },
+  {
+    "pageid": 1142457,
+    "title": "Dizi hizalaması"
+  },
+  {
+    "pageid": 453924,
+    "title": "DNA mikroçip"
+  },
+  {
+    "pageid": 90993,
+    "title": "EC numarası"
+  },
+  {
+    "pageid": 443816,
+    "title": "Folding@home"
+  },
+  {
+    "pageid": 2626958,
+    "title": "Foundational Model of Anatomy"
+  },
+  {
+    "pageid": 1791651,
+    "title": "Gen Ontolojisi"
+  },
+  {
+    "pageid": 2644247,
+    "title": "Hesaplamalı biyoloji"
+  },
+  {
+    "pageid": 2521585,
+    "title": "I-TASSER"
+  },
+  {
+    "pageid": 20068,
+    "title": "İnsan Genom Projesi"
+  },
+  {
+    "pageid": 2819345,
+    "title": "Kütle spektrometrisi veri formatı"
+  },
+  {
+    "pageid": 551061,
+    "title": "Medical Subject Headings"
+  },
+  {
+    "pageid": 2521945,
+    "title": "Moleküler modelleme"
+  },
+  {
+    "pageid": 428985,
+    "title": "National Center for Biotechnology Information"
+  },
+  {
+    "pageid": 2553508,
+    "title": "Nöroinformatik"
+  },
+  {
+    "pageid": 548271,
+    "title": "Oligomer"
+  },
+  {
+    "pageid": 2819017,
+    "title": "Peptid kütle parmak izi"
+  },
+  {
+    "pageid": 4404656,
+    "title": "Pfam"
+  },
+  {
+    "pageid": 1537117,
+    "title": "Phi katsayısı"
+  },
+  {
+    "pageid": 3584092,
+    "title": "Protein Data Bank"
+  },
+  {
+    "pageid": 465779,
+    "title": "SCOP"
+  },
+  {
+    "pageid": 4437104,
+    "title": "Sentetik biyoloji"
+  },
+  {
+    "pageid": 1679145,
+    "title": "Sistem biyolojisi"
+  },
+  {
+    "pageid": 4403959,
+    "title": "UniProt"
+  },
+  {
+    "pageid": 2521608,
+    "title": "Yanaştırma (moleküler)"
+  },
+  {
+    "pageid": 3573957,
+    "title": "Zenobiyoloji"
+  },
+  {
+    "pageid": 3860665,
+    "title": "Enigma (film, 2001)"
+  },
+  {
+    "pageid": 1812871,
+    "title": "Enigma (film, 2014)"
+  },
+  {
+    "pageid": 1430349,
+    "title": "Enigma şifrelemesinin analizi"
+  },
+  {
+    "pageid": 2629012,
+    "title": "Matapan Burnu Muharebesi"
+  },
+  {
+    "pageid": 517375,
+    "title": "Sonsuz Döngü (oyun)"
+  },
+  {
+    "pageid": 2630599,
+    "title": "Ultra"
+  },
+  {
+    "pageid": 216127,
+    "title": "Çoklu ortam"
+  },
+  {
+    "pageid": 2651685,
+    "title": "Dijital medya oynatıcı"
+  },
+  {
+    "pageid": 2606595,
+    "title": "Gerçek zamanlı iletişim"
+  },
+  {
+    "pageid": 2781481,
+    "title": "HTPC"
+  },
+  {
+    "pageid": 2303081,
+    "title": "HTTP Live Streaming"
+  },
+  {
+    "pageid": 180983,
+    "title": "Mobil medya"
+  },
+  {
+    "pageid": 1661438,
+    "title": "Smart TV"
+  },
+  {
+    "pageid": 3542305,
+    "title": "Spoon Radio"
+  },
+  {
+    "pageid": 4091404,
+    "title": "Video arama motoru"
+  },
+  {
+    "pageid": 98207,
+    "title": "İş parçacığı"
+  },
+  {
+    "pageid": 2608498,
+    "title": "Blok diyagram"
+  },
+  {
+    "pageid": 2242731,
+    "title": "Sorgulama dilleri"
+  },
+  {
+    "pageid": 69703,
+    "title": "Yorumlanan programlama dili"
+  },
+  {
+    "pageid": 1395944,
+    "title": "Apertium"
+  },
+  {
+    "pageid": 2141118,
+    "title": "Kelime çantası modeli"
+  },
+  {
+    "pageid": 4090497,
+    "title": "Belge sınıflandırma"
+  },
+  {
+    "pageid": 4466925,
+    "title": "Belge-terim matrisi"
+  },
+  {
+    "pageid": 3610788,
+    "title": "Büyük dil modeli"
+  },
+  {
+    "pageid": 3480839,
+    "title": "ChatGPT"
+  },
+  {
+    "pageid": 1482442,
+    "title": "Dilbilgisi denetleyicisi"
+  },
+  {
+    "pageid": 2397817,
+    "title": "Doğal dil"
+  },
+  {
+    "pageid": 4479071,
+    "title": "Erişim destekli üretim"
+  },
+  {
+    "pageid": 3520861,
+    "title": "GPT-4"
+  },
+  {
+    "pageid": 4556697,
+    "title": "GPT-5"
+  },
+  {
+    "pageid": 1205821,
+    "title": "İstatistiksel makine çevirisi"
+  },
+  {
+    "pageid": 3593369,
+    "title": "LSI"
+  },
+  {
+    "pageid": 4496391,
+    "title": "Metinden video oluşturma modeli"
+  },
+  {
+    "pageid": 1397445,
+    "title": "Modular Audio Recognition Framework"
+  },
+  {
+    "pageid": 1741541,
+    "title": "NetBase Solutions, Inc."
+  },
+  {
+    "pageid": 1690911,
+    "title": "Örnek tabanlı makine çevirisi"
+  },
+  {
+    "pageid": 4503608,
+    "title": "Question answering"
+  },
+  {
+    "pageid": 1570177,
+    "title": "Siri"
+  },
+  {
+    "pageid": 3418255,
+    "title": "Sufle mühendisliği"
+  },
+  {
+    "pageid": 2286311,
+    "title": "T9"
+  },
+  {
+    "pageid": 4419357,
+    "title": "Bilgisayar bilimi ve mühendisliği"
+  },
+  {
+    "pageid": 1616,
+    "title": "Bilişim"
+  },
+  {
+    "pageid": 2181645,
+    "title": "École des technologies numériques appliquées"
+  },
+  {
+    "pageid": 3599264,
+    "title": "Packet Tracer"
+  },
+  {
+    "pageid": 4530610,
+    "title": "Thonny"
+  },
+  {
+    "pageid": 1626747,
+    "title": "Bilgisayar grafikleri"
+  },
+  {
+    "pageid": 2606370,
+    "title": "2 boyutlu bilgisayar grafikleri"
+  },
+  {
+    "pageid": 1692084,
+    "title": "Bézier eğrisi"
+  },
+  {
+    "pageid": 628635,
+    "title": "CUDA"
+  },
+  {
+    "pageid": 2329679,
+    "title": "Çerçeve arabelleği"
+  },
+  {
+    "pageid": 2527794,
+    "title": "Deepfake"
+  },
+  {
+    "pageid": 337134,
+    "title": "Digital Differential Analyzer"
+  },
+  {
+    "pageid": 2546281,
+    "title": "Dönüşüm matrisi"
+  },
+  {
+    "pageid": 1454282,
+    "title": "EGL"
+  },
+  {
+    "pageid": 2779385,
+    "title": "Fizeksel tabanlı işleme"
+  },
+  {
+    "pageid": 2457992,
+    "title": "Gece modu"
+  },
+  {
+    "pageid": 3202348,
+    "title": "Gouraud gölgelendirme"
+  },
+  {
+    "pageid": 2304420,
+    "title": "Gölgelendirici"
+  },
+  {
+    "pageid": 3611689,
+    "title": "Görsel gradyan"
+  },
+  {
+    "pageid": 249339,
+    "title": "Görüntü"
+  },
+  {
+    "pageid": 437813,
+    "title": "Grafik"
+  },
+  {
+    "pageid": 3164258,
+    "title": "Halkasal bozulma"
+  },
+  {
+    "pageid": 207078,
+    "title": "HDR"
+  },
+  {
+    "pageid": 3500117,
+    "title": "Iraklık açısı eşleme"
+  },
+  {
+    "pageid": 337743,
+    "title": "İşleme"
+  },
+  {
+    "pageid": 1454281,
+    "title": "Khronos Group"
+  },
+  {
+    "pageid": 2511483,
+    "title": "Küçük resim"
+  },
+  {
+    "pageid": 2720654,
+    "title": "Nokta bulutu"
+  },
+  {
+    "pageid": 390607,
+    "title": "Open Inventor"
+  },
+  {
+    "pageid": 1454285,
+    "title": "OpenCL"
+  },
+  {
+    "pageid": 1454284,
+    "title": "OpenGL SC"
+  },
+  {
+    "pageid": 3202338,
+    "title": "PHIGS"
+  },
+  {
+    "pageid": 25345,
+    "title": "Phong yansıma modeli"
+  },
+  {
+    "pageid": 35043,
+    "title": "Piksel"
+  },
+  {
+    "pageid": 2196445,
+    "title": "Prosedürel içerik üretimi"
+  },
+  {
+    "pageid": 2466763,
+    "title": "Raster grafik"
+  },
+  {
+    "pageid": 2475188,
+    "title": "Raster tarama"
+  },
+  {
+    "pageid": 4490692,
+    "title": "Rasterleştirme"
+  },
+  {
+    "pageid": 2608371,
+    "title": "Renk derinliği"
+  },
+  {
+    "pageid": 2720862,
+    "title": "Stanford bunny"
+  },
+  {
+    "pageid": 2887634,
+    "title": "T pozu"
+  },
+  {
+    "pageid": 2881398,
+    "title": "Toplanmış alan tablosu"
+  },
+  {
+    "pageid": 2572789,
+    "title": "Videoteks"
+  },
+  {
+    "pageid": 1454283,
+    "title": "WebGL"
+  },
+  {
+    "pageid": 239449,
+    "title": "Bilgisayar güvenliği"
+  },
+  {
+    "pageid": 2330739,
+    "title": "Son kullanıcı güvenliği"
+  },
+  {
+    "pageid": 136846,
+    "title": "Arabellek aşımı"
+  },
+  {
+    "pageid": 2226240,
+    "title": "Beyaz liste"
+  },
+  {
+    "pageid": 2323434,
+    "title": "Donanım Truva atı"
+  },
+  {
+    "pageid": 4439230,
+    "title": "E-posta adresi toplama"
+  },
+  {
+    "pageid": 2127781,
+    "title": "Ettercap"
+  },
+  {
+    "pageid": 1460640,
+    "title": "Flame (malware)"
+  },
+  {
+    "pageid": 1620039,
+    "title": "Fuzzing"
+  },
+  {
+    "pageid": 2868174,
+    "title": "Geçiş Kontrol Sistemi"
+  },
+  {
+    "pageid": 1287900,
+    "title": "Gutmann metodu"
+  },
+  {
+    "pageid": 2397687,
+    "title": "Güvenli kodlama"
+  },
+  {
+    "pageid": 40130,
+    "title": "Güvenlik duvarı"
+  },
+  {
+    "pageid": 2985587,
+    "title": "Güvenlik teknik uygulama rehberi"
+  },
+  {
+    "pageid": 2945882,
+    "title": "Hack aracı"
+  },
+  {
+    "pageid": 2568458,
+    "title": "HTTP Katı Taşıma Güvenliği"
+  },
+  {
+    "pageid": 1612190,
+    "title": "HTTP tünelleme"
+  },
+  {
+    "pageid": 2778300,
+    "title": "Intel Management Engine"
+  },
+  {
+    "pageid": 2094308,
+    "title": "İki faktörlü kimlik doğrulama"
+  },
+  {
+    "pageid": 2917284,
+    "title": "İnternet sızıntısı"
+  },
+  {
+    "pageid": 74731,
+    "title": "Kevin Mitnick"
+  },
+  {
+    "pageid": 2228251,
+    "title": "Kimlik yönetimi"
+  },
+  {
+    "pageid": 2228250,
+    "title": "Meydan okuma karşılık verme temelli kimlik doğrulama"
+  },
+  {
+    "pageid": 2139875,
+    "title": "Microsoft Security Essentials"
+  },
+  {
+    "pageid": 1914994,
+    "title": "Mobil güvenlik"
+  },
+  {
+    "pageid": 590862,
+    "title": "OpenID"
+  },
+  {
+    "pageid": 4214054,
+    "title": "Ödeme Kartı Sektörü Veri Güvenliği Standardı (PCI DSS)"
+  },
+  {
+    "pageid": 215979,
+    "title": "Parola"
+  },
+  {
+    "pageid": 318988,
+    "title": "Port knocking"
+  },
+  {
+    "pageid": 2879982,
+    "title": "Sanal seks kaçakçılığı"
+  },
+  {
+    "pageid": 2212047,
+    "title": "Sıfır-gün"
+  },
+  {
+    "pageid": 2385782,
+    "title": "Sızma testi"
+  },
+  {
+    "pageid": 2294495,
+    "title": "Siber egemenlik"
+  },
+  {
+    "pageid": 4439936,
+    "title": "Siber güvenlik mühendisliği"
+  },
+  {
+    "pageid": 1691265,
+    "title": "Siber savaş"
+  },
+  {
+    "pageid": 2322515,
+    "title": "Spectre (güvenlik açığı)"
+  },
+  {
+    "pageid": 1691581,
+    "title": "Stuxnet"
+  },
+  {
+    "pageid": 166933,
+    "title": "Suskunluk sarmalı"
+  },
+  {
+    "pageid": 1447347,
+    "title": "SYN cookies"
+  },
+  {
+    "pageid": 1442527,
+    "title": "SYN saldırısı"
+  },
+  {
+    "pageid": 368145,
+    "title": "Tersine mühendislik"
+  },
+  {
+    "pageid": 1609218,
+    "title": "Tünel protokolü"
+  },
+  {
+    "pageid": 1817321,
+    "title": "USCYBERCOM"
+  },
+  {
+    "pageid": 2227531,
+    "title": "Uygulama katmanı güvenlik duvarı"
+  },
+  {
+    "pageid": 2401727,
+    "title": "VPN engelleme"
+  },
+  {
+    "pageid": 4214008,
+    "title": "Zero trust"
+  },
+  {
+    "pageid": 190582,
+    "title": "HTTP durum kodları"
+  },
+  {
+    "pageid": 1475997,
+    "title": "Hata bulma ve düzeltme"
+  },
+  {
+    "pageid": 2227204,
+    "title": "Glitch"
+  },
+  {
+    "pageid": 3171718,
+    "title": "Glitch sanatı"
+  },
+  {
+    "pageid": 190581,
+    "title": "HTTP 404"
+  },
+  {
+    "pageid": 3455178,
+    "title": "Kernel panic"
+  },
+  {
+    "pageid": 23338,
+    "title": "Kütük (bilişim)"
+  },
+  {
+    "pageid": 16084,
+    "title": "Mavi ekran"
+  },
+  {
+    "pageid": 3424404,
+    "title": "Ölüm ekranı"
+  },
+  {
+    "pageid": 3547278,
+    "title": "Ölümcül özel durum hatası"
+  },
+  {
+    "pageid": 4648682,
+    "title": "Sıfıra bölme"
+  },
+  {
+    "pageid": 2614085,
+    "title": "Sıfırın sıfırıncı kuvveti"
+  },
+  {
+    "pageid": 3416252,
+    "title": "Siyah Ekran Hatası"
+  },
+  {
+    "pageid": 1145966,
+    "title": "Başvuru çizelgesi"
+  },
+  {
+    "pageid": 804397,
+    "title": "Dinamik dizi"
+  },
+  {
+    "pageid": 575220,
+    "title": "Dizi (veri yapısı)"
+  },
+  {
+    "pageid": 4502087,
+    "title": "Gönderi listesi"
+  },
+  {
+    "pageid": 186192,
+    "title": "Sıralı erişim"
+  },
+  {
+    "pageid": 4471985,
+    "title": "Sorgu optimizasyonu"
+  },
+  {
+    "pageid": 787854,
+    "title": "Veri sözlüğü"
+  },
+  {
+    "pageid": 746834,
+    "title": "Veri yapıları listesi"
+  },
+  {
+    "pageid": 2348468,
+    "title": "Ağaç (veri yapısı)"
+  },
+  {
+    "pageid": 2881346,
+    "title": "Dendrogram"
+  },
+  {
+    "pageid": 989811,
+    "title": "Düğüm (bilgisayar bilimleri)"
+  },
+  {
+    "pageid": 809617,
+    "title": "Filogenetik ağacı"
+  },
+  {
+    "pageid": 2288361,
+    "title": "Konuşma ağacı"
+  },
+  {
+    "pageid": 379014,
+    "title": "Koru"
+  },
+  {
+    "pageid": 2323311,
+    "title": "Merkle ağacı"
+  },
+  {
+    "pageid": 2720846,
+    "title": "Octree"
+  },
+  {
+    "pageid": 1773370,
+    "title": "Jeodezi ızgarası"
+  },
+  {
+    "pageid": 1777927,
+    "title": "Üçgenlenmiş düzensiz ağ"
+  },
+  {
+    "pageid": 2626319,
+    "title": "Gökkuşağı tablosu"
+  },
+  {
+    "pageid": 1211779,
+    "title": "Hash tablosu"
+  },
+  {
+    "pageid": 1031982,
+    "title": "3SAT-KLIK indirgemesi"
+  },
+  {
+    "pageid": 1145541,
+    "title": "Algoritma analizi"
+  },
+  {
+    "pageid": 1032731,
+    "title": "Alt küme toplamı problemi"
+  },
+  {
+    "pageid": 13469,
+    "title": "Büyük O gösterimi"
+  },
+  {
+    "pageid": 1029863,
+    "title": "Cook-Levin teoremi"
+  },
+  {
+    "pageid": 56120,
+    "title": "Çokterimli zamanda indirgeme"
+  },
+  {
+    "pageid": 1031463,
+    "title": "Hamilton yolu"
+  },
+  {
+    "pageid": 986632,
+    "title": "Karmaşıklık"
+  },
+  {
+    "pageid": 4668691,
+    "title": "Kuantum hesaplama"
+  },
+  {
+    "pageid": 50679,
+    "title": "Lineer zaman"
+  },
+  {
+    "pageid": 51213,
+    "title": "Logaritmik zaman"
+  },
+  {
+    "pageid": 54183,
+    "title": "NP (karmaşıklık)"
+  },
+  {
+    "pageid": 5375,
+    "title": "P ile NP arasındaki ilişki"
+  },
+  {
+    "pageid": 50667,
+    "title": "Polinomsal zaman"
+  },
+  {
+    "pageid": 1032777,
+    "title": "Post Karşılık Problemi"
+  },
+  {
+    "pageid": 50680,
+    "title": "Sabit zaman"
+  },
+  {
+    "pageid": 1032194,
+    "title": "TQBF Problemi"
+  },
+  {
+    "pageid": 70352,
+    "title": "Üstel zaman"
+  },
+  {
+    "pageid": 1557010,
+    "title": "Büyük veri"
+  },
+  {
+    "pageid": 2298029,
+    "title": "İletişim karmaşıklığı"
+  },
+  {
+    "pageid": 6180,
+    "title": "Yapay zekâ"
+  },
+  {
+    "pageid": 4674976,
+    "title": "Açıklanabilir yapay zekâ"
+  },
+  {
+    "pageid": 2111391,
+    "title": "AI Challenge"
+  },
+  {
+    "pageid": 3348820,
+    "title": "Akıl yürütme psikolojisi"
+  },
+  {
+    "pageid": 4260386,
+    "title": "Aktivasyon fonksiyonu"
+  },
+  {
+    "pageid": 4661492,
+    "title": "Algoritmik önyargı"
+  },
+  {
+    "pageid": 4229975,
+    "title": "AlphaFold"
+  },
+  {
+    "pageid": 4234431,
+    "title": "AlphaGeometry"
+  },
+  {
+    "pageid": 2066243,
+    "title": "AlphaGo"
+  },
+  {
+    "pageid": 3527867,
+    "title": "Ateşböceği algoritması"
+  },
+  {
+    "pageid": 2123884,
+    "title": "Bayes ağı"
+  },
+  {
+    "pageid": 349356,
+    "title": "Bilgi-tabanlı sistem"
+  },
+  {
+    "pageid": 2985159,
+    "title": "Bilgisayarlı görü"
+  },
+  {
+    "pageid": 27457,
+    "title": "CAPTCHA"
+  },
+  {
+    "pageid": 2719312,
+    "title": "Celia (yazılım)"
+  },
+  {
+    "pageid": 4102259,
+    "title": "Claude (dil modeli)"
+  },
+  {
+    "pageid": 2989115,
+    "title": "DeepDream"
+  },
+  {
+    "pageid": 4435961,
+    "title": "DeepSeek"
+  },
+  {
+    "pageid": 4228171,
+    "title": "Figure AI"
+  },
+  {
+    "pageid": 4663843,
+    "title": "Fizik bilgilendirilmiş sinir ağları"
+  },
+  {
+    "pageid": 4246186,
+    "title": "G42 (şirket)"
+  },
+  {
+    "pageid": 3005124,
+    "title": "Genel oyun oynama"
+  },
+  {
+    "pageid": 3520902,
+    "title": "GitHub Copilot"
+  },
+  {
+    "pageid": 4660512,
+    "title": "Google AI Bakışı"
+  },
+  {
+    "pageid": 4629380,
+    "title": "Google AI Modu"
+  },
+  {
+    "pageid": 1150548,
+    "title": "Grafik işlem birimi"
+  },
+  {
+    "pageid": 3584381,
+    "title": "Hi! PARIS"
+  },
+  {
+    "pageid": 3697144,
+    "title": "Hibrit akıllı sistem"
+  },
+  {
+    "pageid": 3597527,
+    "title": "IBM Watsonx"
+  },
+  {
+    "pageid": 4234741,
+    "title": "Ideogram (yapay zekâ platformu)"
+  },
+  {
+    "pageid": 844146,
+    "title": "IP kamera"
+  },
+  {
+    "pageid": 3397777,
+    "title": "Isomorphic Labs"
+  },
+  {
+    "pageid": 4044910,
+    "title": "LangChain"
+  },
+  {
+    "pageid": 27107,
+    "title": "Loebner Ödülleri"
+  },
+  {
+    "pageid": 2722095,
+    "title": "Maluuba"
+  },
+  {
+    "pageid": 3483358,
+    "title": "Metinden görsel oluşturma modeli"
+  },
+  {
+    "pageid": 3660692,
+    "title": "Mistral AI"
+  },
+  {
+    "pageid": 2721738,
+    "title": "Mycroft (yazılım)"
+  },
+  {
+    "pageid": 4472446,
+    "title": "Nöro-sembolik yapay zekâ"
+  },
+  {
+    "pageid": 2179770,
+    "title": "Otomatikleştirilmiş muhakeme"
+  },
+  {
+    "pageid": 306159,
+    "title": "Örüntü tanıma"
+  },
+  {
+    "pageid": 3194677,
+    "title": "Rasyonel ajan"
+  },
+  {
+    "pageid": 1291233,
+    "title": "ReCAPTCHA"
+  },
+  {
+    "pageid": 2455207,
+    "title": "S Voice"
+  },
+  {
+    "pageid": 2984959,
+    "title": "Sembolik yapay zekâ"
+  },
+  {
+    "pageid": 4507945,
+    "title": "Software agent"
+  },
+  {
+    "pageid": 745999,
+    "title": "Tekinsiz vadi"
+  },
+  {
+    "pageid": 1719042,
+    "title": "Teknolojik tekillik"
+  },
+  {
+    "pageid": 1744345,
+    "title": "Toplu zekâ"
+  },
+  {
+    "pageid": 4496627,
+    "title": "Transformer (derin öğrenme mimarisi)"
+  },
+  {
+    "pageid": 2108978,
+    "title": "Tümevarımlı mantık programlama"
+  },
+  {
+    "pageid": 28514,
+    "title": "Uzman sistemler"
+  },
+  {
+    "pageid": 3005966,
+    "title": "Video gözetimi için yapay zekâ"
+  },
+  {
+    "pageid": 2722353,
+    "title": "Voice Mate"
+  },
+  {
+    "pageid": 1205747,
+    "title": "Watson (bilgisayar)"
+  },
+  {
+    "pageid": 3633526,
+    "title": "XAI (şirket)"
+  },
+  {
+    "pageid": 2505447,
+    "title": "Yapay bilinç"
+  },
+  {
+    "pageid": 2387338,
+    "title": "Yapay genel zekâ"
+  },
+  {
+    "pageid": 4530270,
+    "title": "Yapay zekâ alanında ilerleme"
+  },
+  {
+    "pageid": 3712128,
+    "title": "Yapay zekâ güvenliği"
+  },
+  {
+    "pageid": 3374479,
+    "title": "Yapay zekâ mühendisliği"
+  },
+  {
+    "pageid": 3702682,
+    "title": "Yapay zekâ patlaması"
+  },
+  {
+    "pageid": 4532485,
+    "title": "Yapay zekâ silahlanma yarışı"
+  },
+  {
+    "pageid": 4105778,
+    "title": "Yapay Zekâ Yasası"
+  },
+  {
+    "pageid": 1928105,
+    "title": "Yapay zekâya yönelik programlama dilleri listesi"
+  },
+  {
+    "pageid": 3152823,
+    "title": "Yinelemeli sinir ağı"
+  },
+  {
+    "pageid": 4468823,
+    "title": "Andrew Barto"
+  },
+  {
+    "pageid": 1349545,
+    "title": "Rollo Carpenter"
+  },
+  {
+    "pageid": 2395783,
+    "title": "Catherine G. Wolf"
+  },
+  {
+    "pageid": 2301320,
+    "title": "Edward Feigenbaum"
+  },
+  {
+    "pageid": 4208701,
+    "title": "François Chollet"
+  },
+  {
+    "pageid": 2990671,
+    "title": "Ian Goodfellow"
+  },
+  {
+    "pageid": 4239957,
+    "title": "Ilya Sutskever"
+  },
+  {
+    "pageid": 3623000,
+    "title": "JCR Licklider"
+  },
+  {
+    "pageid": 172582,
+    "title": "John Henry Holland"
+  },
+  {
+    "pageid": 4368371,
+    "title": "John M. Jumper"
+  },
+  {
+    "pageid": 962663,
+    "title": "John Searle"
+  },
+  {
+    "pageid": 2297236,
+    "title": "Judea Pearl"
+  },
+  {
+    "pageid": 2621406,
+    "title": "Kevin Leyton-Brown"
+  },
+  {
+    "pageid": 1627710,
+    "title": "Daphne Koller"
+  },
+  {
+    "pageid": 210920,
+    "title": "Ray Kurzweil"
+  },
+  {
+    "pageid": 3503405,
+    "title": "Lex Fridman"
+  },
+  {
+    "pageid": 3516205,
+    "title": "Margaret Boden"
+  },
+  {
+    "pageid": 3535,
+    "title": "John McCarthy (bilgisayar bilimci)"
+  },
+  {
+    "pageid": 1592778,
+    "title": "Andrew Ng"
+  },
+  {
+    "pageid": 2303293,
+    "title": "Raj Reddy"
+  },
+  {
+    "pageid": 3483284,
+    "title": "Sarit Kraus"
+  },
+  {
+    "pageid": 1928802,
+    "title": "Stephen Wolfram"
+  },
+  {
+    "pageid": 7167,
+    "title": "Alan Turing"
+  },
+  {
+    "pageid": 1432476,
+    "title": "David Waltz"
+  },
+  {
+    "pageid": 4257281,
+    "title": "Wojciech Zaremba"
+  },
+  {
+    "pageid": 37477,
+    "title": "Lütfi Zade"
+  },
+  {
+    "pageid": 3712729,
+    "title": "Açık kaynaklı yapay zekâ"
+  },
+  {
+    "pageid": 2757695,
+    "title": "GPT-3"
+  },
+  {
+    "pageid": 4496040,
+    "title": "GPT-J"
+  },
+  {
+    "pageid": 4222975,
+    "title": "Hugging Face"
+  },
+  {
+    "pageid": 2967454,
+    "title": "OpenCog"
+  },
+  {
+    "pageid": 4493826,
+    "title": "Qwen"
+  },
+  {
+    "pageid": 1437871,
+    "title": "Arama algoritması"
+  },
+  {
+    "pageid": 3313093,
+    "title": "A* arama algoritması"
+  },
+  {
+    "pageid": 2346442,
+    "title": "Derin öncelikli arama"
+  },
+  {
+    "pageid": 960179,
+    "title": "Dizi arama algoritması"
+  },
+  {
+    "pageid": 28405,
+    "title": "İkili arama algoritması"
+  },
+  {
+    "pageid": 1608107,
+    "title": "Karma işlevi"
+  },
+  {
+    "pageid": 1950164,
+    "title": "Mobilegeddon"
+  },
+  {
+    "pageid": 535384,
+    "title": "Sezgisel algoritma"
+  },
+  {
+    "pageid": 2313673,
+    "title": "Sığ öncelikli arama"
+  },
+  {
+    "pageid": 1144669,
+    "title": "Tanrının algoritması"
+  },
+  {
+    "pageid": 2984765,
+    "title": "Tepe Tırmanma Algoritması"
+  },
+  {
+    "pageid": 4466905,
+    "title": "Ters indeks"
+  },
+  {
+    "pageid": 352646,
+    "title": "Bilgi mühendisi"
+  },
+  {
+    "pageid": 2390662,
+    "title": "Ontoloji (bilgi bilimi)"
+  },
+  {
+    "pageid": 3345998,
+    "title": "Bilgi temsili ve akıl yürütme"
+  },
+  {
+    "pageid": 3529080,
+    "title": "E-hizmetler"
+  },
+  {
+    "pageid": 260740,
+    "title": "Kaynak Tanımlama Çerçevesi"
+  },
+  {
+    "pageid": 3576338,
+    "title": "M-devlet"
+  },
+  {
+    "pageid": 3594212,
+    "title": "Model"
+  },
+  {
+    "pageid": 134967,
+    "title": "Modelleme"
+  },
+  {
+    "pageid": 1862312,
+    "title": "Üstveri"
+  },
+  {
+    "pageid": 2529338,
+    "title": "Evrişimli sinir ağları"
+  },
+  {
+    "pageid": 3013384,
+    "title": "Görüntü momenti"
+  },
+  {
+    "pageid": 3007011,
+    "title": "Rastgele yürüten algoritması"
+  },
+  {
+    "pageid": 1715647,
+    "title": "Sayısal görüntü işleme"
+  },
+  {
+    "pageid": 1362403,
+    "title": "Evrimsel algoritma"
+  },
+  {
+    "pageid": 1360553,
+    "title": "Evrim stratejisi"
+  },
+  {
+    "pageid": 1327086,
+    "title": "Evrimsel dinamikler"
+  },
+  {
+    "pageid": 2251731,
+    "title": "Karınca kolonisi optimizasyon algoritması"
+  },
+  {
+    "pageid": 3017426,
+    "title": "Acı riskleri"
+  },
+  {
+    "pageid": 2920656,
+    "title": "Bağlantısallık"
+  },
+  {
+    "pageid": 2866159,
+    "title": "Bağlaşımcılık teorisi"
+  },
+  {
+    "pageid": 2786807,
+    "title": "Bedenlenmiş Biliş"
+  },
+  {
+    "pageid": 2782819,
+    "title": "Çince odası"
+  },
+  {
+    "pageid": 2782888,
+    "title": "Dartmouth Konferansı"
+  },
+  {
+    "pageid": 2897544,
+    "title": "Dataizm"
+  },
+  {
+    "pageid": 3066457,
+    "title": "Enformasyon felsefesi"
+  },
+  {
+    "pageid": 3751107,
+    "title": "Etkili ivmecilik"
+  },
+  {
+    "pageid": 2782816,
+    "title": "İşlemsel zihin teorisi"
+  },
+  {
+    "pageid": 3092291,
+    "title": "Out of Control (Kevin Kelly kitabı)"
+  },
+  {
+    "pageid": 3697132,
+    "title": "Tekillikçilik"
+  },
+  {
+    "pageid": 4002000,
+    "title": "Yapay hayal gücü"
+  },
+  {
+    "pageid": 2604233,
+    "title": "Yapay zekâ etiği"
+  },
+  {
+    "pageid": 3000790,
+    "title": "Yapay zekâ etkisi"
+  },
+  {
+    "pageid": 3066811,
+    "title": "Yapay zekâ felsefesi"
+  },
+  {
+    "pageid": 2325204,
+    "title": ".hack"
+  },
+  {
+    "pageid": 956549,
+    "title": "Av (roman)"
+  },
+  {
+    "pageid": 278588,
+    "title": "Bargaining"
+  },
+  {
+    "pageid": 396541,
+    "title": "Bin Yılın Sporu"
+  },
+  {
+    "pageid": 3329668,
+    "title": "Blame!"
+  },
+  {
+    "pageid": 126019,
+    "title": "Chobits"
+  },
+  {
+    "pageid": 2336500,
+    "title": "Digimon Universe: Appli Monsters"
+  },
+  {
+    "pageid": 2348232,
+    "title": "Doki Doki Literature Club!"
+  },
+  {
+    "pageid": 3634836,
+    "title": "İnanılmaz Dijital Sirk"
+  },
+  {
+    "pageid": 3342085,
+    "title": "Kingdom Hearts 358/2 Days"
+  },
+  {
+    "pageid": 3337323,
+    "title": "Kingdom Hearts Coded"
+  },
+  {
+    "pageid": 3502675,
+    "title": "Pokémon Filmi: Seni Seçtim!"
+  },
+  {
+    "pageid": 3502335,
+    "title": "Pokémon: Giratina ve Gökyüzü Savaşçısı"
+  },
+  {
+    "pageid": 26305,
+    "title": "R.U.R."
+  },
+  {
+    "pageid": 3227722,
+    "title": "Serial Experiments Lain"
+  },
+  {
+    "pageid": 1749633,
+    "title": "Sword Art Online"
+  },
+  {
+    "pageid": 2230520,
+    "title": "The Talos Principle"
+  },
+  {
+    "pageid": 94911,
+    "title": "Total Annihilation"
+  },
+  {
+    "pageid": 3281899,
+    "title": "Yu-Gi-Oh! VRAINS"
+  },
+  {
+    "pageid": 3847108,
+    "title": "Mila (araştırma enstitüsü)"
+  },
+  {
+    "pageid": 960753,
+    "title": "Makine öğrenimi"
+  },
+  {
+    "pageid": 2464651,
+    "title": "Aşırı öğrenme"
+  },
+  {
+    "pageid": 2446307,
+    "title": "Beklenti maksimizasyonu"
+  },
+  {
+    "pageid": 3591220,
+    "title": "Biçimsel kavram çözümlemesi"
+  },
+  {
+    "pageid": 2295158,
+    "title": "Bing Öngörüler"
+  },
+  {
+    "pageid": 2733027,
+    "title": "Boyut indirgeme"
+  },
+  {
+    "pageid": 2579152,
+    "title": "Common Voice"
+  },
+  {
+    "pageid": 2463880,
+    "title": "Çapraz doğrulama (istatistik)"
+  },
+  {
+    "pageid": 2984955,
+    "title": "Çoklu örnekle öğrenme"
+  },
+  {
+    "pageid": 2204838,
+    "title": "Destek vektör makinesi"
+  },
+  {
+    "pageid": 2449655,
+    "title": "Enbüyük olabilirlik kestirimi"
+  },
+  {
+    "pageid": 2446312,
+    "title": "Gizli değişken"
+  },
+  {
+    "pageid": 1815312,
+    "title": "Gözetimli öğrenme"
+  },
+  {
+    "pageid": 2241459,
+    "title": "İstatistiki sınıflandırma"
+  },
+  {
+    "pageid": 2060292,
+    "title": "İşbirlikçi filtreleme"
+  },
+  {
+    "pageid": 1956718,
+    "title": "K-means kümeleme"
+  },
+  {
+    "pageid": 2241469,
+    "title": "Kümeleme analizi"
+  },
+  {
+    "pageid": 3734211,
+    "title": "Otomatik makine öğrenimi"
+  },
+  {
+    "pageid": 2096299,
+    "title": "Öznitelik (makine öğrenmesi)"
+  },
+  {
+    "pageid": 2079723,
+    "title": "Öznitelik çıkarımı"
+  },
+  {
+    "pageid": 2529434,
+    "title": "Rastgele orman"
+  },
+  {
+    "pageid": 25902,
+    "title": "Sentaktik örüntü analizi"
+  },
+  {
+    "pageid": 2981464,
+    "title": "U-Net"
+  },
+  {
+    "pageid": 3582455,
+    "title": "Üretken yapay zekâ"
+  },
+  {
+    "pageid": 16344,
+    "title": "Yapay sinir ağları"
+  },
+  {
+    "pageid": 899658,
+    "title": "Mantık programlama"
+  },
+  {
+    "pageid": 2195443,
+    "title": "Horn cümlesi"
+  },
+  {
+    "pageid": 8233,
+    "title": "Prolog"
+  },
+  {
+    "pageid": 924464,
+    "title": "Mikroformat"
+  },
+  {
+    "pageid": 1729184,
+    "title": "Geo (mikroformat)"
+  },
+  {
+    "pageid": 215355,
+    "title": "Nofollow"
+  },
+  {
+    "pageid": 181930,
+    "title": "XHTML Arkadaşlar Ağı"
+  },
+  {
+    "pageid": 899164,
+    "title": "XOXO (mikroformat)"
+  },
+  {
+    "pageid": 157839,
+    "title": "Benzetilmiş tavlama"
+  },
+  {
+    "pageid": 4611551,
+    "title": "Desen Arama (Optimizasyonu)"
+  },
+  {
+    "pageid": 4670164,
+    "title": "Sekreter kuşu optimizasyon algoritması"
+  },
+  {
+    "pageid": 2058684,
+    "title": "Simpleks algoritması"
+  },
+  {
+    "pageid": 3591340,
+    "title": "Araçların interneti"
+  },
+  {
+    "pageid": 1145540,
+    "title": "Giyilebilir bilgisayar"
+  },
+  {
+    "pageid": 2054265,
+    "title": "Nesnelerin interneti"
+  },
+  {
+    "pageid": 2550096,
+    "title": "Video oyunlarında yapay zekâ"
+  },
+  {
+    "pageid": 4659215,
+    "title": "Bilgisayar satrancı"
+  },
+  {
+    "pageid": 2740957,
+    "title": "Doğrusal ayırma analizi"
+  },
+  {
+    "pageid": 2735474,
+    "title": "Temel bileşen analizi"
+  },
+  {
+    "pageid": 2241456,
+    "title": "Derin öğrenme"
+  },
+  {
+    "pageid": 2224017,
+    "title": "Derin öğrenme yazılımlarının karşılaştırılması"
+  },
+  {
+    "pageid": 1815316,
+    "title": "Gözetimsiz öğrenme"
+  },
+  {
+    "pageid": 4495222,
+    "title": "GPT-4.5"
+  },
+  {
+    "pageid": 2052719,
+    "title": "Hebb teorisi"
+  },
+  {
+    "pageid": 4086573,
+    "title": "Microsoft Copilot"
+  },
+  {
+    "pageid": 3483353,
+    "title": "Stable Diffusion"
+  },
+  {
+    "pageid": 2303980,
+    "title": "Yüksek olasılıklı öğrenme"
+  },
+  {
+    "pageid": 3513693,
+    "title": "Dil modeli"
+  },
+  {
+    "pageid": 2356249,
+    "title": "Glottokronoloji"
+  },
+  {
+    "pageid": 2641935,
+    "title": "Konu modelleme"
+  },
+  {
+    "pageid": 2642239,
+    "title": "Latent Dirichlet allocation"
+  },
+  {
+    "pageid": 4472349,
+    "title": "Tf-idf"
+  },
+  {
+    "pageid": 1538127,
+    "title": "Naive Bayes sınıflandırıcısı"
+  },
+  {
+    "pageid": 2718110,
+    "title": "Yanlış pozitif ve yanlış negatif"
+  },
+  {
+    "pageid": 2616976,
+    "title": "Markov karar süreci"
+  },
+  {
+    "pageid": 1686106,
+    "title": "Markov zincirli Monte Carlo"
+  },
+  {
+    "pageid": 2717913,
+    "title": "Patika bağımlılığı"
+  },
+  {
+    "pageid": 2200195,
+    "title": "Pekiştirmeli öğrenme"
+  },
+  {
+    "pageid": 3019881,
+    "title": "Pop müzik otomasyonu"
+  },
+  {
+    "pageid": 26067,
+    "title": "IMDb"
+  },
+  {
+    "pageid": 67866,
+    "title": "Last.fm"
+  },
+  {
+    "pageid": 1136213,
+    "title": "Metacritic"
+  },
+  {
+    "pageid": 1820743,
+    "title": "Netflix"
+  },
+  {
+    "pageid": 2100447,
+    "title": "Öneri sistemi"
+  },
+  {
+    "pageid": 2867687,
+    "title": "Prime Video"
+  },
+  {
+    "pageid": 3032727,
+    "title": "RhythmOne"
+  },
+  {
+    "pageid": 677550,
+    "title": "Rotten Tomatoes"
+  },
+  {
+    "pageid": 2955992,
+    "title": "TV Time"
+  },
+  {
+    "pageid": 2225144,
+    "title": "Yandex.Zen"
+  },
+  {
+    "pageid": 2892930,
+    "title": "Yelp"
+  },
+  {
+    "pageid": 2890868,
+    "title": "Google Nest"
+  },
+  {
+    "pageid": 153579,
+    "title": "Hücresel Yapay Sinir Ağları"
+  },
+  {
+    "pageid": 2898956,
+    "title": "Otokodlayıcı"
+  },
+  {
+    "pageid": 4050108,
+    "title": "Önceden eğitilmiş üretken dönüştürücü"
+  },
+  {
+    "pageid": 2970986,
+    "title": "Perceptron"
+  },
+  {
+    "pageid": 2530603,
+    "title": "Uzun kısa süreli bellek"
+  },
+  {
+    "pageid": 742965,
+    "title": "GNU Octave"
+  },
+  {
+    "pageid": 2529579,
+    "title": "Keras"
+  },
+  {
+    "pageid": 11499,
+    "title": "Mathematica"
+  },
+  {
+    "pageid": 2529590,
+    "title": "PyTorch"
+  },
+  {
+    "pageid": 2111166,
+    "title": "RapidMiner"
+  },
+  {
+    "pageid": 2542159,
+    "title": "TensorFlow"
+  },
+  {
+    "pageid": 1627783,
+    "title": "Weka"
+  },
+  {
+    "pageid": 3532239,
+    "title": "Duygu analizi"
+  },
+  {
+    "pageid": 3088855,
+    "title": "BLEU"
+  },
+  {
+    "pageid": 4528867,
+    "title": "Deterministik çevrimsiz sonlu durum otomatı"
+  },
+  {
+    "pageid": 2295911,
+    "title": "Deterministik olmayan sonlu durum makinesi"
+  },
+  {
+    "pageid": 1561983,
+    "title": "Deterministik sonlu durum makinesi"
+  },
+  {
+    "pageid": 2128219,
+    "title": "Android Auto"
+  },
+  {
+    "pageid": 2128558,
+    "title": "Android TV"
+  },
+  {
+    "pageid": 2719950,
+    "title": "Braina"
+  },
+  {
+    "pageid": 2126305,
+    "title": "CarPlay"
+  },
+  {
+    "pageid": 1945273,
+    "title": "Cortana"
+  },
+  {
+    "pageid": 2232818,
+    "title": "Google Asistan"
+  },
+  {
+    "pageid": 304125,
+    "title": "Google Çeviri"
+  },
+  {
+    "pageid": 2046399,
+    "title": "Google Now"
+  },
+  {
+    "pageid": 2773290,
+    "title": "M (sanal asistan)"
+  },
+  {
+    "pageid": 2214808,
+    "title": "Microsoft Translator"
+  },
+  {
+    "pageid": 2126187,
+    "title": "TvOS"
+  },
+  {
+    "pageid": 2154427,
+    "title": "Windows Embedded Automotive"
+  },
+  {
+    "pageid": 889877,
+    "title": "Wolfram Alpha"
+  },
+  {
+    "pageid": 2059858,
+    "title": "Yandex.Çeviri"
+  },
+  {
+    "pageid": 77522,
+    "title": "Veri yapısı"
+  },
+  {
+    "pageid": 4611845,
+    "title": "Ayşe Başar"
+  },
+  {
+    "pageid": 25639,
+    "title": "Veritabanı"
+  },
+  {
+    "pageid": 42609,
+    "title": "Ayrıştırma"
+  },
+  {
+    "pageid": 3598214,
+    "title": "Belge odaklı veritabanı"
+  },
+  {
+    "pageid": 2768526,
+    "title": "Birinci normal form"
+  },
+  {
+    "pageid": 2768559,
+    "title": "Boyce-Codd normal formu"
+  },
+  {
+    "pageid": 2812523,
+    "title": "Bulut veritabanı"
+  },
+  {
+    "pageid": 1179421,
+    "title": "Dağıtık veritabanı yönetim sistemi"
+  },
+  {
+    "pageid": 2863556,
+    "title": "Dijital kürasyon"
+  },
+  {
+    "pageid": 563761,
+    "title": "ECHELON"
+  },
+  {
+    "pageid": 792520,
+    "title": "EJB QL"
+  },
+  {
+    "pageid": 1402086,
+    "title": "Hareket işlem sistemi"
+  },
+  {
+    "pageid": 2530683,
+    "title": "ImageNet"
+  },
+  {
+    "pageid": 2768536,
+    "title": "İkinci normal form"
+  },
+  {
+    "pageid": 4652654,
+    "title": "Jmail"
+  },
+  {
+    "pageid": 91806,
+    "title": "MERNİS"
+  },
+  {
+    "pageid": 2768543,
+    "title": "Üçüncü normal form"
+  },
+  {
+    "pageid": 1790120,
+    "title": "Veri erişim katmanı"
+  },
+  {
+    "pageid": 94437,
+    "title": "Veri modelleme"
+  },
+  {
+    "pageid": 3596360,
+    "title": "Veri reyonu"
+  },
+  {
+    "pageid": 114960,
+    "title": "Veritabanı yönetim sistemi"
+  },
+  {
+    "pageid": 4675782,
+    "title": "Base Léonore"
+  },
+  {
+    "pageid": 1287058,
+    "title": "DNA veritabanı"
+  },
+  {
+    "pageid": 3232728,
+    "title": "İlişkisel model"
+  },
+  {
+    "pageid": 2615090,
+    "title": "Microsoft Academic Search"
+  },
+  {
+    "pageid": 3032747,
+    "title": "NewSQL"
+  },
+  {
+    "pageid": 2027659,
+    "title": "Veri fazlalığı"
+  },
+  {
+    "pageid": 2554091,
+    "title": "Amazon DocumentDB"
+  },
+  {
+    "pageid": 3506300,
+    "title": "BSON"
+  },
+  {
+    "pageid": 180337,
+    "title": "IBM Lotus Symphony"
+  },
+  {
+    "pageid": 2553574,
+    "title": "RethinkDB"
+  },
+  {
+    "pageid": 4029933,
+    "title": "Semrush"
+  },
+  {
+    "pageid": 845640,
+    "title": "Vikihaber"
+  },
+  {
+    "pageid": 1569733,
+    "title": "Akademia Sosyal Bilimler İndeksi"
+  },
+  {
+    "pageid": 364366,
+    "title": "AllMusic"
+  },
+  {
+    "pageid": 1765996,
+    "title": "Anarchy Archives"
+  },
+  {
+    "pageid": 3048945,
+    "title": "ArchINFORM"
+  },
+  {
+    "pageid": 1512976,
+    "title": "ArXiv"
+  },
+  {
+    "pageid": 4221194,
+    "title": "BacDive"
+  },
+  {
+    "pageid": 1459620,
+    "title": "BrainMaps"
+  },
+  {
+    "pageid": 3768134,
+    "title": "CalPhotos"
+  },
+  {
+    "pageid": 2463916,
+    "title": "CiteSeerX"
+  },
+  {
+    "pageid": 487453,
+    "title": "Codecheck"
+  },
+  {
+    "pageid": 2982963,
+    "title": "Çevrimiçi genel erişim kataloğu"
+  },
+  {
+    "pageid": 3613897,
+    "title": "DailyMed"
+  },
+  {
+    "pageid": 4051304,
+    "title": "Earth Impact Database"
+  },
+  {
+    "pageid": 117502,
+    "title": "Ebrary"
+  },
+  {
+    "pageid": 490747,
+    "title": "EMedicine"
+  },
+  {
+    "pageid": 2043517,
+    "title": "Fashion Model Directory"
+  },
+  {
+    "pageid": 1404530,
+    "title": "Find a Grave"
+  },
+  {
+    "pageid": 104663,
+    "title": "FishBase"
+  },
+  {
+    "pageid": 3553108,
+    "title": "Flags of the World (web sitesi)"
+  },
+  {
+    "pageid": 2617780,
+    "title": "GeneReviews"
+  },
+  {
+    "pageid": 2774169,
+    "title": "Havacılık Güvenlik Ağı"
+  },
+  {
+    "pageid": 25899,
+    "title": "HowStuffWorks"
+  },
+  {
+    "pageid": 1015592,
+    "title": "Internet Archive"
+  },
+  {
+    "pageid": 4232502,
+    "title": "Internet Speculative Fiction Database"
+  },
+  {
+    "pageid": 2962752,
+    "title": "İsviçre Tarihsel Sözlüğü"
+  },
+  {
+    "pageid": 4577552,
+    "title": "Joconde (veritabanı)"
+  },
+  {
+    "pageid": 3537421,
+    "title": "KEGG"
+  },
+  {
+    "pageid": 620417,
+    "title": "Knol"
+  },
+  {
+    "pageid": 4245699,
+    "title": "Küresel Lepidoptera İsimleri Endeksi"
+  },
+  {
+    "pageid": 2999074,
+    "title": "Lortel Archives"
+  },
+  {
+    "pageid": 2346997,
+    "title": "Marxists Internet Archive"
+  },
+  {
+    "pageid": 643009,
+    "title": "MEDLINE"
+  },
+  {
+    "pageid": 338442,
+    "title": "MusicBrainz"
+  },
+  {
+    "pageid": 490784,
+    "title": "OMIM"
+  },
+  {
+    "pageid": 2035444,
+    "title": "Open Book Publishers"
+  },
+  {
+    "pageid": 3397441,
+    "title": "PhilPapers"
+  },
+  {
+    "pageid": 122659,
+    "title": "PubMed"
+  },
+  {
+    "pageid": 1340318,
+    "title": "Structurae"
+  },
+  {
+    "pageid": 3473537,
+    "title": "Stuttgart Bilimsel İllüstratörler Veritabanı 1450-1950"
+  },
+  {
+    "pageid": 3512040,
+    "title": "Trove"
+  },
+  {
+    "pageid": 1800112,
+    "title": "Türk Sineması Araştırmaları"
+  },
+  {
+    "pageid": 1538193,
+    "title": "Vikiveri"
+  },
+  {
+    "pageid": 2940138,
+    "title": "Vitis International Variety Catalogue"
+  },
+  {
+    "pageid": 2773893,
+    "title": "Web of Science"
+  },
+  {
+    "pageid": 120616,
+    "title": "WikiHow"
+  },
+  {
+    "pageid": 2276506,
+    "title": "Veritabanı güvenliği"
+  },
+  {
+    "pageid": 3107407,
+    "title": "Have I Been Pwned?"
+  },
+  {
+    "pageid": 959649,
+    "title": "Veritabanı teorisi"
+  },
+  {
+    "pageid": 4255427,
+    "title": "Anahtar-değer veritabanı"
+  },
+  {
+    "pageid": 3572681,
+    "title": "Zamansal veri tabanı"
+  },
+  {
+    "pageid": 26583,
+    "title": "FileMaker"
+  },
+  {
+    "pageid": 784321,
+    "title": "InnoDB"
+  },
+  {
+    "pageid": 2553603,
+    "title": "LevelDB"
+  },
+  {
+    "pageid": 786062,
+    "title": "MyISAM"
+  },
+  {
+    "pageid": 2553610,
+    "title": "RocksDB"
+  },
+  {
+    "pageid": 825562,
+    "title": "SQLite"
+  },
+  {
+    "pageid": 1286589,
+    "title": "NoSQL (kavram)"
+  },
+  {
+    "pageid": 1610800,
+    "title": "Couchbase Server"
+  },
+  {
+    "pageid": 1459931,
+    "title": "MongoDB"
+  },
+  {
+    "pageid": 1728651,
+    "title": "Neo4j"
+  },
+  {
+    "pageid": 1255219,
+    "title": "NoSQL (İVTYS)"
+  },
+  {
+    "pageid": 1926131,
+    "title": "Redis"
+  },
+  {
+    "pageid": 2179447,
+    "title": "İlişkisel veritabanı"
+  },
+  {
+    "pageid": 1754974,
+    "title": "Uzamsal veritabanı"
+  },
+  {
+    "pageid": 6924,
+    "title": "Veri madenciliği"
+  },
+  {
+    "pageid": 350206,
+    "title": "Açık kaynak istihbaratı"
+  },
+  {
+    "pageid": 2991420,
+    "title": "Anomali tespiti"
+  },
+  {
+    "pageid": 2231480,
+    "title": "KNIME"
+  },
+  {
+    "pageid": 3004331,
+    "title": "Otomatik kümeleme algoritmaları"
+  },
+  {
+    "pageid": 480075,
+    "title": "ROC"
+  },
+  {
+    "pageid": 1060704,
+    "title": "Veri ambarı"
+  },
+  {
+    "pageid": 1963847,
+    "title": "Nesne-ilişkisel veritabanı yönetim sistemlerinin karşılaştırılması"
+  },
+  {
+    "pageid": 2005840,
+    "title": "Veritabanı araçları karşılaştırması"
+  },
+  {
+    "pageid": 3090352,
+    "title": "Bellek içi işleme"
+  },
+  {
+    "pageid": 117989,
+    "title": "Berkeley DB"
+  },
+  {
+    "pageid": 1420773,
+    "title": "Bitcoin"
+  },
+  {
+    "pageid": 2095298,
+    "title": "Blok zinciri"
+  },
+  {
+    "pageid": 1459369,
+    "title": "CRUD"
+  },
+  {
+    "pageid": 2389178,
+    "title": "DBeaver"
+  },
+  {
+    "pageid": 2198763,
+    "title": "Eşzamanlılık denetimi"
+  },
+  {
+    "pageid": 58577,
+    "title": "Firebird (veritabanı)"
+  },
+  {
+    "pageid": 2224777,
+    "title": "HeidiSQL"
+  },
+  {
+    "pageid": 1164963,
+    "title": "İlişkisel bütünlük"
+  },
+  {
+    "pageid": 58881,
+    "title": "İlişkisel veritabanı yönetim sistemi"
+  },
+  {
+    "pageid": 787778,
+    "title": "İlişkisel veritabanı yönetim sistemleri listesi"
+  },
+  {
+    "pageid": 2131677,
+    "title": "Java Database Connectivity"
+  },
+  {
+    "pageid": 58814,
+    "title": "Kaydedilmiş işlev"
+  },
+  {
+    "pageid": 173532,
+    "title": "Microsoft Access"
+  },
+  {
+    "pageid": 2224434,
+    "title": "Navicat"
+  },
+  {
+    "pageid": 2007171,
+    "title": "Nesne veritabanı yönetim sistemlerinin karşılaştırması"
+  },
+  {
+    "pageid": 786097,
+    "title": "Nesne yönelimli veritabanı yönetim sistemleri karşılaştırması"
+  },
+  {
+    "pageid": 786078,
+    "title": "Nesne yönelimli veritabanı yönetim sistemleri listesi"
+  },
+  {
+    "pageid": 764746,
+    "title": "ODBC"
+  },
+  {
+    "pageid": 216549,
+    "title": "OpenQM"
+  },
+  {
+    "pageid": 114041,
+    "title": "PostgreSQL"
+  },
+  {
+    "pageid": 21427,
+    "title": "SQL"
+  },
+  {
+    "pageid": 140782,
+    "title": "Toad (yazılım)"
+  },
+  {
+    "pageid": 58583,
+    "title": "Trigger"
+  },
+  {
+    "pageid": 58878,
+    "title": "Veri tutarlılığı"
+  },
+  {
+    "pageid": 120076,
+    "title": "Visual FoxPro"
+  },
+  {
+    "pageid": 1603332,
+    "title": "Ağ Bilgi Servisi"
+  },
+  {
+    "pageid": 421174,
+    "title": "IBM Db2"
+  },
+  {
+    "pageid": 140783,
+    "title": "Oracle Database"
+  },
+  {
+    "pageid": 2005996,
+    "title": "SQL programlama aracı"
+  },
+  {
+    "pageid": 2259623,
+    "title": "SQL Server Compact"
+  },
+  {
+    "pageid": 1611730,
+    "title": "MariaDB"
+  },
+  {
+    "pageid": 120071,
+    "title": "DBase"
+  },
+  {
+    "pageid": 3017488,
+    "title": "GemStone/S (veri tabanı)"
+  },
+  {
+    "pageid": 2818918,
+    "title": "FlockDB"
+  },
+  {
+    "pageid": 2568625,
+    "title": "MemcacheDB"
+  },
+  {
+    "pageid": 2035709,
+    "title": "Veri yönetimi"
+  },
+  {
+    "pageid": 2867009,
+    "title": "Araştırma verisi yönetimi"
+  },
+  {
+    "pageid": 1594407,
+    "title": "Bağlı veri"
+  },
+  {
+    "pageid": 1172623,
+    "title": "Bellek kartı"
+  },
+  {
+    "pageid": 1556967,
+    "title": "Bilgi mimarisi"
+  },
+  {
+    "pageid": 2631333,
+    "title": "Cambridge Analytica"
+  },
+  {
+    "pageid": 2836579,
+    "title": "Demet (matematik)"
+  },
+  {
+    "pageid": 1540569,
+    "title": "DMAIC"
+  },
+  {
+    "pageid": 1363997,
+    "title": "Dropbox"
+  },
+  {
+    "pageid": 2866975,
+    "title": "Elektronik belge sağlama"
+  },
+  {
+    "pageid": 2058843,
+    "title": "Evernote"
+  },
+  {
+    "pageid": 3344031,
+    "title": "FAIR Veri"
+  },
+  {
+    "pageid": 2185482,
+    "title": "Grönland Buzul Çekirdeği Projesi"
+  },
+  {
+    "pageid": 321459,
+    "title": "IBM Rational ClearCase"
+  },
+  {
+    "pageid": 1731792,
+    "title": "ISO 19115"
+  },
+  {
+    "pageid": 118790,
+    "title": "İçerik yönetimi"
+  },
+  {
+    "pageid": 1625116,
+    "title": "İş zekası"
+  },
+  {
+    "pageid": 3474892,
+    "title": "Raster veri"
+  },
+  {
+    "pageid": 3787,
+    "title": "ROOT"
+  },
+  {
+    "pageid": 798891,
+    "title": "Soyutlama (bilgisayar bilimi)"
+  },
+  {
+    "pageid": 1784868,
+    "title": "SQL enjeksiyonu"
+  },
+  {
+    "pageid": 1341706,
+    "title": "Storage area network"
+  },
+  {
+    "pageid": 1598718,
+    "title": "Treap"
+  },
+  {
+    "pageid": 1392276,
+    "title": "Veri"
+  },
+  {
+    "pageid": 2460789,
+    "title": "Veri analizi"
+  },
+  {
+    "pageid": 2027747,
+    "title": "Veri bağımsızlığı"
+  },
+  {
+    "pageid": 4453203,
+    "title": "Veri dönüşümü"
+  },
+  {
+    "pageid": 199625,
+    "title": "Programlama"
+  },
+  {
+    "pageid": 1523300,
+    "title": "ADO.NET"
+  },
+  {
+    "pageid": 1092529,
+    "title": "Adobe Flex"
+  },
+  {
+    "pageid": 907772,
+    "title": "Akış şeması"
+  },
+  {
+    "pageid": 2121657,
+    "title": "Apple Software Update"
+  },
+  {
+    "pageid": 1213309,
+    "title": "Arayüz (yazılım)"
+  },
+  {
+    "pageid": 41915,
+    "title": "Arı (programlama)"
+  },
+  {
+    "pageid": 866576,
+    "title": "Auroraux"
+  },
+  {
+    "pageid": 1286520,
+    "title": "Bellek sızıntısı"
+  },
+  {
+    "pageid": 52770,
+    "title": "Beta sürüm"
+  },
+  {
+    "pageid": 2934171,
+    "title": "Beyaz şapkalı hacker"
+  },
+  {
+    "pageid": 705,
+    "title": "Bilgisayar programcılığı"
+  },
+  {
+    "pageid": 2059991,
+    "title": "Bilgisayar programı"
+  },
+  {
+    "pageid": 3471349,
+    "title": "Birinci sınıf işlev"
+  },
+  {
+    "pageid": 75672,
+    "title": "Birleştirme (yazılım)"
+  },
+  {
+    "pageid": 345640,
+    "title": "Birleştirmeli sıralama"
+  },
+  {
+    "pageid": 187879,
+    "title": "Boru hattı (programlama)"
+  },
+  {
+    "pageid": 136287,
+    "title": "CMMI"
+  },
+  {
+    "pageid": 1590150,
+    "title": "Çevre değişkeni"
+  },
+  {
+    "pageid": 4201,
+    "title": "Çoklu kalıtım"
+  },
+  {
+    "pageid": 2756182,
+    "title": "Duck Typing"
+  },
+  {
+    "pageid": 143093,
+    "title": "Egosuz programcılık"
+  },
+  {
+    "pageid": 162644,
+    "title": "Executable"
+  },
+  {
+    "pageid": 1686026,
+    "title": "For döngüsü"
+  },
+  {
+    "pageid": 1215714,
+    "title": "Gerçekleştirme"
+  },
+  {
+    "pageid": 2993838,
+    "title": "Gri şapkalı hacker"
+  },
+  {
+    "pageid": 47474,
+    "title": "Hacker"
+  },
+  {
+    "pageid": 730399,
+    "title": "Hata ayıklayıcı"
+  },
+  {
+    "pageid": 500465,
+    "title": "Hızlı sıralama"
+  },
+  {
+    "pageid": 599786,
+    "title": "IPX/SPX"
+  },
+  {
+    "pageid": 41785,
+    "title": "İşlevsel"
+  },
+  {
+    "pageid": 393984,
+    "title": "İterasyon"
+  },
+  {
+    "pageid": 25511,
+    "title": "JacORB"
+  },
+  {
+    "pageid": 35822,
+    "title": "Java ME"
+  },
+  {
+    "pageid": 3067081,
+    "title": "Kata (programlama)"
+  },
+  {
+    "pageid": 102544,
+    "title": "Kod Sayfası 437"
+  },
+  {
+    "pageid": 571112,
+    "title": "Kodlar"
+  },
+  {
+    "pageid": 185290,
+    "title": "Kontrol akış çizelgesi"
+  },
+  {
+    "pageid": 2540814,
+    "title": "Kopya kâğıdı"
+  },
+  {
+    "pageid": 2360496,
+    "title": "Kopyala-yapıştır programlama"
+  },
+  {
+    "pageid": 41742,
+    "title": "Lazy Evaluation"
+  },
+  {
+    "pageid": 477851,
+    "title": "Math.h"
+  },
+  {
+    "pageid": 11314,
+    "title": "Mikroprogramlama"
+  },
+  {
+    "pageid": 2092320,
+    "title": "Mutlu yol"
+  },
+  {
+    "pageid": 178521,
+    "title": "Nesne yönelimli çözümleme ve tasarım"
+  },
+  {
+    "pageid": 1063472,
+    "title": "Project Euler"
+  },
+  {
+    "pageid": 3208190,
+    "title": "PureBasic"
+  },
+  {
+    "pageid": 2964171,
+    "title": "Siyah şapkalı hacker"
+  },
+  {
+    "pageid": 1480931,
+    "title": "Sonsuz döngü (Bilgisayar)"
+  },
+  {
+    "pageid": 25485,
+    "title": "Şablon meta programlama"
+  },
+  {
+    "pageid": 721281,
+    "title": "Tekil kalıp"
+  },
+  {
+    "pageid": 195973,
+    "title": "Temel blok"
+  },
+  {
+    "pageid": 1775391,
+    "title": "Uyarlama (yazılım)"
+  },
+  {
+    "pageid": 1689084,
+    "title": "Üçüncü parti yazılım bileşeni"
+  },
+  {
+    "pageid": 4496204,
+    "title": "Vibe coding"
+  },
+  {
+    "pageid": 1686022,
+    "title": "While döngüsü"
+  },
+  {
+    "pageid": 399662,
+    "title": "XAML"
+  },
+  {
+    "pageid": 20026,
+    "title": "Yazılım (program)"
+  },
+  {
+    "pageid": 724849,
+    "title": "Yazılım gerilemesi"
+  },
+  {
+    "pageid": 424592,
+    "title": "Orkut Büyükkökten"
+  },
+  {
+    "pageid": 4058493,
+    "title": "Gladys West"
+  },
+  {
+    "pageid": 2779671,
+    "title": "John Resig"
+  },
+  {
+    "pageid": 3193458,
+    "title": "Noah Glass"
+  },
+  {
+    "pageid": 53061,
+    "title": "Jarkko Oikarinen"
+  },
+  {
+    "pageid": 4430209,
+    "title": "Rob Pike"
+  },
+  {
+    "pageid": 4494731,
+    "title": "Robert C. Martin"
+  },
+  {
+    "pageid": 2726891,
+    "title": "Trần Ngọc Châu"
+  },
+  {
+    "pageid": 3415533,
+    "title": "Gitter"
+  },
+  {
+    "pageid": 2294298,
+    "title": "GNU araç zinciri"
+  },
+  {
+    "pageid": 2294756,
+    "title": "Hildon"
+  },
+  {
+    "pageid": 2264276,
+    "title": "İOS SDK"
+  },
+  {
+    "pageid": 3528957,
+    "title": "Kaynak kodu düzenleyicisi"
+  },
+  {
+    "pageid": 50955,
+    "title": "Kuyruk özyineleme"
+  },
+  {
+    "pageid": 2059998,
+    "title": "Programlama aracı"
+  },
+  {
+    "pageid": 2185657,
+    "title": "ReSharper"
+  },
+  {
+    "pageid": 1458041,
+    "title": "Toolchain"
+  },
+  {
+    "pageid": 1255561,
+    "title": "TOSCA (yazılım)"
+  },
+  {
+    "pageid": 3573116,
+    "title": "Web geliştirme araçları"
+  },
+  {
+    "pageid": 2463326,
+    "title": "Dinamik bağlantı kitaplığı"
+  },
+  {
+    "pageid": 4450085,
+    "title": "Dinamik bağlayıcı"
+  },
+  {
+    "pageid": 848491,
+    "title": "FLTK"
+  },
+  {
+    "pageid": 3165843,
+    "title": "JavaScript framework"
+  },
+  {
+    "pageid": 2295015,
+    "title": "Kütüphane (bilgisayar bilimi)"
+  },
+  {
+    "pageid": 3358442,
+    "title": "MoltenVK"
+  },
+  {
+    "pageid": 3605698,
+    "title": "Sarmalayıcı kütüphane"
+  },
+  {
+    "pageid": 2537375,
+    "title": "Yükleyici (programlama)"
+  },
+  {
+    "pageid": 59297,
+    "title": "ASPI"
+  },
+  {
+    "pageid": 322187,
+    "title": "Audio Stream Input/Output"
+  },
+  {
+    "pageid": 3170802,
+    "title": "BIOS kesme çağrısı"
+  },
+  {
+    "pageid": 831055,
+    "title": "Birim testi"
+  },
+  {
+    "pageid": 4494605,
+    "title": "Bot çekmek (derleyici)"
+  },
+  {
+    "pageid": 2890150,
+    "title": "BrookGPU"
+  },
+  {
+    "pageid": 1112993,
+    "title": "CodeIgniter"
+  },
+  {
+    "pageid": 4228157,
+    "title": "Derlenen dil"
+  },
+  {
+    "pageid": 1957234,
+    "title": "Doctrine (yazılım)"
+  },
+  {
+    "pageid": 1949992,
+    "title": "Foundation (önyüz kütüphanesi)"
+  },
+  {
+    "pageid": 587751,
+    "title": "Görev yöneticisi"
+  },
+  {
+    "pageid": 4064684,
+    "title": "Intel C++ Compiler"
+  },
+  {
+    "pageid": 2137211,
+    "title": "Kivy"
+  },
+  {
+    "pageid": 481585,
+    "title": "Makro (bilgisayar bilimi)"
+  },
+  {
+    "pageid": 3765526,
+    "title": "Monkey patch"
+  },
+  {
+    "pageid": 120393,
+    "title": "NDIS"
+  },
+  {
+    "pageid": 2005642,
+    "title": "Play Framework"
+  },
+  {
+    "pageid": 1356493,
+    "title": "Razor"
+  },
+  {
+    "pageid": 1782592,
+    "title": "RubyMotion"
+  },
+  {
+    "pageid": 567871,
+    "title": "Script.aculo.us"
+  },
+  {
+    "pageid": 421202,
+    "title": "Security Support Provider Interface"
+  },
+  {
+    "pageid": 397751,
+    "title": "Tkinter"
+  },
+  {
+    "pageid": 2056717,
+    "title": "Underscore.js"
+  },
+  {
+    "pageid": 800346,
+    "title": "User-Mode Driver Framework"
+  },
+  {
+    "pageid": 53700,
+    "title": "Uygulama programlama arayüzü"
+  },
+  {
+    "pageid": 4215745,
+    "title": "Valgrind"
+  },
+  {
+    "pageid": 38591,
+    "title": "XMLHttpRequest"
+  },
+  {
+    "pageid": 3424496,
+    "title": "Android Debug Bridge"
+  },
+  {
+    "pageid": 3337213,
+    "title": "Hata ayıklama"
+  },
+  {
+    "pageid": 5946,
+    "title": "Derleyici"
+  },
+  {
+    "pageid": 2311914,
+    "title": "AOT derlemesi"
+  },
+  {
+    "pageid": 199651,
+    "title": "Bağlayıcı (yazılım)"
+  },
+  {
+    "pageid": 100289,
+    "title": "Binutils"
+  },
+  {
+    "pageid": 99908,
+    "title": "Çapraz derleyici"
+  },
+  {
+    "pageid": 100816,
+    "title": "GNU Debugger"
+  },
+  {
+    "pageid": 1019,
+    "title": "Programlama dili"
+  },
+  {
+    "pageid": 474076,
+    "title": "Programlama dilleri listesi"
+  },
+  {
+    "pageid": 3235343,
+    "title": "A+ (programlama dili)"
+  },
+  {
+    "pageid": 57885,
+    "title": "ABAP"
+  },
+  {
+    "pageid": 148462,
+    "title": "ActiveX"
+  },
+  {
+    "pageid": 2812288,
+    "title": "ALGOL 68"
+  },
+  {
+    "pageid": 732472,
+    "title": "ANSI C"
+  },
+  {
+    "pageid": 10489,
+    "title": "AWK"
+  },
+  {
+    "pageid": 11732,
+    "title": "B (programlama dili)"
+  },
+  {
+    "pageid": 74778,
+    "title": "Brainfuck"
+  },
+  {
+    "pageid": 1339222,
+    "title": "C tabanlı programlama dilleri listesi"
+  },
+  {
+    "pageid": 499937,
+    "title": "Caml"
+  },
+  {
+    "pageid": 3391780,
+    "title": "Carbon (programlama dili)"
+  },
+  {
+    "pageid": 631925,
+    "title": "Cg"
+  },
+  {
+    "pageid": 4508,
+    "title": "COBOL"
+  },
+  {
+    "pageid": 803615,
+    "title": "Düşük seviye programlama dili"
+  },
+  {
+    "pageid": 78843,
+    "title": "FreeBASIC"
+  },
+  {
+    "pageid": 11839,
+    "title": "Gambas"
+  },
+  {
+    "pageid": 631923,
+    "title": "GLSL"
+  },
+  {
+    "pageid": 3163113,
+    "title": "Haxe"
+  },
+  {
+    "pageid": 729102,
+    "title": "Karel (programlama dili)"
+  },
+  {
+    "pageid": 2238401,
+    "title": "Kotlin"
+  },
+  {
+    "pageid": 3634849,
+    "title": "Malbolge"
+  },
+  {
+    "pageid": 3561783,
+    "title": "MicroScript (programlama dili)"
+  },
+  {
+    "pageid": 21133,
+    "title": "Modula-2"
+  },
+  {
+    "pageid": 114040,
+    "title": "Nesne tabanlı programlama dili"
+  },
+  {
+    "pageid": 2401128,
+    "title": "Nim (programlama dili)"
+  },
+  {
+    "pageid": 3608,
+    "title": "OCaml"
+  },
+  {
+    "pageid": 3575991,
+    "title": "OpenQASM"
+  },
+  {
+    "pageid": 265794,
+    "title": "OWL"
+  },
+  {
+    "pageid": 235915,
+    "title": "PL/SQL"
+  },
+  {
+    "pageid": 1403779,
+    "title": "Processing"
+  },
+  {
+    "pageid": 145081,
+    "title": "RapidQ"
+  },
+  {
+    "pageid": 17440,
+    "title": "REXX"
+  },
+  {
+    "pageid": 4454040,
+    "title": "Squeak"
+  },
+  {
+    "pageid": 4224822,
+    "title": "Standard kütüphane"
+  },
+  {
+    "pageid": 2262223,
+    "title": "Sistem saati"
+  },
+  {
+    "pageid": 2313443,
+    "title": "TJIT"
+  },
+  {
+    "pageid": 3269909,
+    "title": "V (programlama dili)"
+  },
+  {
+    "pageid": 3446067,
+    "title": "Vala (programlama dili)"
+  },
+  {
+    "pageid": 5387,
+    "title": "Visual Basic"
+  },
+  {
+    "pageid": 9460,
+    "title": "Görüntü işleme"
+  },
+  {
+    "pageid": 1194249,
+    "title": "Anizotropik difüzyon"
+  },
+  {
+    "pageid": 2606374,
+    "title": "Dijital görüntü"
+  },
+  {
+    "pageid": 2857217,
+    "title": "DLSS destekli oyunlar listesi"
+  },
+  {
+    "pageid": 1728877,
+    "title": "Dönüşümlerin listesi"
+  },
+  {
+    "pageid": 1125611,
+    "title": "Foveon X3"
+  },
+  {
+    "pageid": 2048929,
+    "title": "Görüntü birleştirme"
+  },
+  {
+    "pageid": 2983908,
+    "title": "Görüntü eşikleme"
+  },
+  {
+    "pageid": 2985612,
+    "title": "İkili görüntü"
+  },
+  {
+    "pageid": 2987296,
+    "title": "Kenar algılama"
+  },
+  {
+    "pageid": 1598613,
+    "title": "Lenna"
+  },
+  {
+    "pageid": 3195924,
+    "title": "Optik ayırma"
+  },
+  {
+    "pageid": 3004870,
+    "title": "Otsu methodu"
+  },
+  {
+    "pageid": 3413396,
+    "title": "Piksel Birleştirme"
+  },
+  {
+    "pageid": 8490,
+    "title": "Renk"
+  },
+  {
+    "pageid": 2130053,
+    "title": "Renk uzayı"
+  },
+  {
+    "pageid": 3555316,
+    "title": "Renkli görme"
+  },
+  {
+    "pageid": 8610,
+    "title": "Rötuş"
+  },
+  {
+    "pageid": 3007121,
+    "title": "Şekil analizi (Dijital geometri)"
+  },
+  {
+    "pageid": 2485827,
+    "title": "Tıbbi görüntüleme"
+  },
+  {
+    "pageid": 21657,
+    "title": "Yük bağlaşımlı aygıt"
+  },
+  {
+    "pageid": 1474557,
+    "title": "Akıllı ağ"
+  },
+  {
+    "pageid": 1434200,
+    "title": "Aradaki adam saldırısı"
+  },
+  {
+    "pageid": 1613488,
+    "title": "Arka kapı"
+  },
+  {
+    "pageid": 8689,
+    "title": "Bağlantı noktası (donanım)"
+  },
+  {
+    "pageid": 388860,
+    "title": "Exploit"
+  },
+  {
+    "pageid": 246969,
+    "title": "Hacker manifestosu"
+  },
+  {
+    "pageid": 1330,
+    "title": "HTTP"
+  },
+  {
+    "pageid": 48318,
+    "title": "Internet Control Message Protocol"
+  },
+  {
+    "pageid": 55784,
+    "title": "IP adresi"
+  },
+  {
+    "pageid": 14774,
+    "title": "IPv6"
+  },
+  {
+    "pageid": 830586,
+    "title": "İnternet değişim noktası"
+  },
+  {
+    "pageid": 16939,
+    "title": "İnternet iletişim kuralları dizisi"
+  },
+  {
+    "pageid": 1290349,
+    "title": "Karmaşık ağ"
+  },
+  {
+    "pageid": 367621,
+    "title": "Kök kullanıcı takımı"
+  },
+  {
+    "pageid": 132668,
+    "title": "Köprü (bilgisayar)"
+  },
+  {
+    "pageid": 145777,
+    "title": "Lamer"
+  },
+  {
+    "pageid": 1087630,
+    "title": "Ortak yol topolojisi"
+  },
+  {
+    "pageid": 53965,
+    "title": "Ping (ağ aracı)"
+  },
+  {
+    "pageid": 1444379,
+    "title": "Ping saldırısı"
+  },
+  {
+    "pageid": 473896,
+    "title": "Script kiddie"
+  },
+  {
+    "pageid": 1785313,
+    "title": "Sosyal mühendislik"
+  },
+  {
+    "pageid": 1299050,
+    "title": "SwIPe (iletişim kuralı)"
+  },
+  {
+    "pageid": 44483,
+    "title": "TCP"
+  },
+  {
+    "pageid": 100455,
+    "title": "TCP ve UDP bağlantı noktası numaraları listesi"
+  },
+  {
+    "pageid": 828264,
+    "title": "Tcphdr"
+  },
+  {
+    "pageid": 252580,
+    "title": "Truva atı (bilgisayar)"
+  },
+  {
+    "pageid": 56104,
+    "title": "Vekil sunucu"
+  },
+  {
+    "pageid": 783302,
+    "title": "Apache Ant"
+  },
+  {
+    "pageid": 782494,
+    "title": "Apache Ivy"
+  },
+  {
+    "pageid": 98589,
+    "title": "Make"
+  },
+  {
+    "pageid": 2295368,
+    "title": "OpenEmbedded"
+  },
+  {
+    "pageid": 186225,
+    "title": "Bilgisayar kümesi"
+  },
+  {
+    "pageid": 4498002,
+    "title": "Bilgisayarda çoklu görev"
+  },
+  {
+    "pageid": 43935,
+    "title": "Dağıtılmış Bileşen Nesne Modeli"
+  },
+  {
+    "pageid": 2198867,
+    "title": "Dağıtımlı hesaplama"
+  },
+  {
+    "pageid": 2303502,
+    "title": "Gösterimsel semantik"
+  },
+  {
+    "pageid": 56241,
+    "title": "İstemci-sunucu"
+  },
+  {
+    "pageid": 508265,
+    "title": "İşlem (bilgisayar)"
+  },
+  {
+    "pageid": 1451708,
+    "title": "Önbellek tutarlılığı"
+  },
+  {
+    "pageid": 2175592,
+    "title": "Paylaşılan bellek"
+  },
+  {
+    "pageid": 2604065,
+    "title": "Kuantum programlama"
+  },
+  {
+    "pageid": 3595663,
+    "title": "IBM Quantum Platform"
+  },
+  {
+    "pageid": 3594607,
+    "title": "Qiskit"
+  },
+  {
+    "pageid": 423559,
+    "title": "Model-View-Controller"
+  },
+  {
+    "pageid": 1193325,
+    "title": "Programlama paradigması"
+  },
+  {
+    "pageid": 457768,
+    "title": "Betik dili"
+  },
+  {
+    "pageid": 3103601,
+    "title": "Bildirimsel programlama"
+  },
+  {
+    "pageid": 295136,
+    "title": "Cephe yönelimli programlama"
+  },
+  {
+    "pageid": 3106507,
+    "title": "Dizi programlama"
+  },
+  {
+    "pageid": 241253,
+    "title": "Fonksiyonel programlama"
+  },
+  {
+    "pageid": 26282,
+    "title": "Modüler programlama"
+  },
+  {
+    "pageid": 598263,
+    "title": "Olaya dayalı programlama"
+  },
+  {
+    "pageid": 2295918,
+    "title": "Otomatik programlama"
+  },
+  {
+    "pageid": 362566,
+    "title": "Prototip tabanlı programlama"
+  },
+  {
+    "pageid": 26270,
+    "title": "Yapısal olmayan programlama"
+  },
+  {
+    "pageid": 18208,
+    "title": "Yapısal programlama"
+  },
+  {
+    "pageid": 26278,
+    "title": "Yordamsal programlama"
+  },
+  {
+    "pageid": 3515158,
+    "title": "Zorunlu programlama"
+  },
+  {
+    "pageid": 2566285,
+    "title": "Programlama deyimi"
+  },
+  {
+    "pageid": 4492795,
+    "title": "Bağımlılığın tersine çevrilmesi ilkesi"
+  },
+  {
+    "pageid": 3531893,
+    "title": "ACPI"
+  },
+  {
+    "pageid": 3559085,
+    "title": "Advanced Linux Sound Architecture"
+  },
+  {
+    "pageid": 3182284,
+    "title": "Allegro"
+  },
+  {
+    "pageid": 4505111,
+    "title": "Application binary interface"
+  },
+  {
+    "pageid": 1092563,
+    "title": "Berkeley soketleri"
+  },
+  {
+    "pageid": 1793444,
+    "title": "GLFW"
+  },
+  {
+    "pageid": 2818452,
+    "title": "Gnip"
+  },
+  {
+    "pageid": 2116647,
+    "title": "JACK Audio Connection Kit"
+  },
+  {
+    "pageid": 98226,
+    "title": "MPI"
+  },
+  {
+    "pageid": 1243915,
+    "title": "Open Platform Communications"
+  },
+  {
+    "pageid": 1294006,
+    "title": "OpenAL"
+  },
+  {
+    "pageid": 228175,
+    "title": "OpenGL"
+  },
+  {
+    "pageid": 1616643,
+    "title": "OpenMP"
+  },
+  {
+    "pageid": 1325023,
+    "title": "Qt (çalışma alanı)"
+  },
+  {
+    "pageid": 1809377,
+    "title": "SFML"
+  },
+  {
+    "pageid": 3444239,
+    "title": "Tk (yazılım)"
+  },
+  {
+    "pageid": 3418648,
+    "title": "Ultimate++"
+  },
+  {
+    "pageid": 2315761,
+    "title": "Uygulama programlama arayüzü anahtarı"
+  },
+  {
+    "pageid": 1186090,
+    "title": "WebKit"
+  },
+  {
+    "pageid": 2772543,
+    "title": "YouTube API"
+  },
+  {
+    "pageid": 89928,
+    "title": "ActionScript"
+  },
+  {
+    "pageid": 1391814,
+    "title": "ALGOL 60"
+  },
+  {
+    "pageid": 2295926,
+    "title": "ALGOL W"
+  },
+  {
+    "pageid": 2295921,
+    "title": "APL (programlama dili)"
+  },
+  {
+    "pageid": 4109555,
+    "title": "Apple BASIC"
+  },
+  {
+    "pageid": 31905,
+    "title": "C önişlemcisi"
+  },
+  {
+    "pageid": 398815,
+    "title": "C standart kütüphanesi"
+  },
+  {
+    "pageid": 2059160,
+    "title": "Ceylon (programlama dili)"
+  },
+  {
+    "pageid": 2274516,
+    "title": "Clojure"
+  },
+  {
+    "pageid": 1506730,
+    "title": "CPython"
+  },
+  {
+    "pageid": 2296043,
+    "title": "Euler (programlama dili)"
+  },
+  {
+    "pageid": 1057749,
+    "title": "F Sharp"
+  },
+  {
+    "pageid": 1768354,
+    "title": "G-kodu"
+  },
+  {
+    "pageid": 239464,
+    "title": "Groovy"
+  },
+  {
+    "pageid": 25210,
+    "title": "Haskell"
+  },
+  {
+    "pageid": 621246,
+    "title": "İşaretleme dili"
+  },
+  {
+    "pageid": 1193636,
+    "title": "İşlem kodu"
+  },
+  {
+    "pageid": 1442333,
+    "title": "Julia (programlama dili)"
+  },
+  {
+    "pageid": 13915,
+    "title": "Jython"
+  },
+  {
+    "pageid": 2295638,
+    "title": "ML (programlama dili)"
+  },
+  {
+    "pageid": 842101,
+    "title": "Modelica"
+  },
+  {
+    "pageid": 2324181,
+    "title": "Modula"
+  },
+  {
+    "pageid": 11731,
+    "title": "Object Pascal"
+  },
+  {
+    "pageid": 1392521,
+    "title": "Object REXX"
+  },
+  {
+    "pageid": 48759,
+    "title": "OpenROAD"
+  },
+  {
+    "pageid": 2955833,
+    "title": "Perl 6"
+  },
+  {
+    "pageid": 4015967,
+    "title": "Plankalkül"
+  },
+  {
+    "pageid": 391506,
+    "title": "Python Imaging Library"
+  },
+  {
+    "pageid": 1928653,
+    "title": "Rust (programlama dili)"
+  },
+  {
+    "pageid": 1622,
+    "title": "Scala (programlama dili)"
+  },
+  {
+    "pageid": 622599,
+    "title": "ScientificPython"
+  },
+  {
+    "pageid": 1391679,
+    "title": "Simula"
+  },
+  {
+    "pageid": 8625,
+    "title": "SNOBOL"
+  },
+  {
+    "pageid": 3538,
+    "title": "Tcl"
+  },
+  {
+    "pageid": 2200090,
+    "title": "Tiny C Derleyici"
+  },
+  {
+    "pageid": 218662,
+    "title": "Visual Basic .NET"
+  },
+  {
+    "pageid": 1823013,
+    "title": "Web uygulama iskeleti"
+  },
+  {
+    "pageid": 27840,
+    "title": "XPath"
+  },
+  {
+    "pageid": 535899,
+    "title": "Ada Lovelace"
+  },
+  {
+    "pageid": 2298979,
+    "title": "Alan Kay"
+  },
+  {
+    "pageid": 2294999,
+    "title": "Alan Perlis"
+  },
+  {
+    "pageid": 3478297,
+    "title": "Alfred Aho"
+  },
+  {
+    "pageid": 248155,
+    "title": "John Backus"
+  },
+  {
+    "pageid": 2297667,
+    "title": "Barbara Liskov"
+  },
+  {
+    "pageid": 204403,
+    "title": "Dennis Ritchie"
+  },
+  {
+    "pageid": 348978,
+    "title": "Edsger Dijkstra"
+  },
+  {
+    "pageid": 236265,
+    "title": "Donald Knuth"
+  },
+  {
+    "pageid": 4000287,
+    "title": "Friedrich L. Bauer"
+  },
+  {
+    "pageid": 2445308,
+    "title": "James Gosling"
+  },
+  {
+    "pageid": 1627619,
+    "title": "John G. Kemeny"
+  },
+  {
+    "pageid": 3539,
+    "title": "John K. Ousterhout"
+  },
+  {
+    "pageid": 2339215,
+    "title": "Kathleen Booth"
+  },
+  {
+    "pageid": 3894,
+    "title": "Ken Thompson"
+  },
+  {
+    "pageid": 2299144,
+    "title": "Kenneth E. Iverson"
+  },
+  {
+    "pageid": 10493,
+    "title": "Rasmus Lerdorf"
+  },
+  {
+    "pageid": 2943137,
+    "title": "Martin Richards"
+  },
+  {
+    "pageid": 1093271,
+    "title": "Niklaus Wirth"
+  },
+  {
+    "pageid": 2299132,
+    "title": "Kristen Nygaard"
+  },
+  {
+    "pageid": 2300251,
+    "title": "Ole-Johan Dahl"
+  },
+  {
+    "pageid": 3493042,
+    "title": "Roberto Ierusalimschy"
+  },
+  {
+    "pageid": 2301321,
+    "title": "Robin Milner"
+  },
+  {
+    "pageid": 465268,
+    "title": "Yukihiro Matsumoto"
+  },
+  {
+    "pageid": 954220,
+    "title": "AutoIt"
+  },
+  {
+    "pageid": 1092537,
+    "title": "AutoLISP"
+  },
+  {
+    "pageid": 51256,
+    "title": "Bash"
+  },
+  {
+    "pageid": 1210930,
+    "title": "BeanShell"
+  },
+  {
+    "pageid": 1501792,
+    "title": "CoffeeScript"
+  },
+  {
+    "pageid": 4501,
+    "title": "ColdFusion"
+  },
+  {
+    "pageid": 2047370,
+    "title": "Dart (programlama dili)"
+  },
+  {
+    "pageid": 2133209,
+    "title": "ECMAScript"
+  },
+  {
+    "pageid": 2334913,
+    "title": "Expect"
+  },
+  {
+    "pageid": 3425,
+    "title": "JavaScript"
+  },
+  {
+    "pageid": 1782252,
+    "title": "JRuby"
+  },
+  {
+    "pageid": 4498114,
+    "title": "JScript"
+  },
+  {
+    "pageid": 2183857,
+    "title": "Lua"
+  },
+  {
+    "pageid": 1485251,
+    "title": "PAWN"
+  },
+  {
+    "pageid": 2377775,
+    "title": "Python S60"
+  },
+  {
+    "pageid": 479387,
+    "title": "Ruby"
+  },
+  {
+    "pageid": 3570645,
+    "title": "Tcsh"
+  },
+  {
+    "pageid": 2056723,
+    "title": "TypeScript"
+  },
+  {
+    "pageid": 116993,
+    "title": "VHDL"
+  },
+  {
+    "pageid": 3515290,
+    "title": "Web şablon sistemi"
+  },
+  {
+    "pageid": 1277971,
+    "title": "Zebra (programlama dili)"
+  },
+  {
+    "pageid": 3241009,
+    "title": "Zsh"
+  },
+  {
+    "pageid": 2283024,
+    "title": "Erlang (programlama dili)"
+  },
+  {
+    "pageid": 1688032,
+    "title": "LaTeX"
+  },
+  {
+    "pageid": 87918,
+    "title": "XSLT"
+  },
+  {
+    "pageid": 3675,
+    "title": "C++"
+  },
+  {
+    "pageid": 4113317,
+    "title": "Boost (C++ Kütüphanesi)"
+  },
+  {
+    "pageid": 2819419,
+    "title": "C dinamik bellek yönetimi ve tahsisi"
+  },
+  {
+    "pageid": 2818568,
+    "title": "C++20"
+  },
+  {
+    "pageid": 2985318,
+    "title": "Pyqt"
+  },
+  {
+    "pageid": 1452452,
+    "title": "Sizeof"
+  },
+  {
+    "pageid": 13465,
+    "title": "Standart Şablon Kütüphanesi"
+  },
+  {
+    "pageid": 77139,
+    "title": "Static (anahtar sözcük)"
+  },
+  {
+    "pageid": 1084,
+    "title": "Bjarne Stroustrup"
+  },
+  {
+    "pageid": 3470695,
+    "title": "Tanımsız davranış"
+  },
+  {
+    "pageid": 1528575,
+    "title": "MATLAB"
+  },
+  {
+    "pageid": 453781,
+    "title": "Donanım tanımlama dili"
+  },
+  {
+    "pageid": 483784,
+    "title": "AHDL (Altera)"
+  },
+  {
+    "pageid": 402204,
+    "title": "Verilog"
+  },
+  {
+    "pageid": 3632,
+    "title": "C Sharp"
+  },
+  {
+    "pageid": 12575,
+    "title": "D (programlama dili)"
+  },
+  {
+    "pageid": 1556253,
+    "title": "Logo (programlama dili)"
+  },
+  {
+    "pageid": 1415952,
+    "title": "Opa (programlama dili)"
+  },
+  {
+    "pageid": 10476,
+    "title": "PHP"
+  },
+  {
+    "pageid": 1055646,
+    "title": "R (programlama dili)"
+  },
+  {
+    "pageid": 53237,
+    "title": "Standart ML"
+  },
+  {
+    "pageid": 44061,
+    "title": "XQuery"
+  },
+  {
+    "pageid": 1956065,
+    "title": "App Inventor"
+  },
+  {
+    "pageid": 2729837,
+    "title": "DRAKON"
+  },
+  {
+    "pageid": 3408878,
+    "title": "Merdiven mantığı"
+  },
+  {
+    "pageid": 1950972,
+    "title": "Scratch (programlama dili)"
+  },
+  {
+    "pageid": 3571042,
+    "title": "ScratchJr"
+  },
+  {
+    "pageid": 3600785,
+    "title": "Simulink"
+  },
+  {
+    "pageid": 2253422,
+    "title": "Windows Uygulama Stüdyosu"
+  },
+  {
+    "pageid": 2178128,
+    "title": "Ajan tabanlı modelleme"
+  },
+  {
+    "pageid": 54845,
+    "title": "Belirlenimsiz Turing makinesi"
+  },
+  {
+    "pageid": 3004571,
+    "title": "Davranış ağacı (yapay zekâ, robotik ve kontrol)"
+  },
+  {
+    "pageid": 2865910,
+    "title": "Durum (bilgisayar)"
+  },
+  {
+    "pageid": 2604262,
+    "title": "Geçiş sistemi"
+  },
+  {
+    "pageid": 2324187,
+    "title": "İletişim sistemleri cebiri"
+  },
+  {
+    "pageid": 55001,
+    "title": "Kâhinli Turing makinesi"
+  },
+  {
+    "pageid": 1944246,
+    "title": "Petri ağı"
+  },
+  {
+    "pageid": 405802,
+    "title": "Sonlu durum makinesi"
+  },
+  {
+    "pageid": 1162044,
+    "title": "Soyut makine"
+  },
+  {
+    "pageid": 897,
+    "title": "Yazılım mühendisliği"
+  },
+  {
+    "pageid": 4496996,
+    "title": "Anti-pattern"
+  },
+  {
+    "pageid": 4495821,
+    "title": "Arayüz ayrımı ilkesi"
+  },
+  {
+    "pageid": 762595,
+    "title": "Atik yazılım geliştirme"
+  },
+  {
+    "pageid": 4498337,
+    "title": "Deprecation"
+  },
+  {
+    "pageid": 263165,
+    "title": "Erken Eniyileme"
+  },
+  {
+    "pageid": 1926639,
+    "title": "İzlenebilirlik"
+  },
+  {
+    "pageid": 4365221,
+    "title": "Kodun yeniden kullanımı"
+  },
+  {
+    "pageid": 2340025,
+    "title": "Kullanıcı deneyimi"
+  },
+  {
+    "pageid": 4494882,
+    "title": "Liskov'un yerine geçme ilkesi"
+  },
+  {
+    "pageid": 2184565,
+    "title": "Sistemler Modelleme"
+  },
+  {
+    "pageid": 3392221,
+    "title": "SOLID"
+  },
+  {
+    "pageid": 349343,
+    "title": "Subjekt Matter Expert"
+  },
+  {
+    "pageid": 459773,
+    "title": "Yazılım mühendisliği tarihi"
+  },
+  {
+    "pageid": 25706,
+    "title": "Tasarım örüntüleri"
+  },
+  {
+    "pageid": 3483855,
+    "title": "Tek sorumluluk ilkesi"
+  },
+  {
+    "pageid": 2139028,
+    "title": "Test senaryosu"
+  },
+  {
+    "pageid": 1562638,
+    "title": "Waterfall model"
+  },
+  {
+    "pageid": 4365107,
+    "title": "Yazılım dağıtımı"
+  },
+  {
+    "pageid": 2740995,
+    "title": "Yazılım geliştirme süreci"
+  },
+  {
+    "pageid": 2776263,
+    "title": "Ivar Jacobson"
+  },
+  {
+    "pageid": 4091543,
+    "title": "Yazılım endüstrisi"
+  },
+  {
+    "pageid": 1396858,
+    "title": "Yazılım geliştirme kiti"
+  },
+  {
+    "pageid": 4494022,
+    "title": "Açıklık-kapalılık ilkesi"
+  },
+  {
+    "pageid": 3582849,
+    "title": "DevOps"
+  },
+  {
+    "pageid": 2286651,
+    "title": "Erken erişim"
+  },
+  {
+    "pageid": 1748685,
+    "title": "Erken yayınla, sık yayınla"
+  },
+  {
+    "pageid": 176553,
+    "title": "Hareketli görüntü düzenleme yazılımları"
+  },
+  {
+    "pageid": 1552879,
+    "title": "Scrum"
+  },
+  {
+    "pageid": 2758895,
+    "title": "Sürekli beta"
+  },
+  {
+    "pageid": 2340202,
+    "title": "Sürüm"
+  },
+  {
+    "pageid": 3527807,
+    "title": "Yazılım adli bilişimi"
+  },
+  {
+    "pageid": 4466104,
+    "title": "Yazılım şirketi"
+  },
+  {
+    "pageid": 1665720,
+    "title": "Yazılım yaşam döngüsü"
+  },
+  {
+    "pageid": 2565167,
+    "title": "Sistem gereksinimleri"
+  },
+  {
+    "pageid": 4367595,
+    "title": "Yazılım güvenliği sağlama"
+  },
+  {
+    "pageid": 4364719,
+    "title": "Yazılım kalite yönetimi"
+  },
+  {
+    "pageid": 1095920,
+    "title": "Yazılım mimarisi"
+  },
+  {
+    "pageid": 4366544,
+    "title": "Alan odaklı tasarım"
+  },
+  {
+    "pageid": 2866363,
+    "title": "Birlikte çalışabilir bilgi sistemleri"
+  },
+  {
+    "pageid": 2175661,
+    "title": "İşlev modeli"
+  },
+  {
+    "pageid": 1731791,
+    "title": "Metatablo"
+  },
+  {
+    "pageid": 1865338,
+    "title": "REST"
+  },
+  {
+    "pageid": 1443047,
+    "title": "Simüle gerçeklik"
+  },
+  {
+    "pageid": 811454,
+    "title": "SOAP"
+  },
+  {
+    "pageid": 1415967,
+    "title": "Web uygulaması"
+  },
+  {
+    "pageid": 2060042,
+    "title": "Program optimizasyonu"
+  },
+  {
+    "pageid": 2295631,
+    "title": "Tip güvenliği"
+  },
+  {
+    "pageid": 4526077,
+    "title": "Dağıtık sürüm kontrolü"
+  },
+  {
+    "pageid": 1665913,
+    "title": "GitHub"
+  },
+  {
+    "pageid": 1145535,
+    "title": "Yazılım tasarımı"
+  },
+  {
+    "pageid": 4506070,
+    "title": "Daha kötüsü daha iyidir"
+  },
+  {
+    "pageid": 424227,
+    "title": "Mimari desen"
+  },
+  {
+    "pageid": 1398337,
+    "title": "Erişilmez kod"
+  },
+  {
+    "pageid": 1398990,
+    "title": "Gereksiz kod"
+  },
+  {
+    "pageid": 4536611,
+    "title": "KISS prensibi"
+  },
+  {
+    "pageid": 1397966,
+    "title": "Ölü kod"
+  },
+  {
+    "pageid": 106682,
+    "title": "Yerli kip"
+  },
+  {
+    "pageid": 205333,
+    "title": "UML"
+  },
+  {
+    "pageid": 2773401,
+    "title": "Grady Booch"
+  },
+  {
+    "pageid": 2781155,
+    "title": "James Rumbaugh"
+  },
+  {
+    "pageid": 2079578,
+    "title": "Bookmarklet"
+  },
+  {
+    "pageid": 352117,
+    "title": "COMET (programlama)"
+  },
+  {
+    "pageid": 370573,
+    "title": "Drupal"
+  },
+  {
+    "pageid": 4530616,
+    "title": "En popüler web sitelerinde kullanılan programlama dilleri"
+  },
+  {
+    "pageid": 1826411,
+    "title": "İstemci tarafı betik"
+  },
+  {
+    "pageid": 1550529,
+    "title": "JQuery"
+  },
+  {
+    "pageid": 3374480,
+    "title": "LAMP"
+  },
+  {
+    "pageid": 4499717,
+    "title": "Web development"
+  },
+  {
+    "pageid": 3025660,
+    "title": "Web geliştirici"
+  },
+  {
+    "pageid": 2059409,
+    "title": "Web kazıma"
+  },
+  {
+    "pageid": 2605999,
+    "title": "WebRTC"
+  },
+  {
+    "pageid": 2223057,
+    "title": "WebSocket"
+  },
+  {
+    "pageid": 2632065,
+    "title": "Terk edilmiş yazılım"
+  },
+  {
+    "pageid": 2060013,
+    "title": "Yazılım bakımı"
+  },
+  {
+    "pageid": 46508,
+    "title": "Yazılım yaması"
+  },
+  {
+    "pageid": 1095923,
+    "title": "Yazılım geliştirme"
+  },
+  {
+    "pageid": 729490,
+    "title": "Werner Becher"
+  },
+  {
+    "pageid": 1418841,
+    "title": "Bram Cohen"
+  },
+  {
+    "pageid": 5145,
+    "title": "Bill Gates"
+  },
+  {
+    "pageid": 3075660,
+    "title": "Glen Schofield"
+  },
+  {
+    "pageid": 2632368,
+    "title": "Hal Finney"
+  },
+  {
+    "pageid": 1150,
+    "title": "İşletim sistemi"
+  },
+  {
+    "pageid": 3516214,
+    "title": "32 bit bilgi işlem"
+  },
+  {
+    "pageid": 105114,
+    "title": "AmigaOS"
+  },
+  {
+    "pageid": 2953963,
+    "title": "Android 12"
+  },
+  {
+    "pageid": 70552,
+    "title": "AROS"
+  },
+  {
+    "pageid": 2862267,
+    "title": "BridgeOS"
+  },
+  {
+    "pageid": 6387,
+    "title": "BSD"
+  },
+  {
+    "pageid": 4670729,
+    "title": "CachyOS"
+  },
+  {
+    "pageid": 1457089,
+    "title": "Canlı sistem"
+  },
+  {
+    "pageid": 2736158,
+    "title": "ColorOS"
+  },
+  {
+    "pageid": 37824,
+    "title": "CP/M"
+  },
+  {
+    "pageid": 37648,
+    "title": "CPL (bilişim)"
+  },
+  {
+    "pageid": 5536,
+    "title": "CPU modları"
+  },
+  {
+    "pageid": 4024531,
+    "title": "CyanogenMod"
+  },
+  {
+    "pageid": 610430,
+    "title": "Çekirdek (bilgisayar bilimi)"
+  },
+  {
+    "pageid": 68349,
+    "title": "Çok kullanıcılı işletim sistemleri"
+  },
+  {
+    "pageid": 5544,
+    "title": "DOS"
+  },
+  {
+    "pageid": 3486135,
+    "title": "Dosya tanımlayıcı"
+  },
+  {
+    "pageid": 2063535,
+    "title": "Elementary OS"
+  },
+  {
+    "pageid": 2064443,
+    "title": "Guix System Distribution"
+  },
+  {
+    "pageid": 11747,
+    "title": "GNU Hurd"
+  },
+  {
+    "pageid": 13179,
+    "title": "HP-UX"
+  },
+  {
+    "pageid": 2467362,
+    "title": "Huawei EMUI"
+  },
+  {
+    "pageid": 29311,
+    "title": "IRIX"
+  },
+  {
+    "pageid": 1299722,
+    "title": "İşlem yönetimi"
+  },
+  {
+    "pageid": 2143157,
+    "title": "İşletim sistemleri listesi"
+  },
+  {
+    "pageid": 1338905,
+    "title": "İşletim sistemlerinin kullanım payı"
+  },
+  {
+    "pageid": 12924,
+    "title": "Klasik Mac OS"
+  },
+  {
+    "pageid": 5537,
+    "title": "Koruma halkası"
+  },
+  {
+    "pageid": 37647,
+    "title": "Korumalı kip"
+  },
+  {
+    "pageid": 2715612,
+    "title": "MacOS Big Sur"
+  },
+  {
+    "pageid": 3122301,
+    "title": "MacOS Monterey"
+  },
+  {
+    "pageid": 1300199,
+    "title": "Makarna yiyen düşünürler sorunu"
+  },
+  {
+    "pageid": 908,
+    "title": "Microsoft Windows"
+  },
+  {
+    "pageid": 9684,
+    "title": "Mikro çekirdek"
+  },
+  {
+    "pageid": 1065,
+    "title": "Minix"
+  },
+  {
+    "pageid": 1171777,
+    "title": "MOSIX"
+  },
+  {
+    "pageid": 9699,
+    "title": "MS-DOS"
+  },
+  {
+    "pageid": 3770593,
+    "title": "MS-DOS 4.0 (çoklu görev)"
+  },
+  {
+    "pageid": 25681,
+    "title": "Newton OS"
+  },
+  {
+    "pageid": 306685,
+    "title": "Novell NetWare"
+  },
+  {
+    "pageid": 11801,
+    "title": "Oracle Solaris"
+  },
+  {
+    "pageid": 5896,
+    "title": "Pardus"
+  },
+  {
+    "pageid": 965146,
+    "title": "Pintos"
+  },
+  {
+    "pageid": 32735,
+    "title": "QDOS"
+  },
+  {
+    "pageid": 978984,
+    "title": "QNX"
+  },
+  {
+    "pageid": 2254988,
+    "title": "Raspberry Pi OS"
+  },
+  {
+    "pageid": 68687,
+    "title": "ReactOS"
+  },
+  {
+    "pageid": 1298803,
+    "title": "Sayfa yer değiştirme algoritması"
+  },
+  {
+    "pageid": 715609,
+    "title": "SchilliX"
+  },
+  {
+    "pageid": 2626955,
+    "title": "SerenityOS"
+  },
+  {
+    "pageid": 207467,
+    "title": "Singularity (işletim sistemi)"
+  },
+  {
+    "pageid": 1698672,
+    "title": "SteamOS"
+  },
+  {
+    "pageid": 474280,
+    "title": "Syllable"
+  },
+  {
+    "pageid": 14868,
+    "title": "Turkix Linux"
+  },
+  {
+    "pageid": 3002943,
+    "title": "TwisterOS"
+  },
+  {
+    "pageid": 1300194,
+    "title": "Uyuyan berber sorunu"
+  },
+  {
+    "pageid": 1197326,
+    "title": "WebOS"
+  },
+  {
+    "pageid": 23886,
+    "title": "Windows 98"
+  },
+  {
+    "pageid": 343258,
+    "title": "Y2K problemi"
+  },
+  {
+    "pageid": 2888569,
+    "title": "Zorin OS"
+  },
+  {
+    "pageid": 1508302,
+    "title": "AliOS"
+  },
+  {
+    "pageid": 3297338,
+    "title": "AsteroidOS"
+  },
+  {
+    "pageid": 4367919,
+    "title": "BareMetal"
+  },
+  {
+    "pageid": 2036352,
+    "title": "BeIA"
+  },
+  {
+    "pageid": 2296075,
+    "title": "CTSS"
+  },
+  {
+    "pageid": 4569839,
+    "title": "DR-DOS"
+  },
+  {
+    "pageid": 1063549,
+    "title": "Edubuntu"
+  },
+  {
+    "pageid": 2906532,
+    "title": "EulerOS"
+  },
+  {
+    "pageid": 143430,
+    "title": "Fluxbuntu"
+  },
+  {
+    "pageid": 2154959,
+    "title": "Google Fuchsia"
+  },
+  {
+    "pageid": 1173234,
+    "title": "Guadalinex"
+  },
+  {
+    "pageid": 2470210,
+    "title": "İOS 13"
+  },
+  {
+    "pageid": 3345198,
+    "title": "İOS 16"
+  },
+  {
+    "pageid": 2538525,
+    "title": "Kylin"
+  },
+  {
+    "pageid": 2533024,
+    "title": "LineageOS"
+  },
+  {
+    "pageid": 4261454,
+    "title": "MacOS Sequoia"
+  },
+  {
+    "pageid": 3559329,
+    "title": "MacOS Sonoma"
+  },
+  {
+    "pageid": 151197,
+    "title": "Nucleus RTOS"
+  },
+  {
+    "pageid": 58933,
+    "title": "OS/2"
+  },
+  {
+    "pageid": 1077466,
+    "title": "Ubuntu Mobile"
+  },
+  {
+    "pageid": 134708,
+    "title": "Unixware"
+  },
+  {
+    "pageid": 2716127,
+    "title": "WatchOS 7"
+  },
+  {
+    "pageid": 1535651,
+    "title": "Windows RT"
+  },
+  {
+    "pageid": 247051,
+    "title": "Xandros"
+  },
+  {
+    "pageid": 3455865,
+    "title": "3+Share"
+  },
+  {
+    "pageid": 1447955,
+    "title": "Ağ işletim sistemi"
+  },
+  {
+    "pageid": 3885829,
+    "title": "AppleTalk"
+  },
+  {
+    "pageid": 2907318,
+    "title": "OpenWrt"
+  },
+  {
+    "pageid": 3370935,
+    "title": "SONiC (işletim sistemi)"
+  },
+  {
+    "pageid": 3370941,
+    "title": "ZyNOS"
+  },
+  {
+    "pageid": 3536897,
+    "title": "A/UX"
+  },
+  {
+    "pageid": 2124876,
+    "title": "App Store (macOS)"
+  },
+  {
+    "pageid": 2913447,
+    "title": "Apple işletim sistemleri listesi"
+  },
+  {
+    "pageid": 1561810,
+    "title": "Darwin (işletim sistemi)"
+  },
+  {
+    "pageid": 1212815,
+    "title": "İOS"
+  },
+  {
+    "pageid": 2407963,
+    "title": "İPadOS"
+  },
+  {
+    "pageid": 3600767,
+    "title": "İPadOS 13"
+  },
+  {
+    "pageid": 22785,
+    "title": "MacOS"
+  },
+  {
+    "pageid": 1817685,
+    "title": "WatchOS"
+  },
+  {
+    "pageid": 4506656,
+    "title": "Ampere Computing"
+  },
+  {
+    "pageid": 495187,
+    "title": "Android"
+  },
+  {
+    "pageid": 1487944,
+    "title": "BlackBerry 10"
+  },
+  {
+    "pageid": 1151666,
+    "title": "BlackBerry OS"
+  },
+  {
+    "pageid": 1510619,
+    "title": "BlackBerry Tablet OS"
+  },
+  {
+    "pageid": 1131409,
+    "title": "Chromium OS"
+  },
+  {
+    "pageid": 104942,
+    "title": "ECos"
+  },
+  {
+    "pageid": 3016913,
+    "title": "Fire OS"
+  },
+  {
+    "pageid": 1597689,
+    "title": "Firefox OS"
+  },
+  {
+    "pageid": 7283,
+    "title": "FreeBSD"
+  },
+  {
+    "pageid": 115240,
+    "title": "FreeRTOS"
+  },
+  {
+    "pageid": 1141875,
+    "title": "Chrome OS"
+  },
+  {
+    "pageid": 106890,
+    "title": "JavaOS"
+  },
+  {
+    "pageid": 2926614,
+    "title": "KaiOS"
+  },
+  {
+    "pageid": 1596259,
+    "title": "Kali Linux"
+  },
+  {
+    "pageid": 105203,
+    "title": "LynxOS"
+  },
+  {
+    "pageid": 3344325,
+    "title": "MacOS Ventura"
+  },
+  {
+    "pageid": 620525,
+    "title": "Maemo"
+  },
+  {
+    "pageid": 1348585,
+    "title": "MeeGo"
+  },
+  {
+    "pageid": 2154215,
+    "title": "Nokia Asha platform"
+  },
+  {
+    "pageid": 2578977,
+    "title": "OpenBSD sürüm geçmişi"
+  },
+  {
+    "pageid": 3283150,
+    "title": "Plan 9 (işletim sistemi)"
+  },
+  {
+    "pageid": 3470527,
+    "title": "RIOT (işletim sistemi)"
+  },
+  {
+    "pageid": 3254826,
+    "title": "RISC OS"
+  },
+  {
+    "pageid": 2295134,
+    "title": "Sailfish (işletim sistemi)"
+  },
+  {
+    "pageid": 6655,
+    "title": "Symbian (işletim sistemi)"
+  },
+  {
+    "pageid": 1460264,
+    "title": "Tizen"
+  },
+  {
+    "pageid": 106867,
+    "title": "VxWorks"
+  },
+  {
+    "pageid": 1936004,
+    "title": "Windows 10 Mobile"
+  },
+  {
+    "pageid": 3000144,
+    "title": "Windows 11"
+  },
+  {
+    "pageid": 74111,
+    "title": "Windows CE"
+  },
+  {
+    "pageid": 1335943,
+    "title": "Windows IoT"
+  },
+  {
+    "pageid": 25554,
+    "title": "Windows Mobile"
+  },
+  {
+    "pageid": 1350644,
+    "title": "Windows Phone"
+  },
+  {
+    "pageid": 2139334,
+    "title": "Windows Phone 8.1"
+  },
+  {
+    "pageid": 31385,
+    "title": "Bellek yönetimi"
+  },
+  {
+    "pageid": 2537370,
+    "title": "Bellek segmentasyonu"
+  },
+  {
+    "pageid": 4493836,
+    "title": "Bölge tabanlı bellek yönetimi"
+  },
+  {
+    "pageid": 1188411,
+    "title": "Çöp toplama (bilgisayar bilimi)"
+  },
+  {
+    "pageid": 1398707,
+    "title": "Deadlock"
+  },
+  {
+    "pageid": 2314752,
+    "title": "ZRAM"
+  },
+  {
+    "pageid": 1738006,
+    "title": ".DS Store"
+  },
+  {
+    "pageid": 4114587,
+    "title": "Bağlama (bilgisayar bilimi)"
+  },
+  {
+    "pageid": 900450,
+    "title": "Bilgisayar dosyası"
+  },
+  {
+    "pageid": 1312931,
+    "title": "COM (dosya uzantısı)"
+  },
+  {
+    "pageid": 1891926,
+    "title": "Dizin (bilgisayar)"
+  },
+  {
+    "pageid": 2632057,
+    "title": "Dosya arşivleyici"
+  },
+  {
+    "pageid": 3522999,
+    "title": "Dosya sistemi"
+  },
+  {
+    "pageid": 889522,
+    "title": "Düğüm (Unix dosya sistemi)"
+  },
+  {
+    "pageid": 908189,
+    "title": "Ext"
+  },
+  {
+    "pageid": 154342,
+    "title": "Ext2"
+  },
+  {
+    "pageid": 154341,
+    "title": "Ext3"
+  },
+  {
+    "pageid": 1066919,
+    "title": "Ext4"
+  },
+  {
+    "pageid": 1971,
+    "title": "FAT"
+  },
+  {
+    "pageid": 3350449,
+    "title": "Geçici klasör"
+  },
+  {
+    "pageid": 1556320,
+    "title": "Hard Link"
+  },
+  {
+    "pageid": 1584646,
+    "title": "ISO 9660"
+  },
+  {
+    "pageid": 127719,
+    "title": "NTFS"
+  },
+  {
+    "pageid": 1454432,
+    "title": "Veri parçalama"
+  },
+  {
+    "pageid": 2310404,
+    "title": "YAFFS"
+  },
+  {
+    "pageid": 9732,
+    "title": "Amoeba işletim sistemi"
+  },
+  {
+    "pageid": 3358373,
+    "title": "Barrelfish"
+  },
+  {
+    "pageid": 1923161,
+    "title": "Cairo (işletim sistemi)"
+  },
+  {
+    "pageid": 2989842,
+    "title": "HarmonyOS"
+  },
+  {
+    "pageid": 3536849,
+    "title": "386BSD"
+  },
+  {
+    "pageid": 44878,
+    "title": "BeOS"
+  },
+  {
+    "pageid": 2878910,
+    "title": "BSD/OS"
+  },
+  {
+    "pageid": 3536411,
+    "title": "Coherent (işletim sistemi)"
+  },
+  {
+    "pageid": 2294245,
+    "title": "EPOC (işletim sistemi)"
+  },
+  {
+    "pageid": 3454867,
+    "title": "FlexOS"
+  },
+  {
+    "pageid": 212753,
+    "title": "IBM PC-DOS"
+  },
+  {
+    "pageid": 2324530,
+    "title": "Magic Cap (arabirim)"
+  },
+  {
+    "pageid": 1702927,
+    "title": "Multics"
+  },
+  {
+    "pageid": 1186393,
+    "title": "NextStep"
+  },
+  {
+    "pageid": 147674,
+    "title": "OpenSolaris"
+  },
+  {
+    "pageid": 25126,
+    "title": "Palm OS"
+  },
+  {
+    "pageid": 4567842,
+    "title": "Penbex OS"
+  },
+  {
+    "pageid": 3016267,
+    "title": "Research Unix"
+  },
+  {
+    "pageid": 3592457,
+    "title": "SHARE İşletim Sistemi"
+  },
+  {
+    "pageid": 3455768,
+    "title": "SunOS"
+  },
+  {
+    "pageid": 2290979,
+    "title": "Symbian Anna"
+  },
+  {
+    "pageid": 2291145,
+    "title": "Symbian Belle"
+  },
+  {
+    "pageid": 3536901,
+    "title": "Ultrix"
+  },
+  {
+    "pageid": 2117244,
+    "title": "Linkat"
+  },
+  {
+    "pageid": 3559417,
+    "title": "Minix 3"
+  },
+  {
+    "pageid": 30644,
+    "title": "Windows 2000"
+  },
+  {
+    "pageid": 30642,
+    "title": "Windows Me"
+  },
+  {
+    "pageid": 1333712,
+    "title": "Windows Vista'ya yönelik eleştiriler"
+  },
+  {
+    "pageid": 2214142,
+    "title": "Android Things"
+  },
+  {
+    "pageid": 2951303,
+    "title": "Cosmos (işletim sistemi)"
+  },
+  {
+    "pageid": 52210,
+    "title": "FreeDOS"
+  },
+  {
+    "pageid": 99977,
+    "title": "Gömülü Linux"
+  },
+  {
+    "pageid": 4438875,
+    "title": "Gömülü işletim sistemi"
+  },
+  {
+    "pageid": 110694,
+    "title": "Mobilinux"
+  },
+  {
+    "pageid": 105208,
+    "title": "Prex"
+  },
+  {
+    "pageid": 152282,
+    "title": "RTOS"
+  },
+  {
+    "pageid": 2155550,
+    "title": "Seri 30"
+  },
+  {
+    "pageid": 2154688,
+    "title": "Seri 30+"
+  },
+  {
+    "pageid": 2154674,
+    "title": "Seri 40"
+  },
+  {
+    "pageid": 2155531,
+    "title": "Seri 80 (yazılım platformu)"
+  },
+  {
+    "pageid": 2155547,
+    "title": "Seri 90 (yazılım platformu)"
+  },
+  {
+    "pageid": 2291277,
+    "title": "Symbian Vakfı"
+  },
+  {
+    "pageid": 2154356,
+    "title": "Windows Embedded ce 6.0"
+  },
+  {
+    "pageid": 2154458,
+    "title": "Windows Embedded Industry"
+  },
+  {
+    "pageid": 115266,
+    "title": "Windows XP Embedded"
+  },
+  {
+    "pageid": 3571347,
+    "title": "HelenOS"
+  },
+  {
+    "pageid": 3514971,
+    "title": "Hobi amaçlı işletim sistemi"
+  },
+  {
+    "pageid": 3423303,
+    "title": "KolibriOS"
+  },
+  {
+    "pageid": 4367109,
+    "title": "MenuetOS"
+  },
+  {
+    "pageid": 3556661,
+    "title": "Phantom OS"
+  },
+  {
+    "pageid": 3473171,
+    "title": "Redox (işletim sistemi)"
+  },
+  {
+    "pageid": 44629,
+    "title": "SkyOS"
+  },
+  {
+    "pageid": 2715887,
+    "title": "TempleOS"
+  },
+  {
+    "pageid": 67889,
+    "title": "AIX"
+  },
+  {
+    "pageid": 3346564,
+    "title": "IBM i"
+  },
+  {
+    "pageid": 3345552,
+    "title": "Qshell"
+  },
+  {
+    "pageid": 3592507,
+    "title": "SHARE (bilişim)"
+  },
+  {
+    "pageid": 2913382,
+    "title": "Mac işletim sistemleri"
+  },
+  {
+    "pageid": 2019,
+    "title": "Unix"
+  },
+  {
+    "pageid": 3459406,
+    "title": "GEM (masaüstü ortamı)"
+  },
+  {
+    "pageid": 3407733,
+    "title": "İOS sürüm listesi"
+  },
+  {
+    "pageid": 3372171,
+    "title": "Linux dağıtımları listesi"
+  },
+  {
+    "pageid": 2921077,
+    "title": "Microsoft işletim sistemleri listesi"
+  },
+  {
+    "pageid": 3281870,
+    "title": "Unix sistemlerinin listesi"
+  },
+  {
+    "pageid": 1797818,
+    "title": "Ad Hoc Ağı"
+  },
+  {
+    "pageid": 1812666,
+    "title": "Ağ adli bilişimi"
+  },
+  {
+    "pageid": 2884994,
+    "title": "Bağlantı noktası (bilgisayar ağı)"
+  },
+  {
+    "pageid": 1291069,
+    "title": "Eduroam"
+  },
+  {
+    "pageid": 1354692,
+    "title": "Ekstranet"
+  },
+  {
+    "pageid": 1298830,
+    "title": "Ev ağı"
+  },
+  {
+    "pageid": 299757,
+    "title": "FDDI"
+  },
+  {
+    "pageid": 1443213,
+    "title": "Hop (telekomünikasyon)"
+  },
+  {
+    "pageid": 9014,
+    "title": "IP yönlendirme"
+  },
+  {
+    "pageid": 1443817,
+    "title": "IPv6 Adres"
+  },
+  {
+    "pageid": 11410,
+    "title": "İntranet"
+  },
+  {
+    "pageid": 24045,
+    "title": "Kablosuz dağıtım sistemi"
+  },
+  {
+    "pageid": 1101000,
+    "title": "Kampüs ağı"
+  },
+  {
+    "pageid": 2400089,
+    "title": "Kanal erişim yöntemi"
+  },
+  {
+    "pageid": 610685,
+    "title": "Localhost"
+  },
+  {
+    "pageid": 830159,
+    "title": "Mantıksal bağlantı kontrolu"
+  },
+  {
+    "pageid": 828972,
+    "title": "Mesh topolojisi"
+  },
+  {
+    "pageid": 1453052,
+    "title": "Metropol alan ağı"
+  },
+  {
+    "pageid": 47377,
+    "title": "NAT"
+  },
+  {
+    "pageid": 1350424,
+    "title": "Point-to-Point Protocol over Ethernet"
+  },
+  {
+    "pageid": 2211906,
+    "title": "Power over Ethernet"
+  },
+  {
+    "pageid": 1097584,
+    "title": "Real Time Streaming Protocol"
+  },
+  {
+    "pageid": 30030,
+    "title": "SD WLAN"
+  },
+  {
+    "pageid": 1446515,
+    "title": "SMDS"
+  },
+  {
+    "pageid": 2357798,
+    "title": "Sunucu adı"
+  },
+  {
+    "pageid": 1136862,
+    "title": "Sunucu kütüğü"
+  },
+  {
+    "pageid": 1298854,
+    "title": "Supernet"
+  },
+  {
+    "pageid": 1450903,
+    "title": "Ters Vekil Sunucusu"
+  },
+  {
+    "pageid": 207885,
+    "title": "Wi-Fi İttifakı"
+  },
+  {
+    "pageid": 1046988,
+    "title": "WiPeer"
+  },
+  {
+    "pageid": 610686,
+    "title": "XAMPP"
+  },
+  {
+    "pageid": 1632364,
+    "title": "Yönlendirici tümleşmesi"
+  },
+  {
+    "pageid": 5070,
+    "title": "Bilgisayar ağı"
+  },
+  {
+    "pageid": 75878,
+    "title": "Abstract Syntax Notation One"
+  },
+  {
+    "pageid": 2112109,
+    "title": "ACK mesajı"
+  },
+  {
+    "pageid": 2295932,
+    "title": "Ağ akışı"
+  },
+  {
+    "pageid": 3594159,
+    "title": "Ağ kapasitesi"
+  },
+  {
+    "pageid": 14725,
+    "title": "Ağ katmanı"
+  },
+  {
+    "pageid": 1432788,
+    "title": "CANopen"
+  },
+  {
+    "pageid": 657730,
+    "title": "Dağıtılmış Hash Tablosu"
+  },
+  {
+    "pageid": 3031788,
+    "title": "Dark web"
+  },
+  {
+    "pageid": 2182547,
+    "title": "Dosya transferi"
+  },
+  {
+    "pageid": 1609745,
+    "title": "Düzensiz teslim"
+  },
+  {
+    "pageid": 165475,
+    "title": "EIA-485"
+  },
+  {
+    "pageid": 2397247,
+    "title": "Fırsatçı Kablosuz Şifreleme"
+  },
+  {
+    "pageid": 6199,
+    "title": "Geniş alan ağı"
+  },
+  {
+    "pageid": 648838,
+    "title": "Gigabit arayüz çevirici"
+  },
+  {
+    "pageid": 830785,
+    "title": "H.248"
+  },
+  {
+    "pageid": 478947,
+    "title": "Hub (bilgisayar)"
+  },
+  {
+    "pageid": 252500,
+    "title": "IEEE-488"
+  },
+  {
+    "pageid": 22085,
+    "title": "İletişim protokolü"
+  },
+  {
+    "pageid": 5419,
+    "title": "İstemci"
+  },
+  {
+    "pageid": 82622,
+    "title": "Kablosuz erişim noktası"
+  },
+  {
+    "pageid": 609580,
+    "title": "Kablosuz geniş alan ağı"
+  },
+  {
+    "pageid": 960271,
+    "title": "Layer 2 Tunneling Protocol"
+  },
+  {
+    "pageid": 36018,
+    "title": "Network News Transfer Protocol"
+  },
+  {
+    "pageid": 14727,
+    "title": "Oturum katmanı"
+  },
+  {
+    "pageid": 455291,
+    "title": "Papatya zinciri"
+  },
+  {
+    "pageid": 149940,
+    "title": "Paralel bağlantı noktası"
+  },
+  {
+    "pageid": 3645079,
+    "title": "Plesiokron sistem"
+  },
+  {
+    "pageid": 537851,
+    "title": "QoS (port önceliği)"
+  },
+  {
+    "pageid": 279086,
+    "title": "Sanal sunucu"
+  },
+  {
+    "pageid": 1445784,
+    "title": "Serial Line IP (SLIP)"
+  },
+  {
+    "pageid": 52208,
+    "title": "SFTP"
+  },
+  {
+    "pageid": 2845113,
+    "title": "SOAP-over-UDP"
+  },
+  {
+    "pageid": 453216,
+    "title": "Zombi bilgisayar"
+  },
+  {
+    "pageid": 1454585,
+    "title": "Ağ arabirim denetleyicisi"
+  },
+  {
+    "pageid": 1903339,
+    "title": "Ağ istihbaratı"
+  },
+  {
+    "pageid": 2060294,
+    "title": "Chromecast"
+  },
+  {
+    "pageid": 117659,
+    "title": "Ağ anahtarı"
+  },
+  {
+    "pageid": 1547515,
+    "title": "Dağıtıcı"
+  },
+  {
+    "pageid": 3546340,
+    "title": "Ethernet hub"
+  },
+  {
+    "pageid": 2836561,
+    "title": "Host (ağ)"
+  },
+  {
+    "pageid": 1390386,
+    "title": "Kategori 1 kablo"
+  },
+  {
+    "pageid": 1390389,
+    "title": "Kategori 2 kablo"
+  },
+  {
+    "pageid": 1390445,
+    "title": "Kategori 3 kablo"
+  },
+  {
+    "pageid": 1390370,
+    "title": "Kategori 4 kablo"
+  },
+  {
+    "pageid": 1390359,
+    "title": "Kategori 5 kablo"
+  },
+  {
+    "pageid": 1390736,
+    "title": "Kategori 5e kablo"
+  },
+  {
+    "pageid": 1390348,
+    "title": "Kategori 6 kablo"
+  },
+  {
+    "pageid": 1390496,
+    "title": "Kategori 7 kablo"
+  },
+  {
+    "pageid": 1390500,
+    "title": "Kategori 7a kablo"
+  },
+  {
+    "pageid": 1390735,
+    "title": "Kategori 8 kablo"
+  },
+  {
+    "pageid": 118391,
+    "title": "Ağ köprüsü"
+  },
+  {
+    "pageid": 2231949,
+    "title": "Nexus Q"
+  },
+  {
+    "pageid": 1388109,
+    "title": "Patch panel"
+  },
+  {
+    "pageid": 3843302,
+    "title": "RJ11"
+  },
+  {
+    "pageid": 2652012,
+    "title": "Taşınabilir medya oynatıcı"
+  },
+  {
+    "pageid": 1390740,
+    "title": "Terminal giriş kontrol ünitesi"
+  },
+  {
+    "pageid": 1390516,
+    "title": "TIA/EIA-568"
+  },
+  {
+    "pageid": 1390519,
+    "title": "TIA/EIA-568A"
+  },
+  {
+    "pageid": 2358531,
+    "title": "TP-Link"
+  },
+  {
+    "pageid": 3607225,
+    "title": "Yapısal kablolama"
+  },
+  {
+    "pageid": 817652,
+    "title": "Ed2k"
+  },
+  {
+    "pageid": 3588824,
+    "title": "Napster"
+  },
+  {
+    "pageid": 2773344,
+    "title": "Wirehog"
+  },
+  {
+    "pageid": 3641750,
+    "title": "10 Gigabit Ethernet"
+  },
+  {
+    "pageid": 2397570,
+    "title": "ARP zehirlenmesi"
+  },
+  {
+    "pageid": 599801,
+    "title": "CSMA\\CD"
+  },
+  {
+    "pageid": 14485,
+    "title": "Ethernet"
+  },
+  {
+    "pageid": 831316,
+    "title": "Ethernet 2 Çerçeveleme"
+  },
+  {
+    "pageid": 2650830,
+    "title": "Gigabit Ethernet"
+  },
+  {
+    "pageid": 3546416,
+    "title": "Promiscuous Mode"
+  },
+  {
+    "pageid": 3527909,
+    "title": "Robert Metcalfe"
+  },
+  {
+    "pageid": 2616236,
+    "title": "Terabit Ethernet"
+  },
+  {
+    "pageid": 1454542,
+    "title": "VLAN Trunking Protocol"
+  },
+  {
+    "pageid": 3424512,
+    "title": "OpenMediaVault"
+  },
+  {
+    "pageid": 414035,
+    "title": "Windows Home Server"
+  },
+  {
+    "pageid": 2157491,
+    "title": "Windows Home Server 2011"
+  },
+  {
+    "pageid": 3596401,
+    "title": "Kwangmyong"
+  },
+  {
+    "pageid": 1704385,
+    "title": "NATO CRONOS"
+  },
+  {
+    "pageid": 6861,
+    "title": "X.25"
+  },
+  {
+    "pageid": 1611458,
+    "title": "ACK saldırısı"
+  },
+  {
+    "pageid": 2722273,
+    "title": "Açık vekil"
+  },
+  {
+    "pageid": 3286001,
+    "title": "Ağ güvenliği"
+  },
+  {
+    "pageid": 2137409,
+    "title": "Armitage"
+  },
+  {
+    "pageid": 2229212,
+    "title": "Aynı Kök Politikası"
+  },
+  {
+    "pageid": 1612130,
+    "title": "Bal küpü"
+  },
+  {
+    "pageid": 2227832,
+    "title": "Birleşik Tehdit Yönetimi"
+  },
+  {
+    "pageid": 2054966,
+    "title": "Botnet"
+  },
+  {
+    "pageid": 1809751,
+    "title": "Derin paket inceleme"
+  },
+  {
+    "pageid": 1088146,
+    "title": "DMZ"
+  },
+  {
+    "pageid": 3561502,
+    "title": "Güvenlik açığı"
+  },
+  {
+    "pageid": 1609007,
+    "title": "IEEE 802.1X"
+  },
+  {
+    "pageid": 1608651,
+    "title": "IP spoofing"
+  },
+  {
+    "pageid": 2615646,
+    "title": "Ipfirewall"
+  },
+  {
+    "pageid": 2568653,
+    "title": "İndirgeme saldırısı"
+  },
+  {
+    "pageid": 282251,
+    "title": "Kerberos (iletişim kuralı)"
+  },
+  {
+    "pageid": 1803615,
+    "title": "LM NTLM şifreleme"
+  },
+  {
+    "pageid": 3532527,
+    "title": "Microsoft SmartScreen"
+  },
+  {
+    "pageid": 2984344,
+    "title": "Owasp"
+  },
+  {
+    "pageid": 2032641,
+    "title": "PacketFence"
+  },
+  {
+    "pageid": 1714736,
+    "title": "Paket çözümleyicisi"
+  },
+  {
+    "pageid": 1782102,
+    "title": "POODLE"
+  },
+  {
+    "pageid": 2023415,
+    "title": "Sahtecilik saldırısı"
+  },
+  {
+    "pageid": 2322865,
+    "title": "Saldırı ağaçları"
+  },
+  {
+    "pageid": 2141941,
+    "title": "Saldırı engelleme sistemleri"
+  },
+  {
+    "pageid": 1298070,
+    "title": "Saldırı tespit sistemleri"
+  },
+  {
+    "pageid": 1434041,
+    "title": "Servis dışı bırakma saldırısı"
+  },
+  {
+    "pageid": 1809747,
+    "title": "Session Border Controller"
+  },
+  {
+    "pageid": 2129159,
+    "title": "SoftEther VPN"
+  },
+  {
+    "pageid": 2548466,
+    "title": "Tarayıcı izolasyonu"
+  },
+  {
+    "pageid": 1447983,
+    "title": "UDP Saldırısı"
+  },
+  {
+    "pageid": 198745,
+    "title": "Virtual private server"
+  },
+  {
+    "pageid": 24033,
+    "title": "WEP"
+  },
+  {
+    "pageid": 135997,
+    "title": "Wi-Fi Protected Access"
+  },
+  {
+    "pageid": 1899334,
+    "title": "XSRF"
+  },
+  {
+    "pageid": 2874429,
+    "title": "Bitcoin çatalları listesi"
+  },
+  {
+    "pageid": 3559390,
+    "title": "Kullanıcı aracısı"
+  },
+  {
+    "pageid": 27798,
+    "title": "Kablosuz ağ"
+  },
+  {
+    "pageid": 2186821,
+    "title": "Ağ dökümü"
+  },
+  {
+    "pageid": 2133142,
+    "title": "AirDrop"
+  },
+  {
+    "pageid": 2138728,
+    "title": "AirPlay"
+  },
+  {
+    "pageid": 2128117,
+    "title": "Android Beam"
+  },
+  {
+    "pageid": 2043965,
+    "title": "Bölgesel Konumlama ve Zamanlama Sistemi (Türkiye)"
+  },
+  {
+    "pageid": 2614194,
+    "title": "Genişletilebilir Kimlik Doğrulama Protokolü"
+  },
+  {
+    "pageid": 511703,
+    "title": "GiFi"
+  },
+  {
+    "pageid": 3600783,
+    "title": "GloMoSim"
+  },
+  {
+    "pageid": 1298867,
+    "title": "IEEE 802.20"
+  },
+  {
+    "pageid": 2194190,
+    "title": "İ-mode"
+  },
+  {
+    "pageid": 1563942,
+    "title": "Kablosuz iletişim"
+  },
+  {
+    "pageid": 169839,
+    "title": "Kablosuz uygulama protokolü"
+  },
+  {
+    "pageid": 3547961,
+    "title": "Kablosuz yönlendirici"
+  },
+  {
+    "pageid": 1158656,
+    "title": "Kavramsal radyo"
+  },
+  {
+    "pageid": 2049202,
+    "title": "Li-Fi"
+  },
+  {
+    "pageid": 2965178,
+    "title": "LoRa"
+  },
+  {
+    "pageid": 1086844,
+    "title": "Örgü topolojisi"
+  },
+  {
+    "pageid": 1750287,
+    "title": "Radwin"
+  },
+  {
+    "pageid": 887982,
+    "title": "Radyolink"
+  },
+  {
+    "pageid": 2303464,
+    "title": "Tethering"
+  },
+  {
+    "pageid": 2818915,
+    "title": "Twimight"
+  },
+  {
+    "pageid": 49062,
+    "title": "UMTS"
+  },
+  {
+    "pageid": 3553147,
+    "title": "USB modem"
+  },
+  {
+    "pageid": 131939,
+    "title": "Wi-Fi"
+  },
+  {
+    "pageid": 2166618,
+    "title": "WiBro"
+  },
+  {
+    "pageid": 21472,
+    "title": "WiMAX"
+  },
+  {
+    "pageid": 282668,
+    "title": "Wireless LAN"
+  },
+  {
+    "pageid": 3711248,
+    "title": "Yakınlık kartı"
+  },
+  {
+    "pageid": 1448752,
+    "title": "ZigBee"
+  },
+  {
+    "pageid": 2892961,
+    "title": "Akıllı hoparlör"
+  },
+  {
+    "pageid": 1607739,
+    "title": "Elektromanyetik aşırı duyarlılık"
+  },
+  {
+    "pageid": 2916346,
+    "title": "Frekans seçici yüzey"
+  },
+  {
+    "pageid": 80673,
+    "title": "İnsansız hava aracı"
+  },
+  {
+    "pageid": 2203700,
+    "title": "Logitech Unifying alıcı"
+  },
+  {
+    "pageid": 2273441,
+    "title": "Mobile World Congress"
+  },
+  {
+    "pageid": 247140,
+    "title": "NFC"
+  },
+  {
+    "pageid": 1725670,
+    "title": "S-GPS"
+  },
+  {
+    "pageid": 13336,
+    "title": "Kişisel alan ağı"
+  },
+  {
+    "pageid": 84011,
+    "title": "IEEE 1394"
+  },
+  {
+    "pageid": 52272,
+    "title": "LogMeIn Hamachi"
+  },
+  {
+    "pageid": 3519265,
+    "title": "PAX"
+  },
+  {
+    "pageid": 3599020,
+    "title": "Ağ emülasyonu"
+  },
+  {
+    "pageid": 4215511,
+    "title": "Alt ağ"
+  },
+  {
+    "pageid": 2934631,
+    "title": "Bankalararası Finansal Telekomünikasyon Derneği"
+  },
+  {
+    "pageid": 3406263,
+    "title": "Darknet"
+  },
+  {
+    "pageid": 1598957,
+    "title": "Devre anahtarlama"
+  },
+  {
+    "pageid": 1807694,
+    "title": "Fiber-xDSL"
+  },
+  {
+    "pageid": 30761,
+    "title": "İnternet (terim isim)"
+  },
+  {
+    "pageid": 4629486,
+    "title": "MobileNetV2"
+  },
+  {
+    "pageid": 520778,
+    "title": "OSI modeli"
+  },
+  {
+    "pageid": 387032,
+    "title": "Sinirsel şebeke"
+  },
+  {
+    "pageid": 1736731,
+    "title": "Telekomünikasyon şebekesi"
+  },
+  {
+    "pageid": 2174604,
+    "title": "Yayın etki alanı"
+  },
+  {
+    "pageid": 12099,
+    "title": "Modem"
+  },
+  {
+    "pageid": 1299689,
+    "title": "Modemler İçin Bağlantı Erişim Prosedürü"
+  },
+  {
+    "pageid": 2494803,
+    "title": "Satellaview"
+  },
+  {
+    "pageid": 858168,
+    "title": "Video on demand"
+  },
+  {
+    "pageid": 1668134,
+    "title": "Hulu"
+  },
+  {
+    "pageid": 242670,
+    "title": "Joost"
+  },
+  {
+    "pageid": 3711072,
+    "title": "Verizon Communications"
+  },
+  {
+    "pageid": 12923,
+    "title": "Bluetooth"
+  },
+  {
+    "pageid": 1107613,
+    "title": "Datagram"
+  },
+  {
+    "pageid": 2297248,
+    "title": "OMA Device Management"
+  },
+  {
+    "pageid": 58774,
+    "title": "RS-232"
+  },
+  {
+    "pageid": 333587,
+    "title": "İnternet"
+  },
+  {
+    "pageid": 4212128,
+    "title": ".arpa"
+  },
+  {
+    "pageid": 4211333,
+    "title": ".ngo ve .ong"
+  },
+  {
+    "pageid": 1826378,
+    "title": "Bağlantı (internet)"
+  },
+  {
+    "pageid": 2020253,
+    "title": "İnternet dolandırıcılığı"
+  },
+  {
+    "pageid": 3321608,
+    "title": "Friend-to-friend"
+  },
+  {
+    "pageid": 2389402,
+    "title": "I2P"
+  },
+  {
+    "pageid": 1513248,
+    "title": "Indie Shuffle"
+  },
+  {
+    "pageid": 4415178,
+    "title": "IP adres havuzu"
+  },
+  {
+    "pageid": 1032717,
+    "title": "İnternet ilanı"
+  },
+  {
+    "pageid": 153405,
+    "title": "İnternet Mühendisliği Görev Gücü"
+  },
+  {
+    "pageid": 690754,
+    "title": "İnternet kafe"
+  },
+  {
+    "pageid": 2726859,
+    "title": "Küresel İnternet kullanımı"
+  },
+  {
+    "pageid": 4211018,
+    "title": ".nato"
+  },
+  {
+    "pageid": 1812550,
+    "title": "Ön ödeme dolandırıcılığı"
+  },
+  {
+    "pageid": 1454550,
+    "title": "Paket anahtarlama"
+  },
+  {
+    "pageid": 119747,
+    "title": "İnternet pornografisi"
+  },
+  {
+    "pageid": 4214134,
+    "title": "Public Interest Registry"
+  },
+  {
+    "pageid": 2889302,
+    "title": "QAnon"
+  },
+  {
+    "pageid": 53654,
+    "title": "RARP sunucusu"
+  },
+  {
+    "pageid": 312365,
+    "title": "RFC"
+  },
+  {
+    "pageid": 504831,
+    "title": "Silk Road"
+  },
+  {
+    "pageid": 1407344,
+    "title": "Transport Relay Translation"
+  },
+  {
+    "pageid": 4255994,
+    "title": "Uluslararası alan adı"
+  },
+  {
+    "pageid": 1444440,
+    "title": "Varsayılan ağ geçidi"
+  },
+  {
+    "pageid": 1094,
+    "title": "Web tarayıcısı"
+  },
+  {
+    "pageid": 3770080,
+    "title": "Akademik veritabanları ve arama motorları listesi"
+  },
+  {
+    "pageid": 1455545,
+    "title": "Dillerin İnternet üzerindeki kullanılımı"
+  },
+  {
+    "pageid": 2895985,
+    "title": "İnternet hızlarına göre ülkeler listesi"
+  },
+  {
+    "pageid": 2532806,
+    "title": "Netflix orijinal içerikleri listesi"
+  },
+  {
+    "pageid": 2724613,
+    "title": "İnternet öncüleri listesi"
+  },
+  {
+    "pageid": 3530976,
+    "title": "Posta sunucusu yazılımı listesi"
+  },
+  {
+    "pageid": 2665142,
+    "title": "Soru-cevap siteleri listesi"
+  },
+  {
+    "pageid": 661581,
+    "title": "Ülkelere göre internet kullanıcısı sayısı listesi"
+  },
+  {
+    "pageid": 34849,
+    "title": ".eu"
+  },
+  {
+    "pageid": 2787053,
+    "title": "Uztelecom"
+  },
+  {
+    "pageid": 4254069,
+    "title": ".swiss"
+  },
+  {
+    "pageid": 68861,
+    "title": "Alan adı"
+  },
+  {
+    "pageid": 2652461,
+    "title": "Domain hack"
+  },
+  {
+    "pageid": 4198988,
+    "title": "İkinci seviye alan adı"
+  },
+  {
+    "pageid": 4255433,
+    "title": "UDRP"
+  },
+  {
+    "pageid": 36455,
+    "title": "Üst seviye alan adı"
+  },
+  {
+    "pageid": 68858,
+    "title": "Whois"
+  },
+  {
+    "pageid": 694801,
+    "title": "E-Devlet (Türkiye)"
+  },
+  {
+    "pageid": 697634,
+    "title": "E-Okul"
+  },
+  {
+    "pageid": 748475,
+    "title": "Kimlik Paylaşımı Sistemi"
+  },
+  {
+    "pageid": 2529892,
+    "title": "MEBBİS"
+  },
+  {
+    "pageid": 1570650,
+    "title": "Sağlık.NET"
+  },
+  {
+    "pageid": 781071,
+    "title": "E-pazarlama"
+  },
+  {
+    "pageid": 420589,
+    "title": "Arama motoru optimizasyonu"
+  },
+  {
+    "pageid": 570213,
+    "title": "Arama motoru pazarlama"
+  },
+  {
+    "pageid": 430120,
+    "title": "Banner"
+  },
+  {
+    "pageid": 2388173,
+    "title": "Dijital pazarlama"
+  },
+  {
+    "pageid": 2087377,
+    "title": "Hemen çıkma oranı"
+  },
+  {
+    "pageid": 3511540,
+    "title": "Hikâye (sosyal medya)"
+  },
+  {
+    "pageid": 1072704,
+    "title": "Makale pazarlama"
+  },
+  {
+    "pageid": 1803861,
+    "title": "Microsoft Advertising"
+  },
+  {
+    "pageid": 2825029,
+    "title": "Satış ortaklığı"
+  },
+  {
+    "pageid": 2927186,
+    "title": "Sosyal medya içeriği"
+  },
+  {
+    "pageid": 1339667,
+    "title": "Sosyal medya optimizasyonu"
+  },
+  {
+    "pageid": 739640,
+    "title": "Tıklama başına maliyet"
+  },
+  {
+    "pageid": 1059485,
+    "title": "Uzun kuyruk"
+  },
+  {
+    "pageid": 600787,
+    "title": "Viral reklam"
+  },
+  {
+    "pageid": 3591302,
+    "title": "Web trafiği"
+  },
+  {
+    "pageid": 4548822,
+    "title": "Çevrimiçi pazaryeri"
+  },
+  {
+    "pageid": 1508,
+    "title": "Elektronik ticaret"
+  },
+  {
+    "pageid": 4548834,
+    "title": "Mobil ticaret"
+  },
+  {
+    "pageid": 2333671,
+    "title": "Açık anahtar sertifikası"
+  },
+  {
+    "pageid": 902153,
+    "title": "App Store (iOS)"
+  },
+  {
+    "pageid": 2540743,
+    "title": "Bütüncül kanal"
+  },
+  {
+    "pageid": 1467109,
+    "title": "Çevrimiçi alışveriş"
+  },
+  {
+    "pageid": 2356375,
+    "title": "Çevrimiçi yemek siparişi"
+  },
+  {
+    "pageid": 2228379,
+    "title": "Dijital cüzdan"
+  },
+  {
+    "pageid": 1110199,
+    "title": "Dijital dağıtım"
+  },
+  {
+    "pageid": 551512,
+    "title": "E-İhale"
+  },
+  {
+    "pageid": 551508,
+    "title": "E-Satınalma"
+  },
+  {
+    "pageid": 2325259,
+    "title": "Elektronik para"
+  },
+  {
+    "pageid": 2381823,
+    "title": "Games for Windows - Live"
+  },
+  {
+    "pageid": 900094,
+    "title": "İTunes Store"
+  },
+  {
+    "pageid": 3806457,
+    "title": "Karşılaştırmalı alışveriş sitesi"
+  },
+  {
+    "pageid": 2334176,
+    "title": "Let's Encrypt"
+  },
+  {
+    "pageid": 1179262,
+    "title": "Lockerz"
+  },
+  {
+    "pageid": 1636504,
+    "title": "Magento"
+  },
+  {
+    "pageid": 476027,
+    "title": "Mastercard"
+  },
+  {
+    "pageid": 2228326,
+    "title": "Mobil ödeme"
+  },
+  {
+    "pageid": 35912,
+    "title": "Nasdaq"
+  },
+  {
+    "pageid": 2056412,
+    "title": "NopCommerce"
+  },
+  {
+    "pageid": 3619236,
+    "title": "Odoo"
+  },
+  {
+    "pageid": 1606774,
+    "title": "Olasılıksal şifreleme"
+  },
+  {
+    "pageid": 2226896,
+    "title": "Open edX"
+  },
+  {
+    "pageid": 2438691,
+    "title": "Over-the-top medya servisleri"
+  },
+  {
+    "pageid": 1454708,
+    "title": "Rabin şifreleme sistemi"
+  },
+  {
+    "pageid": 2551616,
+    "title": "REKO-çemberi"
+  },
+  {
+    "pageid": 50551,
+    "title": "RSA (şifreleme yönetimi)"
+  },
+  {
+    "pageid": 1110994,
+    "title": "SmsCoin"
+  },
+  {
+    "pageid": 800458,
+    "title": "Steam"
+  },
+  {
+    "pageid": 3542334,
+    "title": "Süper uygulama"
+  },
+  {
+    "pageid": 1454748,
+    "title": "Tek kullanımlık şifre"
+  },
+  {
+    "pageid": 1387020,
+    "title": "Tıklama sahtekârlığı"
+  },
+  {
+    "pageid": 1609166,
+    "title": "Trendyol"
+  },
+  {
+    "pageid": 1055872,
+    "title": "Ürün arama"
+  },
+  {
+    "pageid": 1754441,
+    "title": "Webnode"
+  },
+  {
+    "pageid": 338151,
+    "title": "Wirecard"
+  },
+  {
+    "pageid": 1502054,
+    "title": "3.5G"
+  },
+  {
+    "pageid": 396604,
+    "title": "3G"
+  },
+  {
+    "pageid": 396605,
+    "title": "4G"
+  },
+  {
+    "pageid": 396957,
+    "title": "5G"
+  },
+  {
+    "pageid": 1740354,
+    "title": "Ağ tarafsızlığı"
+  },
+  {
+    "pageid": 662710,
+    "title": "Astra2Connect"
+  },
+  {
+    "pageid": 41036,
+    "title": "Bant genişliği"
+  },
+  {
+    "pageid": 95600,
+    "title": "Bind"
+  },
+  {
+    "pageid": 52202,
+    "title": "Çevirmeli ağ"
+  },
+  {
+    "pageid": 1407046,
+    "title": "Çevrimiçi Korsanlığı Önleme Yasası"
+  },
+  {
+    "pageid": 9293,
+    "title": "DSL"
+  },
+  {
+    "pageid": 2271997,
+    "title": "İnternet erişimi"
+  },
+  {
+    "pageid": 2942195,
+    "title": "İnternete erişim hakkı"
+  },
+  {
+    "pageid": 415122,
+    "title": "Kablolu İnternet"
+  },
+  {
+    "pageid": 1816358,
+    "title": "LTE"
+  },
+  {
+    "pageid": 53010,
+    "title": "MAC adresi"
+  },
+  {
+    "pageid": 1712909,
+    "title": "Muni-Fi"
+  },
+  {
+    "pageid": 4263286,
+    "title": "RIPE NCC"
+  },
+  {
+    "pageid": 234815,
+    "title": "SHDSL"
+  },
+  {
+    "pageid": 1442325,
+    "title": "Siber İstihbarat Paylaşımı ve Koruması Yasası"
+  },
+  {
+    "pageid": 44862,
+    "title": "IP telefon"
+  },
+  {
+    "pageid": 1039802,
+    "title": "Uydu interneti"
+  },
+  {
+    "pageid": 1733798,
+    "title": "Wikipedia Zero"
+  },
+  {
+    "pageid": 9013,
+    "title": "Yönlendirme"
+  },
+  {
+    "pageid": 1108122,
+    "title": "Yönlendirme algoritmaları"
+  },
+  {
+    "pageid": 1738553,
+    "title": "CalDAV"
+  },
+  {
+    "pageid": 29294,
+    "title": "İnternet servis sağlayıcısı"
+  },
+  {
+    "pageid": 36495,
+    "title": "İnternet Tahsisli Sayılar ve İsimler Kurumu"
+  },
+  {
+    "pageid": 1738552,
+    "title": "WebDAV"
+  },
+  {
+    "pageid": 2651194,
+    "title": "Canlı yayın"
+  },
+  {
+    "pageid": 2649720,
+    "title": "Çevrimiçi yayıncı"
+  },
+  {
+    "pageid": 56621,
+    "title": "Çok yöne yayın"
+  },
+  {
+    "pageid": 1812438,
+    "title": "İnternet dizisi"
+  },
+  {
+    "pageid": 2849045,
+    "title": "OfflineTV"
+  },
+  {
+    "pageid": 2647238,
+    "title": "Video oyunu yayıncılığı"
+  },
+  {
+    "pageid": 2742286,
+    "title": "Offshore hosting"
+  },
+  {
+    "pageid": 2142159,
+    "title": "Tahsis edilmiş sunucu"
+  },
+  {
+    "pageid": 135782,
+    "title": "Video barındırma"
+  },
+  {
+    "pageid": 619766,
+    "title": "Web 2.0 Konferansı (2004)"
+  },
+  {
+    "pageid": 619775,
+    "title": "Web 2.0 Konferansı (2005)"
+  },
+  {
+    "pageid": 628317,
+    "title": "Web 2.0 Konferansı (2006)"
+  },
+  {
+    "pageid": 627730,
+    "title": "Web 2.0 Konferansı (2007)"
+  },
+  {
+    "pageid": 627718,
+    "title": "Web 2.0 Konferansı (2008)"
+  },
+  {
+    "pageid": 74732,
+    "title": "Vladimir Levin"
+  },
+  {
+    "pageid": 2818560,
+    "title": "Common Crawl"
+  },
+  {
+    "pageid": 3046146,
+    "title": "GRS Domains"
+  },
+  {
+    "pageid": 324452,
+    "title": "World Wide Web"
+  },
+  {
+    "pageid": 1799628,
+    "title": "Açık Web"
+  },
+  {
+    "pageid": 667018,
+    "title": "Anasayfa (bilişim)"
+  },
+  {
+    "pageid": 3182148,
+    "title": "Baş ağ sorumlusu"
+  },
+  {
+    "pageid": 2053850,
+    "title": "Common Gateway Interface"
+  },
+  {
+    "pageid": 1892604,
+    "title": "Deep web"
+  },
+  {
+    "pageid": 2475883,
+    "title": "Favicon"
+  },
+  {
+    "pageid": 2054884,
+    "title": "HTTP/2"
+  },
+  {
+    "pageid": 3563354,
+    "title": "Link değişimi"
+  },
+  {
+    "pageid": 1449871,
+    "title": "P3P"
+  },
+  {
+    "pageid": 737411,
+    "title": "Robot engelleme standardı"
+  },
+  {
+    "pageid": 3551778,
+    "title": "Solid (web merkeziyetsizleştirme projesi)"
+  },
+  {
+    "pageid": 346646,
+    "title": "Web dizini"
+  },
+  {
+    "pageid": 1522911,
+    "title": "Web sitesi izleme"
+  },
+  {
+    "pageid": 3225308,
+    "title": "Web sunucusu dizin indeksi"
+  },
+  {
+    "pageid": 493476,
+    "title": "Webcam"
+  },
+  {
+    "pageid": 2740658,
+    "title": "WHATWG"
+  },
+  {
+    "pageid": 1450020,
+    "title": "World Wide Web Foundation"
+  },
+  {
+    "pageid": 2285407,
+    "title": "World Wide Web Konferansı"
+  },
+  {
+    "pageid": 2958999,
+    "title": "WWW2"
+  },
+  {
+    "pageid": 1511204,
+    "title": "Ziyaretçi defteri"
+  },
+  {
+    "pageid": 236156,
+    "title": "Anlamsal ağ"
+  },
+  {
+    "pageid": 2058600,
+    "title": "Algolia"
+  },
+  {
+    "pageid": 23337,
+    "title": "Tim Berners-Lee"
+  },
+  {
+    "pageid": 4002330,
+    "title": "Bilgi kutusu"
+  },
+  {
+    "pageid": 3588816,
+    "title": "DBpedia"
+  },
+  {
+    "pageid": 2640674,
+    "title": "Dublin Core"
+  },
+  {
+    "pageid": 2779276,
+    "title": "Facebook Graph Search"
+  },
+  {
+    "pageid": 921584,
+    "title": "Folksonomi"
+  },
+  {
+    "pageid": 1565391,
+    "title": "Hakia"
+  },
+  {
+    "pageid": 2641985,
+    "title": "URI"
+  },
+  {
+    "pageid": 3138859,
+    "title": "Vikişlev"
+  },
+  {
+    "pageid": 1896,
+    "title": "World Wide Web Consortium"
+  },
+  {
+    "pageid": 3478434,
+    "title": "Deterrence Dispensed"
+  },
+  {
+    "pageid": 1132763,
+    "title": "WikiLeaks"
+  },
+  {
+    "pageid": 1808997,
+    "title": "500px"
+  },
+  {
+    "pageid": 2925213,
+    "title": "Bigbasket"
+  },
+  {
+    "pageid": 2621767,
+    "title": "Bitwala"
+  },
+  {
+    "pageid": 4566746,
+    "title": "Bolt (şirket)"
+  },
+  {
+    "pageid": 3466510,
+    "title": "Cyworld"
+  },
+  {
+    "pageid": 4595817,
+    "title": "Exclusive Movies (akış platformu)"
+  },
+  {
+    "pageid": 2150270,
+    "title": "Friendster"
+  },
+  {
+    "pageid": 3299041,
+    "title": "İstegelsin"
+  },
+  {
+    "pageid": 3487376,
+    "title": "Kakao (şirket)"
+  },
+  {
+    "pageid": 2767390,
+    "title": "Naver Corporation"
+  },
+  {
+    "pageid": 1465555,
+    "title": "Rocket Internet"
+  },
+  {
+    "pageid": 2060329,
+    "title": "Scribd"
+  },
+  {
+    "pageid": 2353627,
+    "title": "Tencent"
+  },
+  {
+    "pageid": 1633872,
+    "title": "Agoda"
+  },
+  {
+    "pageid": 1939931,
+    "title": "Uber"
+  },
+  {
+    "pageid": 1618223,
+    "title": "Urban Dictionary"
+  },
+  {
+    "pageid": 1902975,
+    "title": "Youku"
+  },
+  {
+    "pageid": 4524755,
+    "title": "Clearnet (ağ)"
+  },
+  {
+    "pageid": 3406269,
+    "title": "Darknet piyasası"
+  },
+  {
+    "pageid": 4645958,
+    "title": "Epstein dosyaları"
+  },
+  {
+    "pageid": 3330635,
+    "title": "Freedom Hosting"
+  },
+  {
+    "pageid": 2948621,
+    "title": "Ross Ulbricht"
+  },
+  {
+    "pageid": 3016063,
+    "title": "Sanalüstü: Dark Web"
+  },
+  {
+    "pageid": 1291278,
+    "title": "Tor (anonim ağ)"
+  },
+  {
+    "pageid": 2250345,
+    "title": "Orijinal net animasyonu"
+  },
+  {
+    "pageid": 2396540,
+    "title": "Cloudflare"
+  },
+  {
+    "pageid": 1442763,
+    "title": "DNS spoofing"
+  },
+  {
+    "pageid": 2228165,
+    "title": "Ebeveyn denetimi"
+  },
+  {
+    "pageid": 2992575,
+    "title": "IP adresi engelleme"
+  },
+  {
+    "pageid": 2586331,
+    "title": "İnternet güvenliği"
+  },
+  {
+    "pageid": 3545122,
+    "title": "Tarayıcı güvenliği"
+  },
+  {
+    "pageid": 2849961,
+    "title": "WebAuthn"
+  },
+  {
+    "pageid": 9009,
+    "title": "İnternet haberciliği"
+  },
+  {
+    "pageid": 3330919,
+    "title": "AdAway"
+  },
+  {
+    "pageid": 2116277,
+    "title": "Brave (web tarayıcısı)"
+  },
+  {
+    "pageid": 2868407,
+    "title": "Ghostery"
+  },
+  {
+    "pageid": 2401,
+    "title": "Google"
+  },
+  {
+    "pageid": 2490979,
+    "title": "Kötü amaçlı reklam"
+  },
+  {
+    "pageid": 3463037,
+    "title": "Pi-hole"
+  },
+  {
+    "pageid": 2498579,
+    "title": "Reklam engelleme"
+  },
+  {
+    "pageid": 83834,
+    "title": "Technorati"
+  },
+  {
+    "pageid": 1151775,
+    "title": "The Million Dollar Homepage"
+  },
+  {
+    "pageid": 2530249,
+    "title": "UBlock Origin"
+  },
+  {
+    "pageid": 889815,
+    "title": "%1 kuralı"
+  },
+  {
+    "pageid": 330105,
+    "title": "10BASE-T"
+  },
+  {
+    "pageid": 60429,
+    "title": "Acid2"
+  },
+  {
+    "pageid": 4072888,
+    "title": "Alternatif sağ boru hattı"
+  },
+  {
+    "pageid": 434466,
+    "title": "Backlink"
+  },
+  {
+    "pageid": 367801,
+    "title": "Belge Nesne Modeli"
+  },
+  {
+    "pageid": 1195705,
+    "title": "Blogosfer"
+  },
+  {
+    "pageid": 70332,
+    "title": "Bps"
+  },
+  {
+    "pageid": 4461999,
+    "title": "Brain rot"
+  },
+  {
+    "pageid": 1804527,
+    "title": "Breadcrumb"
+  },
+  {
+    "pageid": 3682678,
+    "title": "Bufferbloat"
+  },
+  {
+    "pageid": 53145,
+    "title": "Connectionless"
+  },
+  {
+    "pageid": 109692,
+    "title": "Cracker"
+  },
+  {
+    "pageid": 4115192,
+    "title": "Çevrimiçi ve çevrimdışı"
+  },
+  {
+    "pageid": 2054736,
+    "title": "Dijital göçmen"
+  },
+  {
+    "pageid": 55792,
+    "title": "Dinamik IP"
+  },
+  {
+    "pageid": 8328,
+    "title": "DNS"
+  },
+  {
+    "pageid": 2189565,
+    "title": "Dosya paylaşımı"
+  },
+  {
+    "pageid": 2722038,
+    "title": "Doxing"
+  },
+  {
+    "pageid": 1099,
+    "title": "E-posta"
+  },
+  {
+    "pageid": 2882104,
+    "title": "Ego sörfü"
+  },
+  {
+    "pageid": 235675,
+    "title": "Etiket bulutu"
+  },
+  {
+    "pageid": 2895077,
+    "title": "Felaket kaydırması"
+  },
+  {
+    "pageid": 3551396,
+    "title": "Fotoblog"
+  },
+  {
+    "pageid": 4227627,
+    "title": "Gerçek hayat"
+  },
+  {
+    "pageid": 889504,
+    "title": "Gidiş-geliş gecikmesi"
+  },
+  {
+    "pageid": 1749387,
+    "title": "Godwin kanunu"
+  },
+  {
+    "pageid": 1386390,
+    "title": "Google (fiil)"
+  },
+  {
+    "pageid": 436722,
+    "title": "Gopher"
+  },
+  {
+    "pageid": 2612965,
+    "title": "Hacktivizm"
+  },
+  {
+    "pageid": 2541923,
+    "title": "Hesap doğrulaması"
+  },
+  {
+    "pageid": 50997,
+    "title": "HiTNeT"
+  },
+  {
+    "pageid": 1544933,
+    "title": "Hotlink"
+  },
+  {
+    "pageid": 3462302,
+    "title": "Israrlı siber takip"
+  },
+  {
+    "pageid": 1320997,
+    "title": "İnternet meme'i"
+  },
+  {
+    "pageid": 53157,
+    "title": "İnternet sitesi"
+  },
+  {
+    "pageid": 2895724,
+    "title": "İnternetin 34 numaralı kuralı"
+  },
+  {
+    "pageid": 2151702,
+    "title": "İSavaş"
+  },
+  {
+    "pageid": 2069213,
+    "title": "Kayıtlı elektronik posta"
+  },
+  {
+    "pageid": 735780,
+    "title": "Keywords"
+  },
+  {
+    "pageid": 4655498,
+    "title": "Klavye delikanlısı"
+  },
+  {
+    "pageid": 2599594,
+    "title": "Kukla (internet)"
+  },
+  {
+    "pageid": 568244,
+    "title": "Kullanıcının geliştirdiği içerik"
+  },
+  {
+    "pageid": 2841494,
+    "title": "Let's Play"
+  },
+  {
+    "pageid": 460780,
+    "title": "MathML"
+  },
+  {
+    "pageid": 272144,
+    "title": "Mekansal Bilişim"
+  },
+  {
+    "pageid": 143461,
+    "title": "Moderatör"
+  },
+  {
+    "pageid": 2808731,
+    "title": "Netizen"
+  },
+  {
+    "pageid": 106199,
+    "title": "NZB"
+  },
+  {
+    "pageid": 620047,
+    "title": "OpenDNS"
+  },
+  {
+    "pageid": 64089,
+    "title": "PageRank"
+  },
+  {
+    "pageid": 45597,
+    "title": "Web sayfası"
+  },
+  {
+    "pageid": 95651,
+    "title": "Scene (korsan)"
+  },
+  {
+    "pageid": 96467,
+    "title": "Scene Release"
+  },
+  {
+    "pageid": 79859,
+    "title": "SDSL"
+  },
+  {
+    "pageid": 359698,
+    "title": "Sesli sohbet"
+  },
+  {
+    "pageid": 416079,
+    "title": "Site haritası"
+  },
+  {
+    "pageid": 2068559,
+    "title": "Slashdot etkisi"
+  },
+  {
+    "pageid": 93476,
+    "title": "SSE4"
+  },
+  {
+    "pageid": 5418,
+    "title": "Sunucu (bilişim)"
+  },
+  {
+    "pageid": 1945,
+    "title": "Tarayıcı savaşları"
+  },
+  {
+    "pageid": 2775885,
+    "title": "Tık tuzağı"
+  },
+  {
+    "pageid": 1623483,
+    "title": "Trol (İnternet)"
+  },
+  {
+    "pageid": 93477,
+    "title": "URL"
+  },
+  {
+    "pageid": 3900,
+    "title": "Usenet"
+  },
+  {
+    "pageid": 120129,
+    "title": "Userbar"
+  },
+  {
+    "pageid": 3693971,
+    "title": "Ünsüzleme"
+  },
+  {
+    "pageid": 47069,
+    "title": "Web portal"
+  },
+  {
+    "pageid": 647242,
+    "title": "Web sayfası bildirimcisi"
+  },
+  {
+    "pageid": 244489,
+    "title": "Web yazılımı"
+  },
+  {
+    "pageid": 33321,
+    "title": "Webmaster"
+  },
+  {
+    "pageid": 28068,
+    "title": "X11 renk adları"
+  },
+  {
+    "pageid": 27844,
+    "title": "XLink"
+  },
+  {
+    "pageid": 87863,
+    "title": "XPointer"
+  },
+  {
+    "pageid": 116643,
+    "title": "XUL"
+  },
+  {
+    "pageid": 471210,
+    "title": "Yemleme"
+  },
+  {
+    "pageid": 420565,
+    "title": "Yer imleri"
+  },
+  {
+    "pageid": 11427,
+    "title": "Zeroconf"
+  },
+  {
+    "pageid": 3559938,
+    "title": "Comic Book Resources"
+  },
+  {
+    "pageid": 2039168,
+    "title": "En popüler web siteleri listesi"
+  },
+  {
+    "pageid": 399336,
+    "title": "Facebook"
+  },
+  {
+    "pageid": 1588057,
+    "title": "Foursquare"
+  },
+  {
+    "pageid": 2571374,
+    "title": "Glami"
+  },
+  {
+    "pageid": 3323778,
+    "title": "Hayran sitesi"
+  },
+  {
+    "pageid": 2779384,
+    "title": "İnceleme derleyici"
+  },
+  {
+    "pageid": 2133986,
+    "title": "Mail.ru"
+  },
+  {
+    "pageid": 2204258,
+    "title": "MSN Oyunlar"
+  },
+  {
+    "pageid": 1628811,
+    "title": "OdaTV"
+  },
+  {
+    "pageid": 4231666,
+    "title": "Pastebin.com"
+  },
+  {
+    "pageid": 1755967,
+    "title": "Pornopedia"
+  },
+  {
+    "pageid": 479934,
+    "title": "Sinemalar.com"
+  },
+  {
+    "pageid": 402725,
+    "title": "SinemaTürk"
+  },
+  {
+    "pageid": 194799,
+    "title": "Sporx"
+  },
+  {
+    "pageid": 2854986,
+    "title": "TRT Dinle"
+  },
+  {
+    "pageid": 2550173,
+    "title": "Trusted Reviews"
+  },
+  {
+    "pageid": 1693766,
+    "title": "Vimeo"
+  },
+  {
+    "pageid": 50593,
+    "title": "Weather Underground"
+  },
+  {
+    "pageid": 2816246,
+    "title": "WebCite"
+  },
+  {
+    "pageid": 77553,
+    "title": "Weblogs.com"
+  },
+  {
+    "pageid": 2360026,
+    "title": "WikiRank"
+  },
+  {
+    "pageid": 1698723,
+    "title": "Windows Sysinternals"
+  },
+  {
+    "pageid": 1671038,
+    "title": "Wirtland"
+  },
+  {
+    "pageid": 2584296,
+    "title": "Worldometer"
+  },
+  {
+    "pageid": 2782897,
+    "title": "Yaay"
+  },
+  {
+    "pageid": 2527473,
+    "title": "Yahoo! Zaman Kapsülü"
+  },
+  {
+    "pageid": 1659330,
+    "title": "İçerikle pazarlama"
+  },
+  {
+    "pageid": 741750,
+    "title": "Sosyal medya"
+  },
+  {
+    "pageid": 3471500,
+    "title": "2016 Amerika Birleşik Devletleri başkanlık seçimlerinde sosyal medya"
+  },
+  {
+    "pageid": 3559835,
+    "title": "Algoritmik radikalleşme"
+  },
+  {
+    "pageid": 2055923,
+    "title": "Badoo"
+  },
+  {
+    "pageid": 2908554,
+    "title": "Clubhouse (uygulama)"
+  },
+  {
+    "pageid": 944542,
+    "title": "Çevrimiçi arkadaşlık servisi"
+  },
+  {
+    "pageid": 4505665,
+    "title": "Çıkartma (internet)"
+  },
+  {
+    "pageid": 2460717,
+    "title": "FaceApp"
+  },
+  {
+    "pageid": 2648099,
+    "title": "Facebook Platformu"
+  },
+  {
+    "pageid": 3537983,
+    "title": "Filtre (sosyal medya)"
+  },
+  {
+    "pageid": 141619,
+    "title": "Flickr"
+  },
+  {
+    "pageid": 1309548,
+    "title": "Google+"
+  },
+  {
+    "pageid": 3290720,
+    "title": "Günceli kaçırma korkusu"
+  },
+  {
+    "pageid": 1701274,
+    "title": "Hashtag"
+  },
+  {
+    "pageid": 2459806,
+    "title": "Influencer"
+  },
+  {
+    "pageid": 2145908,
+    "title": "Instagram İskelesi"
+  },
+  {
+    "pageid": 2750665,
+    "title": "Instagram yumurtası"
+  },
+  {
+    "pageid": 2795728,
+    "title": "Instaşiir"
+  },
+  {
+    "pageid": 3647013,
+    "title": "İnternet estetiği"
+  },
+  {
+    "pageid": 2459805,
+    "title": "İnternet ünlüsü"
+  },
+  {
+    "pageid": 2358563,
+    "title": "Kevin Systrom"
+  },
+  {
+    "pageid": 2863054,
+    "title": "Linç kültürü"
+  },
+  {
+    "pageid": 3473137,
+    "title": "Mastodon (yazılım)"
+  },
+  {
+    "pageid": 4446772,
+    "title": "Millennial pause"
+  },
+  {
+    "pageid": 4645079,
+    "title": "Moltbook"
+  },
+  {
+    "pageid": 4535829,
+    "title": "Next Sosyal"
+  },
+  {
+    "pageid": 3585078,
+    "title": "Nostr"
+  },
+  {
+    "pageid": 4098557,
+    "title": "Özel mesaj"
+  },
+  {
+    "pageid": 3498521,
+    "title": "Paylaşılan ebeveynlik"
+  },
+  {
+    "pageid": 1422053,
+    "title": "Sosyal medya pazarlaması"
+  },
+  {
+    "pageid": 2795738,
+    "title": "Profesyonel ağ hizmeti"
+  },
+  {
+    "pageid": 2889268,
+    "title": "Signal Vakfı"
+  },
+  {
+    "pageid": 1708915,
+    "title": "Snapchat"
+  },
+  {
+    "pageid": 4005455,
+    "title": "Sosyal arama"
+  },
+  {
+    "pageid": 2923214,
+    "title": "Sosyal deney"
+  },
+  {
+    "pageid": 4217472,
+    "title": "Sosyal medya ve psikoloji"
+  },
+  {
+    "pageid": 2790186,
+    "title": "Twitter altyazısı"
+  },
+  {
+    "pageid": 3487102,
+    "title": "Twitter doğrulaması"
+  },
+  {
+    "pageid": 1533492,
+    "title": "Viber"
+  },
+  {
+    "pageid": 845193,
+    "title": "VK"
+  },
+  {
+    "pageid": 1580979,
+    "title": "WhatsApp"
+  },
+  {
+    "pageid": 16614,
+    "title": "Viki"
+  },
+  {
+    "pageid": 3045856,
+    "title": ".wiki"
+  },
+  {
+    "pageid": 2009405,
+    "title": "Geo-Wiki"
+  },
+  {
+    "pageid": 2286647,
+    "title": "Giant Bomb"
+  },
+  {
+    "pageid": 3504114,
+    "title": "Lingua Libre"
+  },
+  {
+    "pageid": 1502198,
+    "title": "Nupedia"
+  },
+  {
+    "pageid": 1147517,
+    "title": "Reddit"
+  },
+  {
+    "pageid": 2716922,
+    "title": "Sky-Map.org"
+  },
+  {
+    "pageid": 2158129,
+    "title": "The Hidden Wiki"
+  },
+  {
+    "pageid": 2228716,
+    "title": "WikiTribune"
+  },
+  {
+    "pageid": 1336943,
+    "title": "Bulut bilişim"
+  },
+  {
+    "pageid": 3032611,
+    "title": ".cloud"
+  },
+  {
+    "pageid": 1707356,
+    "title": "Bulut depolama"
+  },
+  {
+    "pageid": 3415994,
+    "title": "EyeOS"
+  },
+  {
+    "pageid": 1929909,
+    "title": "Gface"
+  },
+  {
+    "pageid": 1956751,
+    "title": "Google Cloud"
+  },
+  {
+    "pageid": 3563345,
+    "title": "Konteynerleştirme"
+  },
+  {
+    "pageid": 1807517,
+    "title": "Microsoft Azure"
+  },
+  {
+    "pageid": 3463635,
+    "title": "Nextcloud"
+  },
+  {
+    "pageid": 1736175,
+    "title": "OwnCloud"
+  },
+  {
+    "pageid": 1922111,
+    "title": "Bulut oyun"
+  },
+  {
+    "pageid": 45751,
+    "title": "Red Hat"
+  },
+  {
+    "pageid": 2767887,
+    "title": "Amazon Elastic Compute Cloud"
+  },
+  {
+    "pageid": 2767867,
+    "title": "Amazon Web Services"
+  },
+  {
+    "pageid": 3554315,
+    "title": "Cloudera"
+  },
+  {
+    "pageid": 2057188,
+    "title": "Heroku"
+  },
+  {
+    "pageid": 3455015,
+    "title": "Kubernetes"
+  },
+  {
+    "pageid": 2057110,
+    "title": "Linode"
+  },
+  {
+    "pageid": 3572618,
+    "title": "Vercel"
+  },
+  {
+    "pageid": 2561654,
+    "title": "37signals"
+  },
+  {
+    "pageid": 2767403,
+    "title": "Akamai Technologies"
+  },
+  {
+    "pageid": 2951932,
+    "title": "Alibaba Cloud"
+  },
+  {
+    "pageid": 26526,
+    "title": "Amazon (şirket)"
+  },
+  {
+    "pageid": 75501,
+    "title": "Dell"
+  },
+  {
+    "pageid": 2164746,
+    "title": "Dell Technologies"
+  },
+  {
+    "pageid": 2057123,
+    "title": "DigitalOcean"
+  },
+  {
+    "pageid": 2938933,
+    "title": "Firebase"
+  },
+  {
+    "pageid": 515223,
+    "title": "Fujitsu"
+  },
+  {
+    "pageid": 2924839,
+    "title": "Google Compute Engine"
+  },
+  {
+    "pageid": 16212,
+    "title": "Hewlett-Packard"
+  },
+  {
+    "pageid": 21460,
+    "title": "IBM"
+  },
+  {
+    "pageid": 3983,
+    "title": "Microsoft"
+  },
+  {
+    "pageid": 2561669,
+    "title": "NetSuite"
+  },
+  {
+    "pageid": 23755,
+    "title": "Oracle"
+  },
+  {
+    "pageid": 2538110,
+    "title": "Salesforce"
+  },
+  {
+    "pageid": 11918,
+    "title": "SAP"
+  },
+  {
+    "pageid": 2561666,
+    "title": "Scoro"
+  },
+  {
+    "pageid": 2891816,
+    "title": "Toast POS"
+  },
+  {
+    "pageid": 313296,
+    "title": "VMware"
+  },
+  {
+    "pageid": 2561655,
+    "title": "Wrike"
+  },
+  {
+    "pageid": 374090,
+    "title": "P2PTV"
+  },
+  {
+    "pageid": 3000517,
+    "title": "Archival Disc"
+  },
+  {
+    "pageid": 621010,
+    "title": "Google Drive"
+  },
+  {
+    "pageid": 1350577,
+    "title": "İCloud"
+  },
+  {
+    "pageid": 2180804,
+    "title": "MobileMe"
+  },
+  {
+    "pageid": 1193199,
+    "title": "OneDrive"
+  },
+  {
+    "pageid": 2057084,
+    "title": "OpenShift"
+  },
+  {
+    "pageid": 2213411,
+    "title": "Ovi (Nokia)"
+  },
+  {
+    "pageid": 4100294,
+    "title": "WeTransfer"
+  },
+  {
+    "pageid": 2203804,
+    "title": "Windows Live Devices"
+  },
+  {
+    "pageid": 2203764,
+    "title": "Windows Live Mesh"
+  },
+  {
+    "pageid": 1935104,
+    "title": "Bluemix"
+  },
+  {
+    "pageid": 2239037,
+    "title": "Microsoft Teams"
+  },
+  {
+    "pageid": 2356886,
+    "title": "SnatchBot"
+  },
+  {
+    "pageid": 1564193,
+    "title": "ClamAV"
+  },
+  {
+    "pageid": 2798397,
+    "title": "Cloud Mail.Ru"
+  },
+  {
+    "pageid": 2215796,
+    "title": "Çevrimiçi ofis paketi"
+  },
+  {
+    "pageid": 2337952,
+    "title": "Exchange Online Protection"
+  },
+  {
+    "pageid": 2865538,
+    "title": "Figma"
+  },
+  {
+    "pageid": 3518199,
+    "title": "Filecoin"
+  },
+  {
+    "pageid": 1161274,
+    "title": "Firefox Sync"
+  },
+  {
+    "pageid": 2813240,
+    "title": "Google Çizimler"
+  },
+  {
+    "pageid": 1457948,
+    "title": "Google Dokümanlar"
+  },
+  {
+    "pageid": 2140149,
+    "title": "Google Fotoğraflar"
+  },
+  {
+    "pageid": 2313862,
+    "title": "Google Mobil Hizmetleri"
+  },
+  {
+    "pageid": 526849,
+    "title": "Google Workspace"
+  },
+  {
+    "pageid": 2889745,
+    "title": "Grammarly"
+  },
+  {
+    "pageid": 3522857,
+    "title": "Huawei Mobil Hizmetleri"
+  },
+  {
+    "pageid": 2183716,
+    "title": "İWork"
+  },
+  {
+    "pageid": 2808730,
+    "title": "Microsoft Bookings"
+  },
+  {
+    "pageid": 2170382,
+    "title": "My Phone"
+  },
+  {
+    "pageid": 2170659,
+    "title": "My Windows Phone"
+  },
+  {
+    "pageid": 2195442,
+    "title": "Office Online"
+  },
+  {
+    "pageid": 2224008,
+    "title": "OpsGenie"
+  },
+  {
+    "pageid": 1335027,
+    "title": "Postini"
+  },
+  {
+    "pageid": 47065,
+    "title": "Web 2.0"
+  },
+  {
+    "pageid": 1592141,
+    "title": "Yandex Disk"
+  },
+  {
+    "pageid": 2561470,
+    "title": "Hizmet olarak yazılım"
+  },
+  {
+    "pageid": 1945472,
+    "title": "Groove Müzik"
+  },
+  {
+    "pageid": 2197615,
+    "title": "Microsoft 365"
+  },
+  {
+    "pageid": 2808385,
+    "title": "Microsoft To Do"
+  },
+  {
+    "pageid": 1279140,
+    "title": "Spotify"
+  },
+  {
+    "pageid": 2461478,
+    "title": "Xbox Cloud Gaming"
+  },
+  {
+    "pageid": 3504324,
+    "title": "AirConsole"
+  },
+  {
+    "pageid": 1744729,
+    "title": "EA App"
+  },
+  {
+    "pageid": 2801239,
+    "title": "EA Play"
+  },
+  {
+    "pageid": 2463531,
+    "title": "GeForce Now"
+  },
+  {
+    "pageid": 1235172,
+    "title": "OnLive"
+  },
+  {
+    "pageid": 2461623,
+    "title": "PlayStation Now"
+  },
+  {
+    "pageid": 2465492,
+    "title": "Stadia"
+  },
+  {
+    "pageid": 3475146,
+    "title": "Steam Link"
+  },
+  {
+    "pageid": 3421995,
+    "title": "Ubisoft+"
+  },
+  {
+    "pageid": 3502277,
+    "title": "Vortex Cloud Gaming"
+  },
+  {
+    "pageid": 2460910,
+    "title": "Xbox Game Pass"
+  },
+  {
+    "pageid": 1151669,
+    "title": "Dağıtık hesaplama"
+  },
+  {
+    "pageid": 3572035,
+    "title": "AT Protocol"
+  },
+  {
+    "pageid": 2984536,
+    "title": "Dağıtılmış defter teknolojisi"
+  },
+  {
+    "pageid": 2053769,
+    "title": "Sis bilişim"
+  },
+  {
+    "pageid": 3484848,
+    "title": "Tox"
+  },
+  {
+    "pageid": 2295765,
+    "title": "Leslie Lamport"
+  },
+  {
+    "pageid": 2983396,
+    "title": "Akıllı sözleşme"
+  },
+  {
+    "pageid": 4411248,
+    "title": "Avalanche (Blok zincir platformu)"
+  },
+  {
+    "pageid": 2874497,
+    "title": "Bitconnect"
+  },
+  {
+    "pageid": 2841098,
+    "title": "Bloxberg"
+  },
+  {
+    "pageid": 3152551,
+    "title": "Çatal (blok zinciri)"
+  },
+  {
+    "pageid": 3168647,
+    "title": "Decentraland"
+  },
+  {
+    "pageid": 3143445,
+    "title": "EOS.IO"
+  },
+  {
+    "pageid": 2934885,
+    "title": "Kripto sanat"
+  },
+  {
+    "pageid": 3518044,
+    "title": "NEO (kripto para birimi)"
+  },
+  {
+    "pageid": 2944872,
+    "title": "NFT"
+  },
+  {
+    "pageid": 3518605,
+    "title": "Polkadot"
+  },
+  {
+    "pageid": 2880099,
+    "title": "Stellar (ödeme yöntemi)"
+  },
+  {
+    "pageid": 4227725,
+    "title": "Tokenizasyon (Blok zinciri)"
+  },
+  {
+    "pageid": 2877247,
+    "title": "Vertcoin"
+  },
+  {
+    "pageid": 3195541,
+    "title": "Web3"
+  },
+  {
+    "pageid": 2771217,
+    "title": "Apache Kafka"
+  },
+  {
+    "pageid": 2771215,
+    "title": "Apache Samza"
+  },
+  {
+    "pageid": 3556011,
+    "title": "Dağıtılmış sosyal ağ"
+  },
+  {
+    "pageid": 801282,
+    "title": "Adli bilişim"
+  },
+  {
+    "pageid": 3612502,
+    "title": "Adli bilgisayar bilimi"
+  },
+  {
+    "pageid": 3455207,
+    "title": "Adli bilişim araçlarının listesi"
+  },
+  {
+    "pageid": 3528803,
+    "title": "Adli bilişim terimleri sözlüğü"
+  },
+  {
+    "pageid": 3528287,
+    "title": "Autopsy (yazılım)"
+  },
+  {
+    "pageid": 3528651,
+    "title": "EnCase"
+  },
+  {
+    "pageid": 3528364,
+    "title": "The Sleuth Kit"
+  },
+  {
+    "pageid": 356642,
+    "title": "Dijital haklar yönetimi"
+  },
+  {
+    "pageid": 2784561,
+    "title": "Defective by Design"
+  },
+  {
+    "pageid": 2999182,
+    "title": "Güvenli Dijital Müzik Girişimi (SDMI)"
+  },
+  {
+    "pageid": 4683172,
+    "title": "Copy Fail"
+  },
+  {
+    "pageid": 2094415,
+    "title": "Drown atağı"
+  },
+  {
+    "pageid": 3641970,
+    "title": "EternalBlue"
+  },
+  {
+    "pageid": 3395455,
+    "title": "Hertzbleed"
+  },
+  {
+    "pageid": 3224850,
+    "title": "Kod enjeksiyonu"
+  },
+  {
+    "pageid": 2397311,
+    "title": "KRACK"
+  },
+  {
+    "pageid": 3770744,
+    "title": "Log4Shell"
+  },
+  {
+    "pageid": 1818598,
+    "title": "Malware"
+  },
+  {
+    "pageid": 1140788,
+    "title": "Nikto"
+  },
+  {
+    "pageid": 2190357,
+    "title": "Payload (bilgisayar)"
+  },
+  {
+    "pageid": 2397484,
+    "title": "Port tarayıcı"
+  },
+  {
+    "pageid": 2226360,
+    "title": "Siteler arası betik çalıştırma"
+  },
+  {
+    "pageid": 2946150,
+    "title": "Sqlmap"
+  },
+  {
+    "pageid": 3523361,
+    "title": "Sunucu taraflı istek sahteciliği"
+  },
+  {
+    "pageid": 2229447,
+    "title": "Vault 7"
+  },
+  {
+    "pageid": 2573371,
+    "title": "XML harici varlık saldırısı"
+  },
+  {
+    "pageid": 4606049,
+    "title": "Yaygın Güvenlik Açıkları ve Etkilenmeler"
+  },
+  {
+    "pageid": 1926714,
+    "title": "Palo Alto Networks"
+  },
+  {
+    "pageid": 3528637,
+    "title": "Clickjacking"
+  },
+  {
+    "pageid": 1720863,
+    "title": "DNS korsanlığı"
+  },
+  {
+    "pageid": 2172457,
+    "title": "MAC kafesleme"
+  },
+  {
+    "pageid": 3564925,
+    "title": "Web sitesi tahrifatı"
+  },
+  {
+    "pageid": 2945880,
+    "title": "WPScan"
+  },
+  {
+    "pageid": 2980742,
+    "title": "Zone-H"
+  },
+  {
+    "pageid": 1141856,
+    "title": "201 (South Park)"
+  },
+  {
+    "pageid": 2953177,
+    "title": "2016 MERNİS sızıntısı"
+  },
+  {
+    "pageid": 2921683,
+    "title": "Cadılar Bayramı belgeleri"
+  },
+  {
+    "pageid": 2844244,
+    "title": "Nintendo veri sızıntısı"
+  },
+  {
+    "pageid": 2300228,
+    "title": "Ron Rivest"
+  },
+  {
+    "pageid": 9664,
+    "title": "Kriptoloji"
+  },
+  {
+    "pageid": 5829,
+    "title": "Kriptografi"
+  },
+  {
+    "pageid": 10563,
+    "title": "AES"
+  },
+  {
+    "pageid": 69450,
+    "title": "Anahtarsız şifreleme"
+  },
+  {
+    "pageid": 1456659,
+    "title": "Blok şifreleme"
+  },
+  {
+    "pageid": 140147,
+    "title": "Blowfish"
+  },
+  {
+    "pageid": 69449,
+    "title": "DES"
+  },
+  {
+    "pageid": 50183,
+    "title": "Deşifre"
+  },
+  {
+    "pageid": 1453760,
+    "title": "Dijital İmza Algoritması"
+  },
+  {
+    "pageid": 1461694,
+    "title": "Ayrık logaritma"
+  },
+  {
+    "pageid": 1456290,
+    "title": "Dizi şifresi"
+  },
+  {
+    "pageid": 2228107,
+    "title": "Double Ratchet Algoritması"
+  },
+  {
+    "pageid": 1806957,
+    "title": "Eliptik eğri kriptografisi"
+  },
+  {
+    "pageid": 1688822,
+    "title": "Farksal kriptoanaliz"
+  },
+  {
+    "pageid": 27637,
+    "title": "Tommy Flowers"
+  },
+  {
+    "pageid": 69442,
+    "title": "Gizli anahtarlı şifreleme"
+  },
+  {
+    "pageid": 1893596,
+    "title": "Görsel şifreleme"
+  },
+  {
+    "pageid": 2608739,
+    "title": "İlklendirme vektörü"
+  },
+  {
+    "pageid": 1712639,
+    "title": "Jerzy Różycki"
+  },
+  {
+    "pageid": 8274,
+    "title": "Kelebek etkisi"
+  },
+  {
+    "pageid": 2021671,
+    "title": "Klavye dinleme sistemi"
+  },
+  {
+    "pageid": 1471537,
+    "title": "Kriptanaliz"
+  },
+  {
+    "pageid": 80175,
+    "title": "Kripteks"
+  },
+  {
+    "pageid": 1456482,
+    "title": "Kriptografik özet fonksiyonu"
+  },
+  {
+    "pageid": 360127,
+    "title": "Lorenz SZ40/42"
+  },
+  {
+    "pageid": 1712622,
+    "title": "Marian Rejewski"
+  },
+  {
+    "pageid": 69717,
+    "title": "MD5"
+  },
+  {
+    "pageid": 1763152,
+    "title": "Off-the-Record Messaging"
+  },
+  {
+    "pageid": 2094208,
+    "title": "Padding oracle atağı"
+  },
+  {
+    "pageid": 2397281,
+    "title": "PBKDF2"
+  },
+  {
+    "pageid": 2323072,
+    "title": "S/MIME"
+  },
+  {
+    "pageid": 2322513,
+    "title": "Seçilmiş açık metin saldırısı"
+  },
+  {
+    "pageid": 2024297,
+    "title": "Sertifika otoritesi"
+  },
+  {
+    "pageid": 1169778,
+    "title": "SHA-1"
+  },
+  {
+    "pageid": 2228076,
+    "title": "Signal Protokolü"
+  },
+  {
+    "pageid": 1442130,
+    "title": "Simetrik anahtar algoritmaları"
+  },
+  {
+    "pageid": 150999,
+    "title": "Şifre kırma"
+  },
+  {
+    "pageid": 1710454,
+    "title": "Kriptolu telefon"
+  },
+  {
+    "pageid": 1925006,
+    "title": "Üçlü DES"
+  },
+  {
+    "pageid": 1456420,
+    "title": "Üstlenme şeması"
+  },
+  {
+    "pageid": 120524,
+    "title": "Vigenere tablosu"
+  },
+  {
+    "pageid": 2164400,
+    "title": "Merkezî Güvenlik Servisi"
+  },
+  {
+    "pageid": 2014649,
+    "title": "Rusya Özel İletişim Servisi"
+  },
+  {
+    "pageid": 3082956,
+    "title": "Tor Projesi"
+  },
+  {
+    "pageid": 1577911,
+    "title": "Ulusal Güvenlik Ajansı"
+  },
+  {
+    "pageid": 3286888,
+    "title": "ARX ​​(Algoritmik Araştırma Ltd.)"
+  },
+  {
+    "pageid": 2818451,
+    "title": "Dasient"
+  },
+  {
+    "pageid": 2811054,
+    "title": "Fortinet"
+  },
+  {
+    "pageid": 361726,
+    "title": "Hitachi"
+  },
+  {
+    "pageid": 3471903,
+    "title": "Librem"
+  },
+  {
+    "pageid": 628531,
+    "title": "NEC"
+  },
+  {
+    "pageid": 338635,
+    "title": "Turing testi"
+  },
+  {
+    "pageid": 75190,
+    "title": "GPRS Tunnelling Protocol"
+  },
+  {
+    "pageid": 2573365,
+    "title": "ICMP tüneli"
+  },
+  {
+    "pageid": 827829,
+    "title": "IPsec"
+  },
+  {
+    "pageid": 108342,
+    "title": "MPLS"
+  },
+  {
+    "pageid": 3532528,
+    "title": "OpenVPN"
+  },
+  {
+    "pageid": 591885,
+    "title": "RASPPPoE"
+  },
+  {
+    "pageid": 1409719,
+    "title": "Teredo tünelleme"
+  },
+  {
+    "pageid": 2369645,
+    "title": "WireGuard"
+  },
+  {
+    "pageid": 1090879,
+    "title": "Biyometrik pasaport"
+  },
+  {
+    "pageid": 3487558,
+    "title": "Güvenlik bilgi ve olay yönetimi"
+  },
+  {
+    "pageid": 2977931,
+    "title": "Kişisel veri"
+  },
+  {
+    "pageid": 3286876,
+    "title": "Şifreleme anahtarı türleri"
+  },
+  {
+    "pageid": 3632050,
+    "title": "Veri ihlali"
+  },
+  {
+    "pageid": 2941368,
+    "title": "Veri teslimiyetçiliği"
+  },
+  {
+    "pageid": 6186,
+    "title": "Bilgisayar virüsü"
+  },
+  {
+    "pageid": 2629502,
+    "title": "Ada (bilgisayar virüsü)"
+  },
+  {
+    "pageid": 402816,
+    "title": "Brontok"
+  },
+  {
+    "pageid": 2928597,
+    "title": "Creeper"
+  },
+  {
+    "pageid": 2475489,
+    "title": "Duqu"
+  },
+  {
+    "pageid": 914569,
+    "title": "Elk Cloner"
+  },
+  {
+    "pageid": 2945327,
+    "title": "FinFisher"
+  },
+  {
+    "pageid": 1593521,
+    "title": "Melissa virüsü"
+  },
+  {
+    "pageid": 2929402,
+    "title": "MEMZ"
+  },
+  {
+    "pageid": 3328886,
+    "title": "Mirai (kötü amaçlı yazılım)"
+  },
+  {
+    "pageid": 535755,
+    "title": "Şelale virüsü"
+  },
+  {
+    "pageid": 30197,
+    "title": "Bresenham'ın çizgi algoritması"
+  },
+  {
+    "pageid": 53668,
+    "title": "Çoklu arabellekleme"
+  },
+  {
+    "pageid": 1571,
+    "title": "Işın izleme"
+  },
+  {
+    "pageid": 4576769,
+    "title": "Phong gölgelendirmesi"
+  },
+  {
+    "pageid": 1781228,
+    "title": "Vatti kırpma algoritması"
+  },
+  {
+    "pageid": 2983630,
+    "title": "Deepfake pornografi"
+  },
+  {
+    "pageid": 2536179,
+    "title": "Gölgelendirme"
+  },
+  {
+    "pageid": 3407967,
+    "title": "Cel shading"
+  },
+  {
+    "pageid": 2549778,
+    "title": "Ekran uzayı ortam örtmesi"
+  },
+  {
+    "pageid": 2550088,
+    "title": "Ortam örtme"
+  },
+  {
+    "pageid": 2106121,
+    "title": "Gestalt psikolojisi"
+  },
+  {
+    "pageid": 1075495,
+    "title": "Paralel koordinatlar"
+  },
+  {
+    "pageid": 2964978,
+    "title": "Tanım kümesi renklendirme"
+  },
+  {
+    "pageid": 2197022,
+    "title": "Adobe Animate"
+  },
+  {
+    "pageid": 653919,
+    "title": "Animated Portable Network Graphics"
+  },
+  {
+    "pageid": 753306,
+    "title": "BMP"
+  },
+  {
+    "pageid": 2767245,
+    "title": "DjVu"
+  },
+  {
+    "pageid": 1553640,
+    "title": "EPS (dosya biçimi)"
+  },
+  {
+    "pageid": 50022,
+    "title": "Graphics Interchange Format"
+  },
+  {
+    "pageid": 3531330,
+    "title": "H.265"
+  },
+  {
+    "pageid": 3567898,
+    "title": "JPEG 2000"
+  },
+  {
+    "pageid": 87862,
+    "title": "Ölçeklenebilir Vektör Grafikleri"
+  },
+  {
+    "pageid": 43319,
+    "title": "PDF"
+  },
+  {
+    "pageid": 50017,
+    "title": "Portable Network Graphics"
+  },
+  {
+    "pageid": 279909,
+    "title": "ROI"
+  },
+  {
+    "pageid": 279825,
+    "title": "TIFF"
+  },
+  {
+    "pageid": 390590,
+    "title": "VRML"
+  },
+  {
+    "pageid": 2631954,
+    "title": "WebP"
+  },
+  {
+    "pageid": 965065,
+    "title": "Windows Meta Dosyası"
+  },
+  {
+    "pageid": 46777,
+    "title": "X3D"
+  },
+  {
+    "pageid": 1553940,
+    "title": "XCF"
+  },
+  {
+    "pageid": 461832,
+    "title": "QXGA"
+  },
+  {
+    "pageid": 2167385,
+    "title": "Vulkan API"
+  },
+  {
+    "pageid": 1298452,
+    "title": "Adobe Photoshop Lightroom"
+  },
+  {
+    "pageid": 3007111,
+    "title": "Amira (yazılım)"
+  },
+  {
+    "pageid": 97853,
+    "title": "Autodesk Maya"
+  },
+  {
+    "pageid": 72580,
+    "title": "Blender (yazılım)"
+  },
+  {
+    "pageid": 2644173,
+    "title": "Canva"
+  },
+  {
+    "pageid": 295251,
+    "title": "Cinema 4D"
+  },
+  {
+    "pageid": 1172697,
+    "title": "Corel Designer"
+  },
+  {
+    "pageid": 161234,
+    "title": "Corel Painter"
+  },
+  {
+    "pageid": 38,
+    "title": "GIMP"
+  },
+  {
+    "pageid": 3572597,
+    "title": "Grafik yazılımı"
+  },
+  {
+    "pageid": 2118407,
+    "title": "ImageMagick"
+  },
+  {
+    "pageid": 44,
+    "title": "InDesign"
+  },
+  {
+    "pageid": 467406,
+    "title": "IrfanView"
+  },
+  {
+    "pageid": 390662,
+    "title": "Krita"
+  },
+  {
+    "pageid": 2722826,
+    "title": "LazPaint"
+  },
+  {
+    "pageid": 4116722,
+    "title": "Masaüstü Pencere Yöneticisi"
+  },
+  {
+    "pageid": 2199847,
+    "title": "Microsoft Fotoğraf Düzenleyicisi"
+  },
+  {
+    "pageid": 2199840,
+    "title": "Microsoft Office Resim Yöneticisi"
+  },
+  {
+    "pageid": 1509465,
+    "title": "Nik"
+  },
+  {
+    "pageid": 2755312,
+    "title": "Oculus Medium"
+  },
+  {
+    "pageid": 899909,
+    "title": "Paint.NET"
+  },
+  {
+    "pageid": 19905,
+    "title": "PGPLOT"
+  },
+  {
+    "pageid": 20979,
+    "title": "QuickTime"
+  },
+  {
+    "pageid": 1175049,
+    "title": "Revit"
+  },
+  {
+    "pageid": 784994,
+    "title": "Solid Edge"
+  },
+  {
+    "pageid": 649435,
+    "title": "Ulead PhotoImpact"
+  },
+  {
+    "pageid": 610601,
+    "title": "V-Ray"
+  },
+  {
+    "pageid": 102579,
+    "title": "Xmgrace"
+  },
+  {
+    "pageid": 2182288,
+    "title": "İşaretleme aygıtı"
+  },
+  {
+    "pageid": 2182276,
+    "title": "Dokunmatik yüzey"
+  },
+  {
+    "pageid": 2609201,
+    "title": "İztopu"
+  },
+  {
+    "pageid": 12237,
+    "title": "Oyun çubuğu"
+  },
+  {
+    "pageid": 2307073,
+    "title": "Palm OS Graffiti"
+  },
+  {
+    "pageid": 1198652,
+    "title": "PlayStation Move"
+  },
+  {
+    "pageid": 2818043,
+    "title": "PS/2 bağlantı noktası"
+  },
+  {
+    "pageid": 2717164,
+    "title": "Sixaxis"
+  },
+  {
+    "pageid": 2224013,
+    "title": "Stylus kalem"
+  },
+  {
+    "pageid": 3542283,
+    "title": "XP-PEN"
+  },
+  {
+    "pageid": 2190504,
+    "title": "Zune Pad"
+  },
+  {
+    "pageid": 775088,
+    "title": "Tom Duff"
+  },
+  {
+    "pageid": 3595306,
+    "title": "John Warnock"
+  },
+  {
+    "pageid": 3022255,
+    "title": "3D grafik kütüphanelerinin listesi"
+  },
+  {
+    "pageid": 3473836,
+    "title": "Construct (oyun motoru)"
+  },
+  {
+    "pageid": 2457332,
+    "title": "Core Image (grafik model)"
+  },
+  {
+    "pageid": 1782049,
+    "title": "General Polygon Clipper"
+  },
+  {
+    "pageid": 4469856,
+    "title": "Grafik kütüphanesi"
+  },
+  {
+    "pageid": 81039,
+    "title": "Java 2D"
+  },
+  {
+    "pageid": 2994762,
+    "title": "LibGDX"
+  },
+  {
+    "pageid": 2167302,
+    "title": "Metal API"
+  },
+  {
+    "pageid": 3531831,
+    "title": "MuPDF"
+  },
+  {
+    "pageid": 847066,
+    "title": "Simple DirectMedia Layer"
+  },
+  {
+    "pageid": 2570782,
+    "title": "3 boyutlu bilgisayar grafikleri"
+  },
+  {
+    "pageid": 2781399,
+    "title": "Derin öğrenme destekli süper örnekleme"
+  },
+  {
+    "pageid": 4665586,
+    "title": "Doku eşleme"
+  },
+  {
+    "pageid": 2797168,
+    "title": "Düzgün olmayan rasyonel temelli eğri"
+  },
+  {
+    "pageid": 859614,
+    "title": "Işığın iki yönlü yansıtma dağılımı fonksiyonu"
+  },
+  {
+    "pageid": 1700081,
+    "title": "Lambert kosinüs yasası"
+  },
+  {
+    "pageid": 1395171,
+    "title": "Normal (geometri)"
+  },
+  {
+    "pageid": 2839853,
+    "title": "Sınırlayıcı hacim"
+  },
+  {
+    "pageid": 228844,
+    "title": "SolidWorks"
+  },
+  {
+    "pageid": 831160,
+    "title": "SunFlow"
+  },
+  {
+    "pageid": 4665594,
+    "title": "UV eşleme"
+  },
+  {
+    "pageid": 2536220,
+    "title": "Üç boyutlu modelleme"
+  },
+  {
+    "pageid": 61645,
+    "title": "HPGL"
+  },
+  {
+    "pageid": 2550161,
+    "title": "Video oyunu grafikleri"
+  },
+  {
+    "pageid": 2549225,
+    "title": "Birinci şahıs bakış açısı"
+  },
+  {
+    "pageid": 2466759,
+    "title": "İki buçuk boyutlu uzay"
+  },
+  {
+    "pageid": 2406096,
+    "title": "Tam hareketli video"
+  },
+  {
+    "pageid": 52094,
+    "title": "X Pencere Sistemi"
+  },
+  {
+    "pageid": 3418091,
+    "title": "Awesome (pencere yöneticisi)"
+  },
+  {
+    "pageid": 10604,
+    "title": "GNOME"
+  },
+  {
+    "pageid": 2296021,
+    "title": "GPE"
+  },
+  {
+    "pageid": 459637,
+    "title": "KDE Software Compilation 4"
+  },
+  {
+    "pageid": 1444953,
+    "title": "MATE"
+  },
+  {
+    "pageid": 3473581,
+    "title": "StumpWM"
+  },
+  {
+    "pageid": 216279,
+    "title": "Window Maker"
+  }
+]
